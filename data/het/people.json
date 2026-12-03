@@ -3386,7 +3386,7 @@
       "start": 2007,
       "end": 2012,
       "atMinnesota": false,
-      "profile": "https://inspirehep.net/authors/1024855",
+      "profile": "https://spa.sysu.edu.cn/zh-hans/teacher/138",
       "title": "PhD alumnus",
       "careers": [
         {
@@ -3397,8 +3397,9 @@
         },
         {
           "label": "Latest known position",
-          "position": "Sun Yat-sen University",
-          "source": "https://cse.umn.edu/ftpi/alumni"
+          "position": "Associate Professor, School of Physics and Astronomy, Sun Yat-sen University, Zhuhai",
+          "source": "https://spa.sysu.edu.cn/zh-hans/teacher/138",
+          "asOf": "2026"
         }
       ],
       "current": false,
@@ -3454,7 +3455,7 @@
       "start": 2007,
       "end": 2012,
       "atMinnesota": false,
-      "profile": "https://inspirehep.net/authors/1069187",
+      "profile": "https://mathzh.sysu.edu.cn/zh-hans/teacher/109",
       "title": "PhD alumnus",
       "careers": [
         {
@@ -3465,8 +3466,9 @@
         },
         {
           "label": "Latest known position",
-          "position": "Sun Yat-sen University",
-          "source": "https://cse.umn.edu/ftpi/alumni"
+          "position": "Associate Professor, School of Mathematics (Zhuhai), Sun Yat-sen University",
+          "source": "https://mathzh.sysu.edu.cn/zh-hans/teacher/109",
+          "asOf": "2026"
         }
       ],
       "current": false,

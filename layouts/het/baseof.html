@@ -5,8 +5,10 @@
   <meta name="robots" content="noindex,nofollow,noarchive">
   <meta name="description" content="{{ .Description }}">
   <title>UMNHET</title>
-  <link rel="stylesheet" href="{{ "het/css/site.css" | relURL }}?v=20261125c">
-  <script defer src="{{ "het/js/site.js" | relURL }}?v=20261125c"></script>
+  <link rel="stylesheet" href="{{ "het/css/site.css" | relURL }}?v={{ crypto.SHA256 (readFile "static/het/css/site.css") }}">
+  {{ range slice "het/js/periods.js" "het/js/history.js" "het/js/site.js" }}
+  <script defer src="{{ . | relURL }}?v={{ crypto.SHA256 (readFile (printf "static/%s" .)) }}"></script>
+  {{ end }}
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>

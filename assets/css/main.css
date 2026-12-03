@@ -222,6 +222,35 @@ summary:focus-visible {
 
 .nav-mobile a.is-active { color: var(--accent); }
 
+.nav-desktop a.nav-het,
+.nav-mobile a.nav-het {
+  color: #FFCC33;
+  background: #7A0019;
+  border-color: #7A0019;
+  border-radius: 8px;
+  white-space: nowrap;
+}
+
+.nav-desktop a.nav-het:hover,
+.nav-mobile a.nav-het:hover {
+  color: #FFCC33;
+  background: #5B0013;
+  border-color: #5B0013;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.nav-desktop a.nav-het.is-active,
+.nav-mobile a.nav-het.is-active {
+  box-shadow: inset 0 -2px 0 #FFCC33;
+}
+
+.nav-desktop a.nav-het:focus-visible,
+.nav-mobile a.nav-het:focus-visible {
+  outline: 3px solid #7A0019;
+  outline-offset: 3px;
+}
+
 .page { padding: 0 0 3.5rem; }
 
 .section-eyebrow {

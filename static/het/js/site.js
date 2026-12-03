@@ -12,49 +12,58 @@ if (legacy) {
   const form = document.querySelector('#directory-filters');
   const search = document.querySelector('#name-search');
   const role = document.querySelector('#role-filter');
-  const decade = document.querySelector('#decade-filter');
+  const periodButtons = [...document.querySelectorAll('button[data-period]')];
+  const historyData = JSON.parse(document.querySelector('#history-data').textContent);
+  let period = '';
+  const selectedPeriod = () => HETPeriods.rangeFor(period, historyData.firstYear, historyData.lastYear);
   const normalize = value => value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[’']/g, '').replace(/ø/g,'o').replace(/ł/g,'l');
   function episodesFor(row) {
     try {
       const episodes = JSON.parse(row.dataset.episodes || '[]');
       if (Array.isArray(episodes) && episodes.length) return episodes;
     } catch (_) {}
-    return [{role:row.dataset.role, start:row.dataset.start ? Number(row.dataset.start):null, end:row.dataset.end ? Number(row.dataset.end):null}];
+    return [{role:row.dataset.role, start:row.dataset.start ? Number(row.dataset.start):null, end:row.dataset.end ? Number(row.dataset.end):null, ongoing:row.dataset.current==='true'}];
   }
-  function writeDirectoryURL() {
+  function writeDirectoryURL(push = false) {
     const next = new URL(location.href);
     next.searchParams.delete('view');
-    for (const [key,value] of [['q',search.value],['role',role.value],['decade',decade.value]]) {
+    for (const [key,value] of [['q',search.value],['role',role.value],['decade',period]]) {
       if (value) next.searchParams.set(key,value); else next.searchParams.delete(key);
     }
-    history.replaceState(null, '', next);
+    if (next.href !== location.href) history[push ? 'pushState' : 'replaceState'](null, '', next);
   }
-  function applyFilters(update = true) {
+  function applyFilters(update = true, push = false) {
     const query = normalize(search.value.trim());
     let visible = 0;
     for (const row of rows) {
-      const episodes = episodesFor(row).filter(e => !role.value || e.role === role.value);
-      const periodMatches = episodes.some(e => {
-        if (!decade.value) return true;
-        if (decade.value === 'undated') return e.start == null && e.end == null;
-        if (e.start == null && e.end == null) return false;
-        const lo = Number(decade.value), hi = lo + 9;
-        return (e.start ?? e.end) <= hi && (e.end ?? 2026) >= lo;
-      });
+      const periodMatches = episodesFor(row).some(episode => HETPeriods.episodeMatches(episode, selectedPeriod(), role.value));
       row.hidden = !(normalize(row.dataset.name).includes(query) && periodMatches);
       if (!row.hidden) visible++;
     }
     const total = rows.length;
     document.querySelector('#result-count').textContent = `${visible} ${visible === 1 ? 'person' : 'people'}${visible === total ? '' : ` of ${total}`} in the roster`;
     document.querySelector('#no-results').hidden = visible !== 0;
-    if (update) writeDirectoryURL();
+    const selected = selectedPeriod();
+    for (const button of periodButtons) button.setAttribute('aria-pressed', String(button.dataset.period === selected.value));
+    const context = selected.value === 'undated' ? 'Entries with incomplete or estimated dates.' : selected.value ? `People connected to ${selected.label}. Overlap includes documented service and labeled estimated dates.` : 'The complete roster includes members from before 1985 and entries with unknown dates.';
+    document.querySelector('#roster-period-note').textContent = context;
+    document.querySelector('#history-selection-note').textContent = selected.value === 'undated' ? 'Help establish the dates for the records below.' : selected.value ? `Exploring ${selected.label}. The roster below follows this selection.` : 'The chart covers 1985 onward. The complete roster below includes earlier members.';
+    const invitation = document.querySelector('#contribution-copy');
+    invitation.textContent = selected.value && selected.value !== 'undated' ? `Were you here during ${selected.label}? Missing names, memories, and photographs from those years are welcome.` : 'Missing a name or remembering a detail? Corrections, memories, and photographs from your time at Minnesota are welcome.';
+    document.querySelector('#contribution-link').href = 'mailto:zliuphys@umn.edu?subject=' + encodeURIComponent('Minnesota HET people archive' + (selected.value && selected.value !== 'undated' ? ': ' + selected.label : ''));
+    document.dispatchEvent(new CustomEvent('het:period-change', {detail:{period:selected.value,role:role.value}}));
+    if (update) writeDirectoryURL(push);
   }
   function readDirectoryURL() {
     const url = new URL(location.href);
-    for (const [input,param] of [[search,'q'],[role,'role'],[decade,'decade']]) input.value = url.searchParams.get(param) || '';
+    search.value = url.searchParams.get('q') || '';
+    const requestedRole = url.searchParams.get('role') || '';
+    role.value = ['', 'Faculty', 'Postdoc', 'Student', 'Visitor'].includes(requestedRole) ? requestedRole : '';
+    period = HETPeriods.rangeFor(url.searchParams.get('decade') || '', historyData.firstYear, historyData.lastYear).value;
     applyFilters(false);
-    if (url.searchParams.has('view')) {
+    if (url.searchParams.has('view') || (url.searchParams.get('decade') || '') !== period) {
       url.searchParams.delete('view');
+      if (period) url.searchParams.set('decade', period); else url.searchParams.delete('decade');
       history.replaceState(null, '', url);
     }
   }
@@ -119,18 +128,24 @@ if (legacy) {
   for (const row of rows) {
     row.addEventListener('toggle', syncExpandModeFromRows);
   }
+  for (const button of periodButtons) button.addEventListener('click', () => {
+    period = button.dataset.period;
+    applyFilters(true, true);
+    if (expandMode) setDirectoryOpen(expandMode);
+    paintExpandButtons();
+  });
   if (people && form) {
     form.addEventListener('submit',event=>{ event.preventDefault(); applyFilters(); });
     form.addEventListener('input',()=>{ applyFilters(); if (expandMode) setDirectoryOpen(expandMode); paintExpandButtons(); });
     form.addEventListener('change',()=>{ applyFilters(); if (expandMode) setDirectoryOpen(expandMode); paintExpandButtons(); });
-    form.addEventListener('reset',()=>setTimeout(()=>{ applyFilters(); if (expandMode) setDirectoryOpen(expandMode); paintExpandButtons(); },0));
+    form.addEventListener('reset',()=>setTimeout(()=>{ period = ''; applyFilters(); if (expandMode) setDirectoryOpen(expandMode); paintExpandButtons(); },0));
     readDirectoryURL();
   }
   paintExpandButtons();
   function revealHash(scroll = true) {
     let id;
     try { id = decodeURIComponent(location.hash.slice(1)); } catch (_) { return; }
-    if (['research','history','photographs'].includes(id)) {
+    if (['research','photographs'].includes(id)) {
       id = 'people';
       const next = new URL(location.href); next.hash = id;
       history.replaceState(null, '', next);
@@ -138,7 +153,7 @@ if (legacy) {
     const target = document.getElementById(id);
     if (!target) return;
     if (target.matches('.directory-row') && target.hidden) {
-      search.value = ''; role.value = ''; decade.value = '';
+      search.value = ''; role.value = ''; period = '';
       applyFilters();
     }
     let ancestor = target;
@@ -163,7 +178,7 @@ if (legacy) {
     const focusTarget = target.matches('details') ? target.querySelector('summary') : target;
     focusTarget.focus({preventScroll:true});
   });
-  window.addEventListener('popstate',()=>{ readDirectoryURL(); revealHash(); });
+  window.addEventListener('popstate',()=>{ readDirectoryURL(); if (expandMode) setDirectoryOpen(expandMode); paintExpandButtons(); revealHash(); });
   window.addEventListener('hashchange',()=>revealHash());
   revealHash();
 }

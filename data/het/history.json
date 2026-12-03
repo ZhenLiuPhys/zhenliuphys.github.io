@@ -1,0 +1,1729 @@
+{
+  "updated": "2026-12-03",
+  "firstYear": 1985,
+  "lastYear": 2026,
+  "maxCount": 14,
+  "annual": [
+    {
+      "year": 1985,
+      "faculty": 4,
+      "facultyMax": 7,
+      "facultyUncertain": true,
+      "postdocs": 2,
+      "students": 5,
+      "estimatedPostdocs": 0,
+      "estimatedStudents": 5,
+      "members": {
+        "faculty": [
+          "keith-olive",
+          "serge-rudaz",
+          "stephen-gasiorowicz",
+          "yutaka-hosotani"
+        ],
+        "facultyUncertain": [
+          "thomas-f-tom-walsh",
+          "larry-mclerran",
+          "hiroshi-suura"
+        ],
+        "postdocs": [
+          "larry-carson",
+          "david-reiss"
+        ],
+        "students": [
+          "james-e-hetrick",
+          "choon-lin-ho",
+          "kin-wang-ng",
+          "ina-sarcevic",
+          "miroslav-nikolic"
+        ]
+      }
+    },
+    {
+      "year": 1986,
+      "faculty": 4,
+      "facultyMax": 7,
+      "facultyUncertain": true,
+      "postdocs": 4,
+      "students": 5,
+      "estimatedPostdocs": 0,
+      "estimatedStudents": 5,
+      "members": {
+        "faculty": [
+          "keith-olive",
+          "serge-rudaz",
+          "stephen-gasiorowicz",
+          "yutaka-hosotani"
+        ],
+        "facultyUncertain": [
+          "thomas-f-tom-walsh",
+          "larry-mclerran",
+          "hiroshi-suura"
+        ],
+        "postdocs": [
+          "frank-graziani",
+          "sunil-kalara",
+          "larry-carson",
+          "david-reiss"
+        ],
+        "students": [
+          "andreas-steinmetz",
+          "xu-li",
+          "james-e-hetrick",
+          "choon-lin-ho",
+          "kin-wang-ng"
+        ]
+      }
+    },
+    {
+      "year": 1987,
+      "faculty": 4,
+      "facultyMax": 7,
+      "facultyUncertain": true,
+      "postdocs": 3,
+      "students": 9,
+      "estimatedPostdocs": 0,
+      "estimatedStudents": 8,
+      "members": {
+        "faculty": [
+          "keith-olive",
+          "serge-rudaz",
+          "stephen-gasiorowicz",
+          "yutaka-hosotani"
+        ],
+        "facultyUncertain": [
+          "thomas-f-tom-walsh",
+          "larry-mclerran",
+          "hiroshi-suura"
+        ],
+        "postdocs": [
+          "frank-graziani",
+          "sunil-kalara",
+          "larry-carson"
+        ],
+        "students": [
+          "baohua-liu",
+          "jin-choon-kim",
+          "andreas-steinmetz",
+          "nemanja-kaloper",
+          "xu-li",
+          "david-thomas",
+          "james-e-hetrick",
+          "choon-lin-ho",
+          "kin-wang-ng"
+        ]
+      }
+    },
+    {
+      "year": 1988,
+      "faculty": 5,
+      "facultyMax": 7,
+      "facultyUncertain": true,
+      "postdocs": 4,
+      "students": 11,
+      "estimatedPostdocs": 0,
+      "estimatedStudents": 10,
+      "members": {
+        "faculty": [
+          "keith-olive",
+          "serge-rudaz",
+          "stephen-gasiorowicz",
+          "yutaka-hosotani",
+          "larry-mclerran"
+        ],
+        "facultyUncertain": [
+          "thomas-f-tom-walsh",
+          "hiroshi-suura"
+        ],
+        "postdocs": [
+          "ricardo-a-flores",
+          "frank-graziani",
+          "sunil-kalara",
+          "larry-carson"
+        ],
+        "students": [
+          "brian-h-smith",
+          "sun-myong-kim",
+          "baohua-liu",
+          "jin-choon-kim",
+          "andreas-steinmetz",
+          "nemanja-kaloper",
+          "xu-li",
+          "david-thomas",
+          "james-e-hetrick",
+          "choon-lin-ho",
+          "kin-wang-ng"
+        ]
+      }
+    },
+    {
+      "year": 1989,
+      "faculty": 5,
+      "facultyMax": 7,
+      "facultyUncertain": true,
+      "postdocs": 6,
+      "students": 9,
+      "estimatedPostdocs": 0,
+      "estimatedStudents": 8,
+      "members": {
+        "faculty": [
+          "keith-olive",
+          "serge-rudaz",
+          "stephen-gasiorowicz",
+          "yutaka-hosotani",
+          "larry-mclerran"
+        ],
+        "facultyUncertain": [
+          "thomas-f-tom-walsh",
+          "hiroshi-suura"
+        ],
+        "postdocs": [
+          "ajit-m-srivastava",
+          "bum-hoon-lee",
+          "john-mcdonald",
+          "malcolm-duncan",
+          "ricardo-a-flores",
+          "larry-carson"
+        ],
+        "students": [
+          "brian-h-smith",
+          "sun-myong-kim",
+          "baohua-liu",
+          "jin-choon-kim",
+          "andreas-steinmetz",
+          "nemanja-kaloper",
+          "xu-li",
+          "david-thomas",
+          "james-e-hetrick"
+        ]
+      }
+    },
+    {
+      "year": 1990,
+      "faculty": 8,
+      "facultyMax": 10,
+      "facultyUncertain": true,
+      "postdocs": 3,
+      "students": 11,
+      "estimatedPostdocs": 0,
+      "estimatedStudents": 9,
+      "members": {
+        "faculty": [
+          "keith-olive",
+          "mikhail-shifman",
+          "serge-rudaz",
+          "stephen-gasiorowicz",
+          "yutaka-hosotani",
+          "larry-mclerran",
+          "arkady-vainshtein",
+          "mikhail-voloshin"
+        ],
+        "facultyUncertain": [
+          "thomas-f-tom-walsh",
+          "hiroshi-suura"
+        ],
+        "postdocs": [
+          "michele-maggiore",
+          "ajit-m-srivastava",
+          "malcolm-duncan"
+        ],
+        "students": [
+          "lev-a-koyrakh",
+          "richard-madden",
+          "jose-alejandro-ayala-mercado",
+          "brian-h-smith",
+          "sun-myong-kim",
+          "baohua-liu",
+          "jin-choon-kim",
+          "andreas-steinmetz",
+          "nemanja-kaloper",
+          "xu-li",
+          "david-thomas"
+        ]
+      }
+    },
+    {
+      "year": 1991,
+      "faculty": 8,
+      "facultyMax": 10,
+      "facultyUncertain": true,
+      "postdocs": 3,
+      "students": 12,
+      "estimatedPostdocs": 0,
+      "estimatedStudents": 11,
+      "members": {
+        "faculty": [
+          "keith-olive",
+          "mikhail-shifman",
+          "serge-rudaz",
+          "stephen-gasiorowicz",
+          "yutaka-hosotani",
+          "larry-mclerran",
+          "arkady-vainshtein",
+          "mikhail-voloshin"
+        ],
+        "facultyUncertain": [
+          "thomas-f-tom-walsh",
+          "hiroshi-suura"
+        ],
+        "postdocs": [
+          "pyungwon-ko",
+          "ajit-m-srivastava",
+          "malcolm-duncan"
+        ],
+        "students": [
+          "jamal-jalilian-marian",
+          "sean-scully",
+          "lev-a-koyrakh",
+          "richard-madden",
+          "jose-alejandro-ayala-mercado",
+          "brian-h-smith",
+          "sun-myong-kim",
+          "baohua-liu",
+          "jin-choon-kim",
+          "andreas-steinmetz",
+          "nemanja-kaloper",
+          "xu-li"
+        ]
+      }
+    },
+    {
+      "year": 1992,
+      "faculty": 8,
+      "facultyMax": 10,
+      "facultyUncertain": true,
+      "postdocs": 4,
+      "students": 12,
+      "estimatedPostdocs": 0,
+      "estimatedStudents": 11,
+      "members": {
+        "faculty": [
+          "keith-olive",
+          "mikhail-shifman",
+          "serge-rudaz",
+          "stephen-gasiorowicz",
+          "yutaka-hosotani",
+          "larry-mclerran",
+          "arkady-vainshtein",
+          "mikhail-voloshin"
+        ],
+        "facultyUncertain": [
+          "thomas-f-tom-walsh",
+          "hiroshi-suura"
+        ],
+        "postdocs": [
+          "paolo-provero",
+          "raju-venugopalan",
+          "sonia-paban",
+          "pyungwon-ko"
+        ],
+        "students": [
+          "boris-chibisov",
+          "henley-sean-quadling",
+          "r-david-dikeman",
+          "jamal-jalilian-marian",
+          "sean-scully",
+          "lev-a-koyrakh",
+          "richard-madden",
+          "jose-alejandro-ayala-mercado",
+          "brian-h-smith",
+          "sun-myong-kim",
+          "baohua-liu",
+          "jin-choon-kim"
+        ]
+      }
+    },
+    {
+      "year": 1993,
+      "faculty": 8,
+      "facultyMax": 10,
+      "facultyUncertain": true,
+      "postdocs": 7,
+      "students": 10,
+      "estimatedPostdocs": 0,
+      "estimatedStudents": 9,
+      "members": {
+        "faculty": [
+          "keith-olive",
+          "mikhail-shifman",
+          "serge-rudaz",
+          "stephen-gasiorowicz",
+          "yutaka-hosotani",
+          "larry-mclerran",
+          "arkady-vainshtein",
+          "mikhail-voloshin"
+        ],
+        "facultyUncertain": [
+          "thomas-f-tom-walsh",
+          "hiroshi-suura"
+        ],
+        "postdocs": [
+          "dietrich-bodeker",
+          "james-cline",
+          "kimmo-kainulainen",
+          "paolo-provero",
+          "raju-venugopalan",
+          "sonia-paban",
+          "pyungwon-ko"
+        ],
+        "students": [
+          "boris-chibisov",
+          "henley-sean-quadling",
+          "r-david-dikeman",
+          "jamal-jalilian-marian",
+          "sean-scully",
+          "lev-a-koyrakh",
+          "richard-madden",
+          "jose-alejandro-ayala-mercado",
+          "brian-h-smith",
+          "sun-myong-kim"
+        ]
+      }
+    },
+    {
+      "year": 1994,
+      "faculty": 8,
+      "facultyMax": 10,
+      "facultyUncertain": true,
+      "postdocs": 6,
+      "students": 9,
+      "estimatedPostdocs": 0,
+      "estimatedStudents": 8,
+      "members": {
+        "faculty": [
+          "keith-olive",
+          "mikhail-shifman",
+          "serge-rudaz",
+          "stephen-gasiorowicz",
+          "yutaka-hosotani",
+          "larry-mclerran",
+          "arkady-vainshtein",
+          "mikhail-voloshin"
+        ],
+        "facultyUncertain": [
+          "thomas-f-tom-walsh",
+          "hiroshi-suura"
+        ],
+        "postdocs": [
+          "alexander-kovner",
+          "heribert-weigert",
+          "leszek-roszkowski",
+          "toby-falk",
+          "dietrich-bodeker",
+          "james-cline"
+        ],
+        "students": [
+          "andrew-ferstl",
+          "boris-chibisov",
+          "henley-sean-quadling",
+          "r-david-dikeman",
+          "jamal-jalilian-marian",
+          "sean-scully",
+          "lev-a-koyrakh",
+          "richard-madden",
+          "jose-alejandro-ayala-mercado"
+        ]
+      }
+    },
+    {
+      "year": 1995,
+      "faculty": 8,
+      "facultyMax": 10,
+      "facultyUncertain": true,
+      "postdocs": 6,
+      "students": 8,
+      "estimatedPostdocs": 0,
+      "estimatedStudents": 8,
+      "members": {
+        "faculty": [
+          "keith-olive",
+          "mikhail-shifman",
+          "serge-rudaz",
+          "stephen-gasiorowicz",
+          "yutaka-hosotani",
+          "larry-mclerran",
+          "arkady-vainshtein",
+          "mikhail-voloshin"
+        ],
+        "facultyUncertain": [
+          "thomas-f-tom-walsh",
+          "hiroshi-suura"
+        ],
+        "postdocs": [
+          "sangyong-jeon",
+          "alexander-kovner",
+          "heribert-weigert",
+          "leszek-roszkowski",
+          "toby-falk",
+          "dietrich-bodeker"
+        ],
+        "students": [
+          "andrew-ferstl",
+          "boris-chibisov",
+          "henley-sean-quadling",
+          "r-david-dikeman",
+          "jamal-jalilian-marian",
+          "sean-scully",
+          "lev-a-koyrakh",
+          "richard-madden"
+        ]
+      }
+    },
+    {
+      "year": 1996,
+      "faculty": 8,
+      "facultyMax": 10,
+      "facultyUncertain": true,
+      "postdocs": 4,
+      "students": 6,
+      "estimatedPostdocs": 0,
+      "estimatedStudents": 6,
+      "members": {
+        "faculty": [
+          "keith-olive",
+          "mikhail-shifman",
+          "serge-rudaz",
+          "stephen-gasiorowicz",
+          "yutaka-hosotani",
+          "larry-mclerran",
+          "arkady-vainshtein",
+          "mikhail-voloshin"
+        ],
+        "facultyUncertain": [
+          "thomas-f-tom-walsh",
+          "hiroshi-suura"
+        ],
+        "postdocs": [
+          "junji-hisano",
+          "sangyong-jeon",
+          "alexander-kovner",
+          "toby-falk"
+        ],
+        "students": [
+          "andrew-ferstl",
+          "boris-chibisov",
+          "henley-sean-quadling",
+          "r-david-dikeman",
+          "jamal-jalilian-marian",
+          "sean-scully"
+        ]
+      }
+    },
+    {
+      "year": 1997,
+      "faculty": 8,
+      "facultyMax": 9,
+      "facultyUncertain": true,
+      "postdocs": 2,
+      "students": 6,
+      "estimatedPostdocs": 0,
+      "estimatedStudents": 6,
+      "members": {
+        "faculty": [
+          "keith-olive",
+          "mikhail-shifman",
+          "serge-rudaz",
+          "stephen-gasiorowicz",
+          "yutaka-hosotani",
+          "larry-mclerran",
+          "arkady-vainshtein",
+          "mikhail-voloshin"
+        ],
+        "facultyUncertain": [
+          "thomas-f-tom-walsh"
+        ],
+        "postdocs": [
+          "brian-d-fields",
+          "sangyong-jeon"
+        ],
+        "students": [
+          "hassib-amini",
+          "xinrui-hou",
+          "andrew-ferstl",
+          "boris-chibisov",
+          "henley-sean-quadling",
+          "r-david-dikeman"
+        ]
+      }
+    },
+    {
+      "year": 1998,
+      "faculty": 7,
+      "facultyMax": 8,
+      "facultyUncertain": true,
+      "postdocs": 6,
+      "students": 3,
+      "estimatedPostdocs": 0,
+      "estimatedStudents": 3,
+      "members": {
+        "faculty": [
+          "keith-olive",
+          "mikhail-shifman",
+          "serge-rudaz",
+          "yutaka-hosotani",
+          "larry-mclerran",
+          "arkady-vainshtein",
+          "mikhail-voloshin"
+        ],
+        "facultyUncertain": [
+          "thomas-f-tom-walsh"
+        ],
+        "postdocs": [
+          "maxim-pospelov",
+          "adam-ritz",
+          "alon-faraggi",
+          "panagiota-kanti",
+          "yuri-kovchegov",
+          "brian-d-fields"
+        ],
+        "students": [
+          "hassib-amini",
+          "xinrui-hou",
+          "andrew-ferstl"
+        ]
+      }
+    },
+    {
+      "year": 1999,
+      "faculty": 7,
+      "facultyMax": 8,
+      "facultyUncertain": true,
+      "postdocs": 5,
+      "students": 5,
+      "estimatedPostdocs": 0,
+      "estimatedStudents": 5,
+      "members": {
+        "faculty": [
+          "keith-olive",
+          "mikhail-shifman",
+          "serge-rudaz",
+          "yutaka-hosotani",
+          "larry-mclerran",
+          "arkady-vainshtein",
+          "mikhail-voloshin"
+        ],
+        "facultyUncertain": [
+          "thomas-f-tom-walsh"
+        ],
+        "postdocs": [
+          "maxim-pospelov",
+          "ralf-hofmann",
+          "tonnis-ter-veldhuis",
+          "alon-faraggi",
+          "panagiota-kanti"
+        ],
+        "students": [
+          "seokcheon-lee",
+          "soo-hyeon-nam",
+          "hassib-amini",
+          "xinrui-hou",
+          "andrew-ferstl"
+        ]
+      }
+    },
+    {
+      "year": 2000,
+      "faculty": 6,
+      "facultyMax": 8,
+      "facultyUncertain": true,
+      "postdocs": 4,
+      "students": 5,
+      "estimatedPostdocs": 0,
+      "estimatedStudents": 5,
+      "members": {
+        "faculty": [
+          "keith-olive",
+          "mikhail-shifman",
+          "serge-rudaz",
+          "yutaka-hosotani",
+          "arkady-vainshtein",
+          "mikhail-voloshin"
+        ],
+        "facultyUncertain": [
+          "thomas-f-tom-walsh",
+          "larry-mclerran"
+        ],
+        "postdocs": [
+          "maxim-pospelov",
+          "durmus-ali-demir",
+          "gregory-gabadadze",
+          "tonnis-ter-veldhuis"
+        ],
+        "students": [
+          "dmitri-ryzhikh",
+          "seokcheon-lee",
+          "soo-hyeon-nam",
+          "hassib-amini",
+          "xinrui-hou"
+        ]
+      }
+    },
+    {
+      "year": 2001,
+      "faculty": 5,
+      "facultyMax": 6,
+      "facultyUncertain": true,
+      "postdocs": 5,
+      "students": 5,
+      "estimatedPostdocs": 0,
+      "estimatedStudents": 5,
+      "members": {
+        "faculty": [
+          "keith-olive",
+          "mikhail-shifman",
+          "serge-rudaz",
+          "arkady-vainshtein",
+          "mikhail-voloshin"
+        ],
+        "facultyUncertain": [
+          "thomas-f-tom-walsh"
+        ],
+        "postdocs": [
+          "maxim-pospelov",
+          "yudi-santoso",
+          "durmus-ali-demir",
+          "gregory-gabadadze",
+          "tonnis-ter-veldhuis"
+        ],
+        "students": [
+          "dmitri-ryzhikh",
+          "seokcheon-lee",
+          "soo-hyeon-nam",
+          "hassib-amini",
+          "xinrui-hou"
+        ]
+      }
+    },
+    {
+      "year": 2002,
+      "faculty": 6,
+      "facultyMax": 7,
+      "facultyUncertain": true,
+      "postdocs": 3,
+      "students": 6,
+      "estimatedPostdocs": 0,
+      "estimatedStudents": 6,
+      "members": {
+        "faculty": [
+          "keith-olive",
+          "mikhail-shifman",
+          "tony-gherghetta",
+          "serge-rudaz",
+          "arkady-vainshtein",
+          "mikhail-voloshin"
+        ],
+        "facultyUncertain": [
+          "thomas-f-tom-walsh"
+        ],
+        "postdocs": [
+          "vassilis-c-spanos",
+          "yudi-santoso",
+          "durmus-ali-demir"
+        ],
+        "students": [
+          "matthew-g-sexton",
+          "dmitri-ryzhikh",
+          "seokcheon-lee",
+          "soo-hyeon-nam",
+          "hassib-amini",
+          "xinrui-hou"
+        ]
+      }
+    },
+    {
+      "year": 2003,
+      "faculty": 6,
+      "facultyMax": 7,
+      "facultyUncertain": true,
+      "postdocs": 4,
+      "students": 7,
+      "estimatedPostdocs": 0,
+      "estimatedStudents": 5,
+      "members": {
+        "faculty": [
+          "keith-olive",
+          "mikhail-shifman",
+          "tony-gherghetta",
+          "serge-rudaz",
+          "arkady-vainshtein",
+          "mikhail-voloshin"
+        ],
+        "facultyUncertain": [
+          "thomas-f-tom-walsh"
+        ],
+        "postdocs": [
+          "roman-zwicky",
+          "stefan-groot-nibbelink",
+          "vassilis-c-spanos",
+          "yudi-santoso"
+        ],
+        "students": [
+          "sergiy-dubynskiy",
+          "brian-t-batell",
+          "matthew-g-sexton",
+          "pearl-sandick",
+          "dmitri-ryzhikh",
+          "seokcheon-lee",
+          "soo-hyeon-nam"
+        ]
+      }
+    },
+    {
+      "year": 2004,
+      "faculty": 7,
+      "facultyMax": 8,
+      "facultyUncertain": true,
+      "postdocs": 5,
+      "students": 9,
+      "estimatedPostdocs": 0,
+      "estimatedStudents": 7,
+      "members": {
+        "faculty": [
+          "keith-olive",
+          "mikhail-shifman",
+          "tony-gherghetta",
+          "serge-rudaz",
+          "arkady-vainshtein",
+          "mikhail-voloshin",
+          "marco-peloso"
+        ],
+        "facultyUncertain": [
+          "thomas-f-tom-walsh"
+        ],
+        "postdocs": [
+          "nelson-nunes",
+          "roberto-auzzi",
+          "roman-zwicky",
+          "stefan-groot-nibbelink",
+          "vassilis-c-spanos"
+        ],
+        "students": [
+          "ahmet-emir-gumrukcuoglu",
+          "alexander-monin",
+          "sergiy-dubynskiy",
+          "brian-t-batell",
+          "matthew-g-sexton",
+          "pearl-sandick",
+          "dmitri-ryzhikh",
+          "seokcheon-lee",
+          "soo-hyeon-nam"
+        ]
+      }
+    },
+    {
+      "year": 2005,
+      "faculty": 7,
+      "facultyMax": 8,
+      "facultyUncertain": true,
+      "postdocs": 5,
+      "students": 10,
+      "estimatedPostdocs": 0,
+      "estimatedStudents": 7,
+      "members": {
+        "faculty": [
+          "keith-olive",
+          "mikhail-shifman",
+          "tony-gherghetta",
+          "serge-rudaz",
+          "arkady-vainshtein",
+          "mikhail-voloshin",
+          "marco-peloso"
+        ],
+        "facultyUncertain": [
+          "thomas-f-tom-walsh"
+        ],
+        "postdocs": [
+          "joel-giedt",
+          "liliana-velasco-sevilla",
+          "nelson-nunes",
+          "roberto-auzzi",
+          "vassilis-c-spanos"
+        ],
+        "students": [
+          "daniel-gregory-sword",
+          "thomas-matthew-kelley",
+          "ahmet-emir-gumrukcuoglu",
+          "alexander-monin",
+          "burak-himmetoglu",
+          "sergiy-dubynskiy",
+          "brian-t-batell",
+          "matthew-g-sexton",
+          "pearl-sandick",
+          "dmitri-ryzhikh"
+        ]
+      }
+    },
+    {
+      "year": 2006,
+      "faculty": 7,
+      "facultyMax": 8,
+      "facultyUncertain": true,
+      "postdocs": 4,
+      "students": 11,
+      "estimatedPostdocs": 0,
+      "estimatedStudents": 8,
+      "members": {
+        "faculty": [
+          "keith-olive",
+          "mikhail-shifman",
+          "tony-gherghetta",
+          "serge-rudaz",
+          "arkady-vainshtein",
+          "mikhail-voloshin",
+          "marco-peloso"
+        ],
+        "facultyUncertain": [
+          "thomas-f-tom-walsh"
+        ],
+        "postdocs": [
+          "christopher-savage",
+          "kenji-kadota",
+          "joel-giedt",
+          "liliana-velasco-sevilla"
+        ],
+        "students": [
+          "erik-aver",
+          "serkay-olmez",
+          "daniel-gregory-sword",
+          "thomas-matthew-kelley",
+          "ahmet-emir-gumrukcuoglu",
+          "alexander-monin",
+          "burak-himmetoglu",
+          "sergiy-dubynskiy",
+          "brian-t-batell",
+          "matthew-g-sexton",
+          "pearl-sandick"
+        ]
+      }
+    },
+    {
+      "year": 2007,
+      "faculty": 7,
+      "facultyMax": 8,
+      "facultyUncertain": true,
+      "postdocs": 4,
+      "students": 13,
+      "estimatedPostdocs": 0,
+      "estimatedStudents": 8,
+      "members": {
+        "faculty": [
+          "keith-olive",
+          "mikhail-shifman",
+          "tony-gherghetta",
+          "serge-rudaz",
+          "arkady-vainshtein",
+          "mikhail-voloshin",
+          "marco-peloso"
+        ],
+        "facultyUncertain": [
+          "thomas-f-tom-walsh"
+        ],
+        "postdocs": [
+          "jose-alberto-ruiz-cembranos",
+          "stefano-bolognesi",
+          "christopher-savage",
+          "kenji-kadota"
+        ],
+        "students": [
+          "erik-aver",
+          "feng-luo",
+          "xiaoyi-cui",
+          "serkay-olmez",
+          "daniel-gregory-sword",
+          "thomas-matthew-kelley",
+          "ahmet-emir-gumrukcuoglu",
+          "alexander-monin",
+          "burak-himmetoglu",
+          "sergiy-dubynskiy",
+          "brian-t-batell",
+          "matthew-g-sexton",
+          "pearl-sandick"
+        ]
+      }
+    },
+    {
+      "year": 2008,
+      "faculty": 7,
+      "facultyMax": 8,
+      "facultyUncertain": true,
+      "postdocs": 4,
+      "students": 12,
+      "estimatedPostdocs": 0,
+      "estimatedStudents": 7,
+      "members": {
+        "faculty": [
+          "keith-olive",
+          "mikhail-shifman",
+          "tony-gherghetta",
+          "serge-rudaz",
+          "arkady-vainshtein",
+          "mikhail-voloshin",
+          "marco-peloso"
+        ],
+        "facultyUncertain": [
+          "thomas-f-tom-walsh"
+        ],
+        "postdocs": [
+          "osamu-seto",
+          "jose-alberto-ruiz-cembranos",
+          "stefano-bolognesi",
+          "christopher-savage"
+        ],
+        "students": [
+          "ryo-namba",
+          "erik-aver",
+          "feng-luo",
+          "peter-koroteev",
+          "xiaoyi-cui",
+          "serkay-olmez",
+          "daniel-gregory-sword",
+          "thomas-matthew-kelley",
+          "ahmet-emir-gumrukcuoglu",
+          "alexander-monin",
+          "burak-himmetoglu",
+          "sergiy-dubynskiy"
+        ]
+      }
+    },
+    {
+      "year": 2009,
+      "faculty": 6,
+      "facultyMax": 7,
+      "facultyUncertain": true,
+      "postdocs": 3,
+      "students": 12,
+      "estimatedPostdocs": 0,
+      "estimatedStudents": 7,
+      "members": {
+        "faculty": [
+          "keith-olive",
+          "mikhail-shifman",
+          "serge-rudaz",
+          "arkady-vainshtein",
+          "mikhail-voloshin",
+          "marco-peloso"
+        ],
+        "facultyUncertain": [
+          "thomas-f-tom-walsh"
+        ],
+        "postdocs": [
+          "azar-mustafayev",
+          "walter-vinci",
+          "jose-alberto-ruiz-cembranos"
+        ],
+        "students": [
+          "xin-li",
+          "ryo-namba",
+          "erik-aver",
+          "feng-luo",
+          "peter-koroteev",
+          "xiaoyi-cui",
+          "serkay-olmez",
+          "daniel-gregory-sword",
+          "thomas-matthew-kelley",
+          "ahmet-emir-gumrukcuoglu",
+          "alexander-monin",
+          "burak-himmetoglu"
+        ]
+      }
+    },
+    {
+      "year": 2010,
+      "faculty": 6,
+      "facultyMax": 7,
+      "facultyUncertain": true,
+      "postdocs": 3,
+      "students": 13,
+      "estimatedPostdocs": 0,
+      "estimatedStudents": 8,
+      "members": {
+        "faculty": [
+          "keith-olive",
+          "mikhail-shifman",
+          "serge-rudaz",
+          "arkady-vainshtein",
+          "mikhail-voloshin",
+          "marco-peloso"
+        ],
+        "facultyUncertain": [
+          "thomas-f-tom-walsh"
+        ],
+        "postdocs": [
+          "neil-barnaby",
+          "azar-mustafayev",
+          "walter-vinci"
+        ],
+        "students": [
+          "adam-peterson",
+          "ivan-gordeliy",
+          "jin-chen",
+          "marcos-garcia-garcia",
+          "xin-li",
+          "ryo-namba",
+          "erik-aver",
+          "feng-luo",
+          "peter-koroteev",
+          "xiaoyi-cui",
+          "serkay-olmez",
+          "daniel-gregory-sword",
+          "thomas-matthew-kelley"
+        ]
+      }
+    },
+    {
+      "year": 2011,
+      "faculty": 6,
+      "facultyMax": 7,
+      "facultyUncertain": true,
+      "postdocs": 4,
+      "students": 14,
+      "estimatedPostdocs": 0,
+      "estimatedStudents": 7,
+      "members": {
+        "faculty": [
+          "keith-olive",
+          "mikhail-shifman",
+          "serge-rudaz",
+          "arkady-vainshtein",
+          "mikhail-voloshin",
+          "marco-peloso"
+        ],
+        "facultyUncertain": [
+          "thomas-f-tom-walsh"
+        ],
+        "postdocs": [
+          "david-tran",
+          "pavel-a-bolokhov",
+          "neil-barnaby",
+          "azar-mustafayev"
+        ],
+        "students": [
+          "andrew-miller",
+          "jiaming-zheng",
+          "sergey-monin",
+          "adam-peterson",
+          "ivan-gordeliy",
+          "jin-chen",
+          "marcos-garcia-garcia",
+          "xin-li",
+          "ryo-namba",
+          "erik-aver",
+          "feng-luo",
+          "peter-koroteev",
+          "xiaoyi-cui",
+          "serkay-olmez"
+        ]
+      }
+    },
+    {
+      "year": 2012,
+      "faculty": 6,
+      "facultyMax": 7,
+      "facultyUncertain": true,
+      "postdocs": 5,
+      "students": 10,
+      "estimatedPostdocs": 0,
+      "estimatedStudents": 5,
+      "members": {
+        "faculty": [
+          "keith-olive",
+          "mikhail-shifman",
+          "serge-rudaz",
+          "arkady-vainshtein",
+          "mikhail-voloshin",
+          "marco-peloso"
+        ],
+        "facultyUncertain": [
+          "thomas-f-tom-walsh"
+        ],
+        "postdocs": [
+          "aleksey-cherman",
+          "emanuela-dimastrogiovanni",
+          "jason-l-evans",
+          "david-tran",
+          "pavel-a-bolokhov"
+        ],
+        "students": [
+          "andrew-miller",
+          "yusuf-buyukdag",
+          "jiaming-zheng",
+          "sergey-monin",
+          "adam-peterson",
+          "ivan-gordeliy",
+          "jin-chen",
+          "marcos-garcia-garcia",
+          "xin-li",
+          "ryo-namba"
+        ]
+      }
+    },
+    {
+      "year": 2013,
+      "faculty": 7,
+      "facultyMax": 8,
+      "facultyUncertain": true,
+      "postdocs": 3,
+      "students": 10,
+      "estimatedPostdocs": 0,
+      "estimatedStudents": 5,
+      "members": {
+        "faculty": [
+          "keith-olive",
+          "mikhail-shifman",
+          "tony-gherghetta",
+          "serge-rudaz",
+          "arkady-vainshtein",
+          "mikhail-voloshin",
+          "marco-peloso"
+        ],
+        "facultyUncertain": [
+          "thomas-f-tom-walsh"
+        ],
+        "postdocs": [
+          "aleksey-cherman",
+          "emanuela-dimastrogiovanni",
+          "jason-l-evans"
+        ],
+        "students": [
+          "andrew-miller",
+          "yusuf-buyukdag",
+          "caner-unal",
+          "jiaming-zheng",
+          "sergey-monin",
+          "adam-peterson",
+          "ivan-gordeliy",
+          "jin-chen",
+          "marcos-garcia-garcia",
+          "xin-li"
+        ]
+      }
+    },
+    {
+      "year": 2014,
+      "faculty": 7,
+      "facultyMax": 8,
+      "facultyUncertain": true,
+      "postdocs": 5,
+      "students": 11,
+      "estimatedPostdocs": 0,
+      "estimatedStudents": 5,
+      "members": {
+        "faculty": [
+          "keith-olive",
+          "mikhail-shifman",
+          "tony-gherghetta",
+          "serge-rudaz",
+          "arkady-vainshtein",
+          "mikhail-voloshin",
+          "marco-peloso"
+        ],
+        "facultyUncertain": [
+          "thomas-f-tom-walsh"
+        ],
+        "postdocs": [
+          "lauren-pearce",
+          "natsumi-nagata",
+          "zoe-thomas",
+          "aleksey-cherman",
+          "jason-l-evans"
+        ],
+        "students": [
+          "minh-nguyen",
+          "andrew-miller",
+          "yusuf-buyukdag",
+          "caner-unal",
+          "jiaming-zheng",
+          "sergey-monin",
+          "adam-peterson",
+          "ivan-gordeliy",
+          "jin-chen",
+          "marcos-garcia-garcia",
+          "xin-li"
+        ]
+      }
+    },
+    {
+      "year": 2015,
+      "faculty": 7,
+      "facultyMax": 8,
+      "facultyUncertain": true,
+      "postdocs": 3,
+      "students": 11,
+      "estimatedPostdocs": 0,
+      "estimatedStudents": 4,
+      "members": {
+        "faculty": [
+          "keith-olive",
+          "mikhail-shifman",
+          "tony-gherghetta",
+          "serge-rudaz",
+          "arkady-vainshtein",
+          "mikhail-voloshin",
+          "marco-peloso"
+        ],
+        "facultyUncertain": [
+          "thomas-f-tom-walsh"
+        ],
+        "postdocs": [
+          "lauren-pearce",
+          "natsumi-nagata",
+          "zoe-thomas"
+        ],
+        "students": [
+          "alexandros-papageorgiou",
+          "minh-nguyen",
+          "andrew-miller",
+          "yusuf-buyukdag",
+          "caner-unal",
+          "jiaming-zheng",
+          "sergey-monin",
+          "adam-peterson",
+          "ivan-gordeliy",
+          "jin-chen",
+          "marcos-garcia-garcia"
+        ]
+      }
+    },
+    {
+      "year": 2016,
+      "faculty": 7,
+      "facultyMax": 8,
+      "facultyUncertain": true,
+      "postdocs": 1,
+      "students": 8,
+      "estimatedPostdocs": 0,
+      "estimatedStudents": 2,
+      "members": {
+        "faculty": [
+          "keith-olive",
+          "mikhail-shifman",
+          "tony-gherghetta",
+          "serge-rudaz",
+          "arkady-vainshtein",
+          "mikhail-voloshin",
+          "marco-peloso"
+        ],
+        "facultyUncertain": [
+          "thomas-f-tom-walsh"
+        ],
+        "postdocs": [
+          "lauren-pearce"
+        ],
+        "students": [
+          "daniel-schubring",
+          "alexandros-papageorgiou",
+          "minh-nguyen",
+          "andrew-miller",
+          "yusuf-buyukdag",
+          "caner-unal",
+          "jiaming-zheng",
+          "sergey-monin"
+        ]
+      }
+    },
+    {
+      "year": 2017,
+      "faculty": 7,
+      "facultyMax": 8,
+      "facultyUncertain": true,
+      "postdocs": 1,
+      "students": 8,
+      "estimatedPostdocs": 0,
+      "estimatedStudents": 2,
+      "members": {
+        "faculty": [
+          "keith-olive",
+          "mikhail-shifman",
+          "tony-gherghetta",
+          "serge-rudaz",
+          "arkady-vainshtein",
+          "mikhail-voloshin",
+          "marco-peloso"
+        ],
+        "facultyUncertain": [
+          "thomas-f-tom-walsh"
+        ],
+        "postdocs": [
+          "edwin-ireson"
+        ],
+        "students": [
+          "evgeny-kurianovych",
+          "daniel-schubring",
+          "sarunas-verner",
+          "alexandros-papageorgiou",
+          "minh-nguyen",
+          "andrew-miller",
+          "yusuf-buyukdag",
+          "caner-unal"
+        ]
+      }
+    },
+    {
+      "year": 2018,
+      "faculty": 7,
+      "facultyMax": 8,
+      "facultyUncertain": true,
+      "postdocs": 2,
+      "students": 8,
+      "estimatedPostdocs": 0,
+      "estimatedStudents": 3,
+      "members": {
+        "faculty": [
+          "keith-olive",
+          "mikhail-shifman",
+          "tony-gherghetta",
+          "serge-rudaz",
+          "arkady-vainshtein",
+          "mikhail-voloshin",
+          "marco-peloso"
+        ],
+        "facultyUncertain": [
+          "thomas-f-tom-walsh"
+        ],
+        "postdocs": [
+          "kunio-kaneta",
+          "edwin-ireson"
+        ],
+        "students": [
+          "chao-hsiang-sheu",
+          "evgeny-kurianovych",
+          "daniel-schubring",
+          "sarunas-verner",
+          "alexandros-papageorgiou",
+          "minh-nguyen",
+          "andrew-miller",
+          "yusuf-buyukdag"
+        ]
+      }
+    },
+    {
+      "year": 2019,
+      "faculty": 6,
+      "facultyMax": 7,
+      "facultyUncertain": true,
+      "postdocs": 2,
+      "students": 10,
+      "estimatedPostdocs": 0,
+      "estimatedStudents": 3,
+      "members": {
+        "faculty": [
+          "keith-olive",
+          "mikhail-shifman",
+          "tony-gherghetta",
+          "maxim-pospelov",
+          "serge-rudaz",
+          "mikhail-voloshin"
+        ],
+        "facultyUncertain": [
+          "thomas-f-tom-walsh"
+        ],
+        "postdocs": [
+          "matheus-hostert",
+          "kunio-kaneta"
+        ],
+        "students": [
+          "ravneet-bedi",
+          "ting-gao",
+          "chao-hsiang-sheu",
+          "evgeny-kurianovych",
+          "daniel-schubring",
+          "sarunas-verner",
+          "alexandros-papageorgiou",
+          "minh-nguyen",
+          "andrew-miller",
+          "yusuf-buyukdag"
+        ]
+      }
+    },
+    {
+      "year": 2020,
+      "faculty": 7,
+      "facultyMax": 8,
+      "facultyUncertain": true,
+      "postdocs": 3,
+      "students": 8,
+      "estimatedPostdocs": 0,
+      "estimatedStudents": 3,
+      "members": {
+        "faculty": [
+          "keith-olive",
+          "mikhail-shifman",
+          "tony-gherghetta",
+          "maxim-pospelov",
+          "zhen-liu",
+          "serge-rudaz",
+          "mikhail-voloshin"
+        ],
+        "facultyUncertain": [
+          "thomas-f-tom-walsh"
+        ],
+        "postdocs": [
+          "andrey-shkerin",
+          "raymond-co",
+          "matheus-hostert"
+        ],
+        "students": [
+          "ravneet-bedi",
+          "ting-gao",
+          "chao-hsiang-sheu",
+          "evgeny-kurianovych",
+          "daniel-schubring",
+          "sarunas-verner",
+          "alexandros-papageorgiou",
+          "minh-nguyen"
+        ]
+      }
+    },
+    {
+      "year": 2021,
+      "faculty": 6,
+      "facultyMax": 7,
+      "facultyUncertain": true,
+      "postdocs": 6,
+      "students": 9,
+      "estimatedPostdocs": 0,
+      "estimatedStudents": 3,
+      "members": {
+        "faculty": [
+          "keith-olive",
+          "mikhail-shifman",
+          "tony-gherghetta",
+          "maxim-pospelov",
+          "zhen-liu",
+          "serge-rudaz"
+        ],
+        "facultyUncertain": [
+          "thomas-f-tom-walsh"
+        ],
+        "postdocs": [
+          "kunfeng-lyu",
+          "mikhail-goykhman",
+          "yohei-ema",
+          "andrey-shkerin",
+          "raymond-co",
+          "matheus-hostert"
+        ],
+        "students": [
+          "arpon-paul",
+          "ishmam-mahbub",
+          "peiran-li",
+          "ravneet-bedi",
+          "ting-gao",
+          "chao-hsiang-sheu",
+          "evgeny-kurianovych",
+          "daniel-schubring",
+          "sarunas-verner"
+        ]
+      }
+    },
+    {
+      "year": 2022,
+      "faculty": 6,
+      "facultyMax": 7,
+      "facultyUncertain": true,
+      "postdocs": 7,
+      "students": 9,
+      "estimatedPostdocs": 0,
+      "estimatedStudents": 2,
+      "members": {
+        "faculty": [
+          "keith-olive",
+          "mikhail-shifman",
+          "tony-gherghetta",
+          "maxim-pospelov",
+          "zhen-liu",
+          "serge-rudaz"
+        ],
+        "facultyUncertain": [
+          "thomas-f-tom-walsh"
+        ],
+        "postdocs": [
+          "saarik-kalia",
+          "anupam-ray",
+          "kunfeng-lyu",
+          "yohei-ema",
+          "andrey-shkerin",
+          "raymond-co",
+          "matheus-hostert"
+        ],
+        "students": [
+          "samya-roychowdhury",
+          "stephen-henrich",
+          "arpon-paul",
+          "ishmam-mahbub",
+          "peiran-li",
+          "ravneet-bedi",
+          "ting-gao",
+          "chao-hsiang-sheu",
+          "evgeny-kurianovych"
+        ]
+      }
+    },
+    {
+      "year": 2023,
+      "faculty": 6,
+      "facultyMax": 7,
+      "facultyUncertain": true,
+      "postdocs": 8,
+      "students": 8,
+      "estimatedPostdocs": 0,
+      "estimatedStudents": 1,
+      "members": {
+        "faculty": [
+          "keith-olive",
+          "mikhail-shifman",
+          "tony-gherghetta",
+          "maxim-pospelov",
+          "zhen-liu",
+          "serge-rudaz"
+        ],
+        "facultyUncertain": [
+          "thomas-f-tom-walsh"
+        ],
+        "postdocs": [
+          "evgenii-ievlev",
+          "gongjun-choi",
+          "robert-mcgehee",
+          "wenqi-ke",
+          "saarik-kalia",
+          "anupam-ray",
+          "kunfeng-lyu",
+          "yohei-ema"
+        ],
+        "students": [
+          "samya-roychowdhury",
+          "stephen-henrich",
+          "arpon-paul",
+          "ishmam-mahbub",
+          "peiran-li",
+          "ravneet-bedi",
+          "ting-gao",
+          "chao-hsiang-sheu"
+        ]
+      }
+    },
+    {
+      "year": 2024,
+      "faculty": 6,
+      "facultyMax": 7,
+      "facultyUncertain": true,
+      "postdocs": 5,
+      "students": 8,
+      "estimatedPostdocs": 0,
+      "estimatedStudents": 0,
+      "members": {
+        "faculty": [
+          "keith-olive",
+          "mikhail-shifman",
+          "tony-gherghetta",
+          "maxim-pospelov",
+          "zhen-liu",
+          "serge-rudaz"
+        ],
+        "facultyUncertain": [
+          "thomas-f-tom-walsh"
+        ],
+        "postdocs": [
+          "evgenii-ievlev",
+          "gongjun-choi",
+          "robert-mcgehee",
+          "wenqi-ke",
+          "saarik-kalia"
+        ],
+        "students": [
+          "alexander-clarke",
+          "samya-roychowdhury",
+          "stephen-henrich",
+          "arpon-paul",
+          "ishmam-mahbub",
+          "peiran-li",
+          "ravneet-bedi",
+          "ting-gao"
+        ]
+      }
+    },
+    {
+      "year": 2025,
+      "faculty": 6,
+      "facultyMax": 7,
+      "facultyUncertain": true,
+      "postdocs": 4,
+      "students": 7,
+      "estimatedPostdocs": 0,
+      "estimatedStudents": 0,
+      "members": {
+        "faculty": [
+          "keith-olive",
+          "mikhail-shifman",
+          "tony-gherghetta",
+          "maxim-pospelov",
+          "zhen-liu",
+          "serge-rudaz"
+        ],
+        "facultyUncertain": [
+          "thomas-f-tom-walsh"
+        ],
+        "postdocs": [
+          "evgenii-ievlev",
+          "gongjun-choi",
+          "robert-mcgehee",
+          "wenqi-ke"
+        ],
+        "students": [
+          "zong-en-chen",
+          "alexander-clarke",
+          "samya-roychowdhury",
+          "stephen-henrich",
+          "arpon-paul",
+          "ishmam-mahbub",
+          "peiran-li"
+        ]
+      }
+    },
+    {
+      "year": 2026,
+      "faculty": 6,
+      "facultyMax": 7,
+      "facultyUncertain": true,
+      "postdocs": 2,
+      "students": 7,
+      "estimatedPostdocs": 0,
+      "estimatedStudents": 0,
+      "members": {
+        "faculty": [
+          "keith-olive",
+          "mikhail-shifman",
+          "tony-gherghetta",
+          "maxim-pospelov",
+          "zhen-liu",
+          "serge-rudaz"
+        ],
+        "facultyUncertain": [
+          "thomas-f-tom-walsh"
+        ],
+        "postdocs": [
+          "erwin-tanin",
+          "motoo-suzuki"
+        ],
+        "students": [
+          "zong-en-chen",
+          "alexander-clarke",
+          "samya-roychowdhury",
+          "stephen-henrich",
+          "arpon-paul",
+          "ishmam-mahbub",
+          "peiran-li"
+        ]
+      }
+    }
+  ],
+  "methods": [
+    "Non-emeritus faculty appointments by calendar year, with arrival and departure years included. The line counts records within documented appointment ranges.",
+    "The shaded range adds possible appointment years where appointment dates are unresolved. It is an archival date range, not a statistical confidence interval. Earlier unrecorded service and missing people may remain.",
+    "Postdocs and PhD students use academic years beginning in the year shown and ending the following June. Closed appointments count entry ≤ year < departure; incoming and outgoing summer cohorts do not overlap.",
+    "Where only one endpoint is recorded, the chart estimates three years for a postdoc and six years for PhD study, subject to documented exceptions. Estimated dates are not confirmed appointment or enrollment dates.",
+    "The chart begins in 1985 because earlier records are incomplete; earlier members remain in the roster. Coverage is still incomplete, especially before 2005. Missing records and approximate dates can change the annual counts. The 2026–27 trainee cohort is in progress.",
+    "Postdocs include postdoctoral fellows, including N3AS fellows, during their Minnesota appointments. Visitors remain in the directory but are not included in the postdoc or UMN PhD-student curves. Former faculty count during their UMN service, including colleagues who later became emeriti or died.",
+    "Annual staffing counts differ from the number of unique people in a selected period. Faculty calendar-year and trainee academic-year values are not added into one total.",
+    "Overview shows the complete roster, including earlier members and entries with unknown dates. Selecting a period narrows the chart and roster to recorded or explicitly estimated intervals overlapping that selection."
+  ]
+}

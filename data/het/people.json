@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-24",
+  "updated": "2026-12-03",
   "people": [
     {
       "slug": "keith-olive",
@@ -10,7 +10,17 @@
       "end": null,
       "atMinnesota": true,
       "profile": "https://cse.umn.edu/physics/keith-olive",
-      "title": "Distinguished McKnight University Professor"
+      "title": "Distinguished McKnight University Professor",
+      "current": true,
+      "appointmentStatus": "current",
+      "episodes": [
+        {
+          "role": "Faculty",
+          "start": 1985,
+          "end": null,
+          "ongoing": true
+        }
+      ]
     },
     {
       "slug": "mikhail-shifman",
@@ -21,7 +31,17 @@
       "end": null,
       "atMinnesota": true,
       "profile": "https://cse.umn.edu/physics/mikhail-shifman",
-      "title": "Regents Professor"
+      "title": "Regents Professor",
+      "current": true,
+      "appointmentStatus": "current",
+      "episodes": [
+        {
+          "role": "Faculty",
+          "start": 1990,
+          "end": null,
+          "ongoing": true
+        }
+      ]
     },
     {
       "slug": "tony-gherghetta",
@@ -37,12 +57,14 @@
         {
           "role": "Faculty",
           "start": 2002,
-          "end": 2008
+          "end": 2008,
+          "ongoing": false
         },
         {
           "role": "Faculty",
           "start": 2013,
-          "end": null
+          "end": null,
+          "ongoing": true
         }
       ],
       "careers": [
@@ -51,7 +73,9 @@
           "position": "Professor and ARC Federation Fellow, University of Melbourne (2008–2013)",
           "source": "https://cse.umn.edu/college/news/umn-college-science-and-engineering-welcomes-23-new-faculty"
         }
-      ]
+      ],
+      "current": true,
+      "appointmentStatus": "current"
     },
     {
       "slug": "maxim-pospelov",
@@ -67,9 +91,12 @@
         {
           "role": "Faculty",
           "start": 2019,
-          "end": null
+          "end": null,
+          "ongoing": true
         }
-      ]
+      ],
+      "current": true,
+      "appointmentStatus": "current"
     },
     {
       "slug": "zhen-liu",
@@ -79,8 +106,18 @@
       "start": 2020,
       "end": null,
       "atMinnesota": true,
-      "profile": "https://zhenliu.net/cv/",
-      "title": "Associate Professor"
+      "profile": "https://zhenliu.net/",
+      "title": "Associate Professor",
+      "current": true,
+      "appointmentStatus": "current",
+      "episodes": [
+        {
+          "role": "Faculty",
+          "start": 2020,
+          "end": null,
+          "ongoing": true
+        }
+      ]
     },
     {
       "slug": "serge-rudaz",
@@ -91,7 +128,19 @@
       "end": null,
       "atMinnesota": true,
       "profile": "https://cse.umn.edu/physics/serge-rudaz",
-      "title": "Morse-Alumni University Distinguished Teaching Professor"
+      "title": "Morse-Alumni University Distinguished Teaching Professor",
+      "current": true,
+      "appointmentStatus": "current",
+      "episodes": [
+        {
+          "role": "Faculty",
+          "start": 1984,
+          "end": null,
+          "ongoing": true,
+          "startIsDocumentedBy": true
+        }
+      ],
+      "periodNote": "Documented at Minnesota by 1984; the exact appointment start is not established."
     },
     {
       "slug": "donald-r-yennie",
@@ -107,6 +156,16 @@
           "label": "First position after UMN",
           "position": "Professor, Cornell University (1964–1993)",
           "source": "https://www.lns.cornell.edu/Research/ParticleTheory/TheoryFaculty.html"
+        }
+      ],
+      "current": false,
+      "appointmentStatus": "deceased",
+      "episodes": [
+        {
+          "role": "Faculty",
+          "start": 1957,
+          "end": 1964,
+          "ongoing": false
         }
       ]
     },
@@ -124,6 +183,16 @@
           "label": "Last appointment",
           "position": "Professor, University of Minnesota (retired 1997)",
           "source": "https://cse.umn.edu/ftpi/stephen-g-gasiorowicz"
+        }
+      ],
+      "current": false,
+      "appointmentStatus": "deceased",
+      "episodes": [
+        {
+          "role": "Faculty",
+          "start": 1961,
+          "end": 1997,
+          "ongoing": false
         }
       ]
     },
@@ -147,6 +216,16 @@
           "position": "Professor Emeritus, University of Chicago",
           "source": "https://physics.uchicago.edu/people/emeriti-faculty/"
         }
+      ],
+      "current": false,
+      "appointmentStatus": "deceased",
+      "episodes": [
+        {
+          "role": "Faculty",
+          "start": 1969,
+          "end": 1982,
+          "ongoing": false
+        }
       ]
     },
     {
@@ -158,7 +237,20 @@
       "end": null,
       "atMinnesota": true,
       "profile": "https://cse.umn.edu/physics/thomas-walsh",
-      "title": "Professor Emeritus"
+      "title": "Professor Emeritus",
+      "current": false,
+      "appointmentStatus": "emeritus",
+      "episodes": [
+        {
+          "role": "Faculty",
+          "start": 1983,
+          "end": null,
+          "ongoing": false,
+          "endUnknown": true,
+          "latestYear": 2026
+        }
+      ],
+      "periodNote": "Retirement year is not established; currently Professor Emeritus."
     },
     {
       "slug": "yutaka-hosotani",
@@ -179,6 +271,16 @@
           "label": "Current position",
           "position": "Professor Emeritus, The University of Osaka",
           "source": "https://kabuto.phys.sci.osaka-u.ac.jp/~hosotani/"
+        }
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Faculty",
+          "start": 1984,
+          "end": 2000,
+          "ongoing": false
         }
       ]
     },
@@ -202,7 +304,18 @@
           "position": "Professor Emeritus, University of Washington",
           "source": "https://phys.washington.edu/people/larry-mclerran"
         }
-      ]
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Faculty",
+          "start": 1988,
+          "end": 2000,
+          "ongoing": false
+        }
+      ],
+      "periodNote": "Appointment dates differ between institutional records."
     },
     {
       "slug": "arkady-vainshtein",
@@ -218,14 +331,19 @@
         {
           "role": "Faculty",
           "start": 1990,
-          "end": 2018
+          "end": 2018,
+          "ongoing": false
         },
         {
           "role": "Faculty",
           "start": 2018,
-          "end": null
+          "end": null,
+          "ongoing": true,
+          "status": "emeritus"
         }
-      ]
+      ],
+      "current": false,
+      "appointmentStatus": "emeritus"
     },
     {
       "slug": "mikhail-voloshin",
@@ -241,6 +359,16 @@
           "label": "Last appointment",
           "position": "Professor, University of Minnesota",
           "source": "https://cse.umn.edu/physics/news/mikhail-misha-voloshin-1953-2020"
+        }
+      ],
+      "current": false,
+      "appointmentStatus": "deceased",
+      "episodes": [
+        {
+          "role": "Faculty",
+          "start": 1990,
+          "end": 2020,
+          "ongoing": false
         }
       ]
     },
@@ -259,6 +387,16 @@
           "position": "Professor, University of Padova",
           "source": "https://www.unipd.it/contatti/marco.peloso"
         }
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Faculty",
+          "start": 2004,
+          "end": 2018,
+          "ongoing": false
+        }
       ]
     },
     {
@@ -269,7 +407,20 @@
       "start": 1965,
       "end": null,
       "atMinnesota": false,
-      "profile": ""
+      "profile": "",
+      "current": false,
+      "appointmentStatus": "deceased",
+      "episodes": [
+        {
+          "role": "Faculty",
+          "start": 1965,
+          "end": null,
+          "ongoing": false,
+          "endUnknown": true,
+          "latestYear": 1996
+        }
+      ],
+      "periodNote": "Retirement year is not established; recorded as emeritus by 1996–97."
     },
     {
       "slug": "erwin-tanin",
@@ -280,7 +431,17 @@
       "end": null,
       "atMinnesota": true,
       "profile": "https://inspirehep.net/authors/1616465",
-      "title": "N3AS Fellow"
+      "title": "N3AS Fellow",
+      "current": true,
+      "appointmentStatus": "current",
+      "episodes": [
+        {
+          "role": "Postdoc",
+          "start": 2026,
+          "end": null,
+          "ongoing": true
+        }
+      ]
     },
     {
       "slug": "motoo-suzuki",
@@ -291,7 +452,17 @@
       "end": null,
       "atMinnesota": true,
       "profile": "https://inspirehep.net/authors/1696923",
-      "title": "Postdoctoral Researcher"
+      "title": "Postdoctoral Researcher",
+      "current": true,
+      "appointmentStatus": "current",
+      "episodes": [
+        {
+          "role": "Postdoc",
+          "start": 2026,
+          "end": null,
+          "ongoing": true
+        }
+      ]
     },
     {
       "slug": "evgenii-ievlev",
@@ -306,6 +477,16 @@
         {
           "label": "First position after UMN",
           "position": "The Chinese University of Hong Kong, Shenzhen"
+        }
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Postdoc",
+          "start": 2023,
+          "end": 2026,
+          "ongoing": false
         }
       ]
     },
@@ -329,6 +510,16 @@
           "position": "Junior Chief Investigator, Institute for Basic Science",
           "source": "https://cse.umn.edu/ftpi/former-researchers"
         }
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Postdoc",
+          "start": 2023,
+          "end": 2026,
+          "ongoing": false
+        }
       ]
     },
     {
@@ -339,7 +530,17 @@
       "start": 2023,
       "end": 2026,
       "atMinnesota": false,
-      "profile": "https://inspirehep.net/authors/1653402"
+      "profile": "https://inspirehep.net/authors/1653402",
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Postdoc",
+          "start": 2023,
+          "end": 2026,
+          "ongoing": false
+        }
+      ]
     },
     {
       "slug": "wenqi-ke",
@@ -360,6 +561,16 @@
           "label": "Current position",
           "position": "Postdoctoral Researcher, IFAE, Barcelona",
           "source": "https://www.ifae.es/groups/theory/"
+        }
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Postdoc",
+          "start": 2023,
+          "end": 2026,
+          "ongoing": false
         }
       ]
     },
@@ -383,6 +594,49 @@
           "position": "Kadanoff Fellow, University of Chicago",
           "source": "https://litp.uchicago.edu/people/profile/saarik-kalia/"
         }
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Postdoc",
+          "start": 2022,
+          "end": 2025,
+          "ongoing": false
+        }
+      ]
+    },
+    {
+      "slug": "anupam-ray",
+      "name": "Anupam Ray",
+      "role": "Postdoc",
+      "period": "2022–2024",
+      "start": 2022,
+      "end": 2024,
+      "atMinnesota": false,
+      "current": false,
+      "appointmentStatus": "former",
+      "profile": "https://mcdonaldinstitute.ca/anupam-ray/",
+      "title": "N3AS Fellow",
+      "careers": [
+        {
+          "label": "First position after UMN",
+          "position": "N3AS Fellow, University of California, Berkeley (2024–2025)",
+          "source": "https://n3as.berkeley.edu/p/fellow/anupam-ray/"
+        },
+        {
+          "label": "Current position",
+          "position": "Theory Fellow, McDonald Institute, Queen’s University; associate postdoctoral position, Perimeter Institute",
+          "source": "https://mcdonaldinstitute.ca/anupam-ray/"
+        }
+      ],
+      "episodes": [
+        {
+          "role": "Postdoc",
+          "start": 2022,
+          "end": 2024,
+          "ongoing": false
+        }
       ]
     },
     {
@@ -405,6 +659,16 @@
           "position": "Postdoctoral Researcher, University of Oklahoma",
           "source": "https://www.ou.edu/cas/physics-astronomy/people/directory/post-docs/kunfeng-lyu"
         }
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Postdoc",
+          "start": 2021,
+          "end": 2024,
+          "ongoing": false
+        }
       ]
     },
     {
@@ -421,6 +685,16 @@
           "label": "Latest known position",
           "position": "Quantitative Finance Analyst, Bank of America",
           "source": "https://cse.umn.edu/ftpi/former-researchers"
+        }
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Postdoc",
+          "start": 2021,
+          "end": 2022,
+          "ongoing": false
         }
       ]
     },
@@ -444,6 +718,16 @@
           "position": "Assistant Professor, University of Florida",
           "source": "https://phys.ufl.edu/People/Faculty/"
         }
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Postdoc",
+          "start": 2021,
+          "end": 2024,
+          "ongoing": false
+        }
       ]
     },
     {
@@ -464,6 +748,16 @@
           "label": "Current position",
           "position": "Postdoctoral Researcher, Perimeter Institute",
           "source": "https://perimeterinstitute.ca/people/andrey-shkerin"
+        }
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Postdoc",
+          "start": 2020,
+          "end": 2023,
+          "ongoing": false
         }
       ]
     },
@@ -487,6 +781,16 @@
           "position": "Assistant Professor, Indiana University",
           "source": "https://physics.indiana.edu/about/directory/all-faculty-scientists/co-raymond.html"
         }
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Postdoc",
+          "start": 2020,
+          "end": 2023,
+          "ongoing": false
+        }
       ]
     },
     {
@@ -508,6 +812,16 @@
           "label": "Current position",
           "position": "Assistant Professor, University of Iowa",
           "source": "https://physics.uiowa.edu/people/matheus-hostert"
+        }
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Postdoc",
+          "start": 2019,
+          "end": 2023,
+          "ongoing": false
         }
       ]
     },
@@ -531,6 +845,16 @@
           "position": "Assistant Professor, Niigata University",
           "source": "https://researchers.adm.niigata-u.ac.jp/html/200003343_en.html"
         }
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Postdoc",
+          "start": 2018,
+          "end": 2020,
+          "ongoing": false
+        }
       ]
     },
     {
@@ -547,6 +871,16 @@
           "label": "Latest known position",
           "position": "Developer, Kamael",
           "source": "https://cse.umn.edu/ftpi/former-researchers"
+        }
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Postdoc",
+          "start": 2017,
+          "end": 2019,
+          "ongoing": false
         }
       ]
     },
@@ -570,6 +904,16 @@
           "position": "Director of Research Development, James Madison University",
           "source": "https://www.jmu.edu/news/research/2026/09-30-ord-qa.shtml"
         }
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Postdoc",
+          "start": 2014,
+          "end": 2017,
+          "ongoing": false
+        }
       ]
     },
     {
@@ -591,6 +935,16 @@
           "position": "Assistant Professor, University of Tokyo",
           "source": "https://www-hep.phys.s.u-tokyo.ac.jp/en/members.html"
         }
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Postdoc",
+          "start": 2014,
+          "end": 2016,
+          "ongoing": false
+        }
       ]
     },
     {
@@ -601,7 +955,17 @@
       "start": 2014,
       "end": 2016,
       "atMinnesota": false,
-      "profile": "https://inspirehep.net/authors/1051161"
+      "profile": "https://inspirehep.net/authors/1051161",
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Postdoc",
+          "start": 2014,
+          "end": 2016,
+          "ongoing": false
+        }
+      ]
     },
     {
       "slug": "aleksey-cherman",
@@ -623,6 +987,16 @@
           "position": "Associate Professor, University of Minnesota",
           "source": "https://cse.umn.edu/physics/aleksey-cherman"
         }
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Postdoc",
+          "start": 2012,
+          "end": 2015,
+          "ongoing": false
+        }
       ]
     },
     {
@@ -640,6 +1014,16 @@
           "position": "Associate Professor, University of Groningen",
           "source": "https://www.rug.nl/staff/e.dimastrogiovanni/research?lang=en"
         }
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Postdoc",
+          "start": 2012,
+          "end": 2014,
+          "ongoing": false
+        }
       ]
     },
     {
@@ -654,13 +1038,28 @@
       "careers": [
         {
           "label": "First position after UMN",
-          "position": "Assistant Professor, Korea Institute for Advanced Study",
-          "source": "https://journals.aps.org/prd/staff"
+          "position": "Assistant Professor, Korea Institute for Advanced Study (2015–2019)",
+          "source": "https://tdli.sjtu.edu.cn/en/people/41249/jason-evans"
         },
         {
-          "label": "Current position",
+          "label": "Latest known academic appointment",
+          "position": "T. D. Lee Fellow, Tsung-Dao Lee Institute, Shanghai Jiao Tong University",
+          "source": "https://tdli.sjtu.edu.cn/en/people/41249/jason-evans"
+        },
+        {
+          "label": "Editorial role",
           "position": "Associate Editor, Physical Review D, American Physical Society",
           "source": "https://journals.aps.org/prd/staff"
+        }
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Postdoc",
+          "start": 2012,
+          "end": 2015,
+          "ongoing": false
         }
       ]
     },
@@ -672,7 +1071,17 @@
       "start": 2011,
       "end": 2013,
       "atMinnesota": false,
-      "profile": "https://inspirehep.net/authors/1247380"
+      "profile": "https://inspirehep.net/authors/1247380",
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Postdoc",
+          "start": 2011,
+          "end": 2013,
+          "ongoing": false
+        }
+      ]
     },
     {
       "slug": "pavel-a-bolokhov",
@@ -682,7 +1091,17 @@
       "start": 2011,
       "end": 2013,
       "atMinnesota": false,
-      "profile": "https://inspirehep.net/authors/1042452"
+      "profile": "https://inspirehep.net/authors/1042452",
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Postdoc",
+          "start": 2011,
+          "end": 2013,
+          "ongoing": false
+        }
+      ]
     },
     {
       "slug": "neil-barnaby",
@@ -692,7 +1111,17 @@
       "start": 2010,
       "end": 2012,
       "atMinnesota": false,
-      "profile": "https://inspirehep.net/authors/1025231"
+      "profile": "https://inspirehep.net/authors/1025231",
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Postdoc",
+          "start": 2010,
+          "end": 2012,
+          "ongoing": false
+        }
+      ]
     },
     {
       "slug": "azar-mustafayev",
@@ -714,6 +1143,16 @@
           "position": "Quantitative Analyst, U.S. Bank",
           "source": "https://cse.umn.edu/ftpi/former-researchers"
         }
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Postdoc",
+          "start": 2009,
+          "end": 2012,
+          "ongoing": false
+        }
       ]
     },
     {
@@ -730,6 +1169,16 @@
           "label": "First position after UMN",
           "position": "Postdoctoral Researcher, University of Pisa",
           "source": "https://inspirehep.net/authors/1040379"
+        }
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Postdoc",
+          "start": 2009,
+          "end": 2011,
+          "ongoing": false
         }
       ]
     },
@@ -748,6 +1197,16 @@
           "position": "Professor, Hokkaido University",
           "source": "https://orange.ep.sci.hokudai.ac.jp/~cosmo/en/intro_member.html"
         }
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Postdoc",
+          "start": 2008,
+          "end": 2009,
+          "ongoing": false
+        }
       ]
     },
     {
@@ -765,6 +1224,16 @@
           "position": "Associate Professor, Universidad Complutense de Madrid",
           "asOf": "2022",
           "source": "https://fisicas.ucm.es/data/cont/docs/18-2022-12-23-CV_2022_v2_Cembranos.pdf"
+        }
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Postdoc",
+          "start": 2007,
+          "end": 2010,
+          "ongoing": false
         }
       ]
     },
@@ -788,6 +1257,16 @@
           "position": "Associate Professor, University of Pisa",
           "source": "https://www.unipi.it/ateneo/organizzazione/persone/stefano-bolognesi-103675/"
         }
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Postdoc",
+          "start": 2007,
+          "end": 2009,
+          "ongoing": false
+        }
       ]
     },
     {
@@ -804,6 +1283,16 @@
           "label": "First position after UMN",
           "position": "Postdoctoral Researcher, Stockholm University",
           "source": "https://inspirehep.net/authors/1036220"
+        }
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Postdoc",
+          "start": 2006,
+          "end": 2009,
+          "ongoing": false
         }
       ]
     },
@@ -828,6 +1317,16 @@
           "asOf": "2024",
           "source": "https://indico-tdli.sjtu.edu.cn/event/2785/?print=1"
         }
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Postdoc",
+          "start": 2006,
+          "end": 2008,
+          "ongoing": false
+        }
       ]
     },
     {
@@ -850,6 +1349,16 @@
           "position": "Professor and Associate Department Head, Rensselaer Polytechnic Institute",
           "source": "https://faculty.rpi.edu/joel-giedt"
         }
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Postdoc",
+          "start": 2005,
+          "end": 2007,
+          "ongoing": false
+        }
       ]
     },
     {
@@ -866,6 +1375,16 @@
           "label": "Latest known position",
           "position": "Researcher, CQUeST, Sogang University",
           "source": "https://cse.umn.edu/ftpi/former-researchers"
+        }
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Postdoc",
+          "start": 2005,
+          "end": 2007,
+          "ongoing": false
         }
       ]
     },
@@ -889,6 +1408,16 @@
           "position": "Assistant Professor, University of Lisbon",
           "source": "https://www.cienciavitae.pt/portal/0018-FD2E-0B03"
         }
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Postdoc",
+          "start": 2004,
+          "end": 2006,
+          "ongoing": false
+        }
       ]
     },
     {
@@ -910,6 +1439,16 @@
           "label": "Current position",
           "position": "Associate Professor, Università Cattolica del Sacro Cuore, Brescia",
           "source": "https://publires.unicatt.it/en/persons/roberto-auzzi-2/"
+        }
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Postdoc",
+          "start": 2004,
+          "end": 2006,
+          "ongoing": false
         }
       ]
     },
@@ -933,6 +1472,16 @@
           "position": "Professor, University of Edinburgh",
           "source": "https://www.ph.ed.ac.uk/particle-physics-theory/people"
         }
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Postdoc",
+          "start": 2003,
+          "end": 2005,
+          "ongoing": false
+        }
       ]
     },
     {
@@ -954,6 +1503,16 @@
           "label": "Current position",
           "position": "Senior Lecturer, Rotterdam University of Applied Sciences",
           "source": "https://www.hogeschoolrotterdam.nl/onderzoek/lectoren/zorginnovatie/hoofddocenten/stefan-groot-nibbelink/"
+        }
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Postdoc",
+          "start": 2003,
+          "end": 2005,
+          "ongoing": false
         }
       ]
     },
@@ -977,6 +1536,16 @@
           "position": "Associate Professor, National and Kapodistrian University of Athens",
           "source": "https://cse.umn.edu/ftpi/former-researchers"
         }
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Postdoc",
+          "start": 2002,
+          "end": 2006,
+          "ongoing": false
+        }
       ]
     },
     {
@@ -993,6 +1562,16 @@
           "label": "First position after UMN",
           "position": "Postdoctoral researcher, University of Victoria",
           "source": "https://inspirehep.net/authors/990342"
+        }
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Postdoc",
+          "start": 2001,
+          "end": 2004,
+          "ongoing": false
         }
       ]
     },
@@ -1017,6 +1596,16 @@
           "asOf": "2024",
           "source": "https://fens.sabanciuniv.edu/en/prof-dr-durmus-ali-demir"
         }
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Postdoc",
+          "start": 2000,
+          "end": 2003,
+          "ongoing": false
+        }
       ]
     },
     {
@@ -1038,6 +1627,16 @@
           "label": "Current position",
           "position": "Professor, New York University",
           "source": "https://bulletins.nyu.edu/nyu/faculty-information/"
+        }
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Postdoc",
+          "start": 2000,
+          "end": 2002,
+          "ongoing": false
         }
       ]
     },
@@ -1061,7 +1660,18 @@
           "position": "Data scientist and AI specialist, IAV GmbH; Privatdozent, Heidelberg University",
           "source": "https://www.thphys.uni-heidelberg.de/~hofmann/CV_Ralf_Hofmann_2026.pdf"
         }
-      ]
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Postdoc",
+          "start": 2000,
+          "end": 2000,
+          "ongoing": false
+        }
+      ],
+      "periodNote": "January–December 2000; the annual chart counts the cohort ending June 2000."
     },
     {
       "slug": "tonnis-ter-veldhuis",
@@ -1077,6 +1687,16 @@
           "label": "Current position",
           "position": "Professor, Macalester College",
           "source": "https://www.macalester.edu/physics-astronomy/facultystaff/tonnisterveldhuis/"
+        }
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Postdoc",
+          "start": 1999,
+          "end": 2002,
+          "ongoing": false
         }
       ]
     },
@@ -1100,6 +1720,16 @@
           "position": "Professor of Physics and Astronomy, University of Victoria",
           "source": "https://www.uvic.ca/science/physics/people/people/faculty/ritz_adam.php"
         }
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Postdoc",
+          "start": 1998,
+          "end": 1999,
+          "ongoing": false
+        }
       ]
     },
     {
@@ -1121,6 +1751,16 @@
           "label": "Current position",
           "position": "Professor, University of Liverpool",
           "source": "https://www.liverpool.ac.uk/people/alon-faraggi"
+        }
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Postdoc",
+          "start": 1998,
+          "end": 2000,
+          "ongoing": false
         }
       ]
     },
@@ -1144,6 +1784,16 @@
           "position": "Professor, University of Ioannina",
           "source": "https://theory.physics.uoi.gr/people/"
         }
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Postdoc",
+          "start": 1998,
+          "end": 2000,
+          "ongoing": false
+        }
       ]
     },
     {
@@ -1166,6 +1816,16 @@
           "position": "Professor, The Ohio State University",
           "source": "https://www.asc.ohio-state.edu/kovchegov.1/my_CV.pdf"
         }
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Postdoc",
+          "start": 1998,
+          "end": 1999,
+          "ongoing": false
+        }
       ]
     },
     {
@@ -1182,6 +1842,16 @@
           "label": "Current position",
           "position": "Professor, University of Illinois Urbana-Champaign",
           "source": "https://astro.illinois.edu/research/areas/cosmology"
+        }
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Postdoc",
+          "start": 1997,
+          "end": 1999,
+          "ongoing": false
         }
       ]
     },
@@ -1205,6 +1875,16 @@
           "position": "Professor, Nagoya University",
           "source": "https://profs.provost.nagoya-u.ac.jp/html/100003909_en.html"
         }
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Postdoc",
+          "start": 1996,
+          "end": 1997,
+          "ongoing": false
+        }
       ]
     },
     {
@@ -1226,6 +1906,16 @@
           "label": "Current position",
           "position": "Professor and Macdonald Chair, McGill University",
           "source": "https://www.physics.mcgill.ca/people/faculty-a.html"
+        }
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Postdoc",
+          "start": 1995,
+          "end": 1998,
+          "ongoing": false
         }
       ]
     },
@@ -1249,6 +1939,16 @@
           "position": "Professor, University of Connecticut",
           "source": "https://physics.uconn.edu/person/alexander-kovner/"
         }
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Postdoc",
+          "start": 1994,
+          "end": 1997,
+          "ongoing": false
+        }
       ]
     },
     {
@@ -1265,6 +1965,16 @@
           "label": "Current position",
           "position": "Associate Professor and Director, Centre for Theoretical and Mathematical Physics, University of Cape Town",
           "source": "https://science.uct.ac.za/department-physics/people-academic-staff/heribert-weigert"
+        }
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Postdoc",
+          "start": 1994,
+          "end": 1996,
+          "ongoing": false
         }
       ]
     },
@@ -1289,6 +1999,16 @@
           "asOf": "2026",
           "source": "https://akademiakopernikanska.gov.pl/en/coming-soon-to-nauka-to-lubie-a-debate-on-astronomy-with-members-of-the-nicolaus-copernicus-academy/"
         }
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Postdoc",
+          "start": 1994,
+          "end": 1996,
+          "ongoing": false
+        }
       ]
     },
     {
@@ -1306,6 +2026,16 @@
           "position": "Managing Director, Credit Suisse",
           "source": "https://cse.umn.edu/ftpi/former-researchers"
         }
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Postdoc",
+          "start": 1994,
+          "end": 1997,
+          "ongoing": false
+        }
       ]
     },
     {
@@ -1322,6 +2052,16 @@
           "label": "Current position",
           "position": "Professor, Bielefeld University",
           "source": "https://www.uni-bielefeld.de/fakultaeten/physik/studium-und-lehre/studienberatung/"
+        }
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Postdoc",
+          "start": 1993,
+          "end": 1996,
+          "ongoing": false
         }
       ]
     },
@@ -1345,6 +2085,16 @@
           "position": "Professor, McGill University",
           "source": "https://www.physics.mcgill.ca/people/faculty-f.html"
         }
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Postdoc",
+          "start": 1993,
+          "end": 1995,
+          "ongoing": false
+        }
       ]
     },
     {
@@ -1366,6 +2116,16 @@
           "label": "Current position",
           "position": "Professor, University of Jyväskylä",
           "source": "https://www.jyu.fi/fi/henkilot/kimmo-kainulainen"
+        }
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Postdoc",
+          "start": 1993,
+          "end": 1994,
+          "ongoing": false
         }
       ]
     },
@@ -1389,6 +2149,16 @@
           "position": "Associate Professor, University of Turin; Senior Research Fellow, San Raffaele Center for Omics Sciences",
           "source": "https://research.hsr.it/en/centers/omics-sciences/paolo-provero.html"
         }
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Postdoc",
+          "start": 1992,
+          "end": 1994,
+          "ongoing": false
+        }
       ]
     },
     {
@@ -1410,6 +2180,16 @@
           "label": "Current position",
           "position": "Distinguished Scientist, Brookhaven National Laboratory",
           "source": "https://www.bnl.gov/staff/Rvenugopalan/"
+        }
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Postdoc",
+          "start": 1992,
+          "end": 1994,
+          "ongoing": false
         }
       ]
     },
@@ -1433,6 +2213,16 @@
           "position": "Senior Lecturer on Physics and Senior Research Scientist in Physics, Harvard University",
           "source": "https://www.physics.harvard.edu/people/facpages/paban"
         }
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Postdoc",
+          "start": 1992,
+          "end": 1994,
+          "ongoing": false
+        }
       ]
     },
     {
@@ -1454,6 +2244,16 @@
           "label": "Current position",
           "position": "QUC KIAS Senior Fellow, Korea Institute for Advanced Study",
           "source": "https://www.kias.re.kr/kias/people/faculty/viewMember.do?memberId=10214&menuNo=408002&pageIndex=&trget=listFaculty"
+        }
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Postdoc",
+          "start": 1991,
+          "end": 1994,
+          "ongoing": false
         }
       ]
     },
@@ -1477,6 +2277,16 @@
           "position": "Professor, University of Geneva",
           "source": "https://gwsc.unige.ch/members/"
         }
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Postdoc",
+          "start": 1990,
+          "end": 1991,
+          "ongoing": false
+        }
       ]
     },
     {
@@ -1498,6 +2308,16 @@
           "label": "Current position",
           "position": "Raja Ramanna Chair Professor, Institute of Physics, Bhubaneswar",
           "source": "https://www.iopb.res.in/~ajit/"
+        }
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Postdoc",
+          "start": 1989,
+          "end": 1992,
+          "ongoing": false
         }
       ]
     },
@@ -1522,6 +2342,16 @@
           "asOf": "2025",
           "source": "https://indicocquest.sogang.ac.kr/event/36/registrations/participants"
         }
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Postdoc",
+          "start": 1989,
+          "end": 1990,
+          "ongoing": false
+        }
       ]
     },
     {
@@ -1538,6 +2368,16 @@
           "label": "Current position",
           "position": "Reader, Lancaster University",
           "source": "https://www.lancaster.ac.uk/physics/about-us/people/john-mcdonald"
+        }
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Postdoc",
+          "start": 1989,
+          "end": 1990,
+          "ongoing": false
         }
       ]
     },
@@ -1561,6 +2401,16 @@
           "position": "Fried, Frank, Harris, Shriver & Jacobson LLP",
           "source": "https://inspirehep.net/authors/1011227"
         }
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Postdoc",
+          "start": 1989,
+          "end": 1992,
+          "ongoing": false
+        }
       ]
     },
     {
@@ -1582,6 +2432,16 @@
           "label": "Current position",
           "position": "Professor, University of Missouri–St. Louis",
           "source": "https://www.umsl.edu/mpas/directory/flores-ricardo.html"
+        }
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Postdoc",
+          "start": 1988,
+          "end": 1990,
+          "ongoing": false
         }
       ]
     },
@@ -1605,6 +2465,16 @@
           "position": "Director, High Energy Density Science Center, Lawrence Livermore National Laboratory",
           "source": "https://heds-center.llnl.gov/contact-us"
         }
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Postdoc",
+          "start": 1986,
+          "end": 1989,
+          "ongoing": false
+        }
       ]
     },
     {
@@ -1621,6 +2491,16 @@
           "label": "First position after UMN",
           "position": "Texas A&M University"
         }
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Postdoc",
+          "start": 1986,
+          "end": 1989,
+          "ongoing": false
+        }
       ]
     },
     {
@@ -1631,7 +2511,17 @@
       "start": 1985,
       "end": 1990,
       "atMinnesota": false,
-      "profile": "https://inspirehep.net/authors/1014404"
+      "profile": "https://inspirehep.net/authors/1014404",
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Postdoc",
+          "start": 1985,
+          "end": 1990,
+          "ongoing": false
+        }
+      ]
     },
     {
       "slug": "david-reiss",
@@ -1653,6 +2543,50 @@
           "position": "Mathematica consultant",
           "source": "https://education.wolfram.com/summer-research-institute/faculty/2012/"
         }
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Postdoc",
+          "start": 1983,
+          "end": 1987,
+          "ongoing": false
+        }
+      ]
+    },
+    {
+      "slug": "yuxin-liu",
+      "name": "Yuxin Liu",
+      "role": "Visitor",
+      "period": "March 2025–February 2026",
+      "start": 2025,
+      "end": 2026,
+      "atMinnesota": false,
+      "current": false,
+      "appointmentStatus": "former",
+      "profile": "https://zhenliu.net/mentoring/",
+      "title": "Visiting graduate student (UCAS fellowship)",
+      "careers": [
+        {
+          "label": "First position after UMN",
+          "position": "Postdoctoral researcher, Theory Division, Fermilab (2026)",
+          "source": "https://zhenliu.net/mentoring/"
+        },
+        {
+          "label": "Latest known position",
+          "position": "Postdoctoral researcher, Theory Division, Fermilab",
+          "asOf": "2026",
+          "source": "https://zhenliu.net/mentoring/"
+        }
+      ],
+      "episodes": [
+        {
+          "role": "Visitor",
+          "start": 2025,
+          "end": 2026,
+          "ongoing": false
+        }
       ]
     },
     {
@@ -1664,18 +2598,32 @@
       "end": null,
       "atMinnesota": false,
       "profile": "",
-      "title": "Long-term visitor"
+      "title": "Long-term visitor",
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [],
+      "datesUnknown": true
     },
     {
       "slug": "zong-en-chen",
       "name": "Zong-En Chen",
       "role": "Student",
       "period": "Current graduate student",
-      "start": null,
+      "start": 2025,
       "end": null,
       "atMinnesota": true,
       "profile": "https://inspirehep.net/authors/2734778",
-      "title": "Graduate student"
+      "title": "Graduate student",
+      "current": true,
+      "appointmentStatus": "current",
+      "episodes": [
+        {
+          "role": "Student",
+          "start": 2025,
+          "end": null,
+          "ongoing": true
+        }
+      ]
     },
     {
       "slug": "alexander-clarke",
@@ -1686,7 +2634,17 @@
       "end": null,
       "atMinnesota": true,
       "profile": "https://inspirehep.net/authors/3140371",
-      "title": "Graduate student"
+      "title": "Graduate student",
+      "current": true,
+      "appointmentStatus": "current",
+      "episodes": [
+        {
+          "role": "Student",
+          "start": 2024,
+          "end": null,
+          "ongoing": true
+        }
+      ]
     },
     {
       "slug": "samya-roychowdhury",
@@ -1697,7 +2655,17 @@
       "end": null,
       "atMinnesota": true,
       "profile": "https://inspirehep.net/authors/3140557",
-      "title": "Graduate student"
+      "title": "Graduate student",
+      "current": true,
+      "appointmentStatus": "current",
+      "episodes": [
+        {
+          "role": "Student",
+          "start": 2022,
+          "end": null,
+          "ongoing": true
+        }
+      ]
     },
     {
       "slug": "stephen-henrich",
@@ -1708,7 +2676,17 @@
       "end": null,
       "atMinnesota": true,
       "profile": "https://inspirehep.net/authors/2920608",
-      "title": "Graduate student"
+      "title": "Graduate student",
+      "current": true,
+      "appointmentStatus": "current",
+      "episodes": [
+        {
+          "role": "Student",
+          "start": 2022,
+          "end": null,
+          "ongoing": true
+        }
+      ]
     },
     {
       "slug": "arpon-paul",
@@ -1719,7 +2697,17 @@
       "end": null,
       "atMinnesota": true,
       "profile": "https://inspirehep.net/authors/1838034",
-      "title": "Graduate student"
+      "title": "Graduate student",
+      "current": true,
+      "appointmentStatus": "current",
+      "episodes": [
+        {
+          "role": "Student",
+          "start": 2021,
+          "end": null,
+          "ongoing": true
+        }
+      ]
     },
     {
       "slug": "ishmam-mahbub",
@@ -1730,7 +2718,17 @@
       "end": null,
       "atMinnesota": true,
       "profile": "https://inspirehep.net/authors/1952231",
-      "title": "Graduate student"
+      "title": "Graduate student",
+      "current": true,
+      "appointmentStatus": "current",
+      "episodes": [
+        {
+          "role": "Student",
+          "start": 2021,
+          "end": null,
+          "ongoing": true
+        }
+      ]
     },
     {
       "slug": "peiran-li",
@@ -1741,14 +2739,24 @@
       "end": null,
       "atMinnesota": true,
       "profile": "https://inspirehep.net/authors/2755352",
-      "title": "Graduate student"
+      "title": "Graduate student",
+      "current": true,
+      "appointmentStatus": "current",
+      "episodes": [
+        {
+          "role": "Student",
+          "start": 2021,
+          "end": null,
+          "ongoing": true
+        }
+      ]
     },
     {
       "slug": "ravneet-bedi",
       "name": "Ravneet Bedi",
       "role": "Student",
       "period": "PhD 2025",
-      "start": null,
+      "start": 2019,
       "end": 2025,
       "atMinnesota": false,
       "profile": "https://inspirehep.net/authors/2085098",
@@ -1763,6 +2771,16 @@
           "label": "Current position",
           "position": "Postdoctoral researcher, KAIST",
           "source": "https://het.kaist.ac.kr/people"
+        }
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Student",
+          "start": 2019,
+          "end": 2025,
+          "ongoing": false
         }
       ]
     },
@@ -1788,6 +2806,16 @@
           "position": "Postdoctoral scholar, University of Alberta",
           "source": "https://apps.ualberta.ca/directory/person/tgao7"
         }
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Student",
+          "start": 2019,
+          "end": 2025,
+          "ongoing": false
+        }
       ]
     },
     {
@@ -1811,7 +2839,19 @@
           "position": "QUC Research Fellow, Korea Institute for Advanced Study",
           "source": "https://www.kias.re.kr/kias/people/rsrchFellows/listRsrchFellows.do?menuNo=401012"
         }
-      ]
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Student",
+          "start": 2018,
+          "end": 2024,
+          "ongoing": false,
+          "estimatedStart": true
+        }
+      ],
+      "periodNote": "Entry year estimated for period browsing; the PhD or departure year is recorded."
     },
     {
       "slug": "evgeny-kurianovych",
@@ -1822,7 +2862,19 @@
       "end": 2023,
       "atMinnesota": false,
       "profile": "https://inspirehep.net/authors/2374030",
-      "title": "PhD alumnus"
+      "title": "PhD alumnus",
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Student",
+          "start": 2017,
+          "end": 2023,
+          "ongoing": false,
+          "estimatedStart": true
+        }
+      ],
+      "periodNote": "Entry year estimated for period browsing; the PhD or departure year is recorded."
     },
     {
       "slug": "daniel-schubring",
@@ -1840,7 +2892,19 @@
           "position": "Postdoctoral researcher, City University of New York",
           "source": "https://cse.umn.edu/ftpi/alumni"
         }
-      ]
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Student",
+          "start": 2016,
+          "end": 2022,
+          "ongoing": false,
+          "estimatedStart": true
+        }
+      ],
+      "periodNote": "Entry year estimated for period browsing; the PhD or departure year is recorded."
     },
     {
       "slug": "sarunas-verner",
@@ -1863,6 +2927,16 @@
           "label": "Current position",
           "position": "KICP Fellow, University of Chicago",
           "source": "https://kavlicosmo.uchicago.edu/people/profile/sarunas-verner/"
+        }
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Student",
+          "start": 2017,
+          "end": 2022,
+          "ongoing": false
         }
       ]
     },
@@ -1889,6 +2963,16 @@
           "asOf": "2026",
           "source": "https://inspirehep.net/authors/1662555"
         }
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Student",
+          "start": 2015,
+          "end": 2021,
+          "ongoing": false
+        }
       ]
     },
     {
@@ -1896,7 +2980,7 @@
       "name": "Minh Nguyen",
       "role": "Student",
       "period": "PhD 2021",
-      "start": null,
+      "start": 2014,
       "end": 2021,
       "atMinnesota": false,
       "profile": "https://inspirehep.net/authors/1635403",
@@ -1906,6 +2990,16 @@
           "label": "Latest known position",
           "position": "Wells Fargo",
           "asOf": "2025"
+        }
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Student",
+          "start": 2014,
+          "end": 2021,
+          "ongoing": false
         }
       ]
     },
@@ -1926,6 +3020,16 @@
           "asOf": "2020",
           "source": "https://inspirehep.net/authors/2644085"
         }
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Student",
+          "start": 2011,
+          "end": 2020,
+          "ongoing": false
+        }
       ]
     },
     {
@@ -1933,11 +3037,21 @@
       "name": "Yusuf Buyukdag",
       "role": "Student",
       "period": "PhD 2020",
-      "start": null,
+      "start": 2012,
       "end": 2020,
       "atMinnesota": false,
       "profile": "https://inspirehep.net/authors/1669756",
-      "title": "PhD alumnus"
+      "title": "PhD alumnus",
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Student",
+          "start": 2012,
+          "end": 2020,
+          "ongoing": false
+        }
+      ]
     },
     {
       "slug": "caner-unal",
@@ -1961,6 +3075,16 @@
           "position": "Postdoctoral researcher, Middle East Technical University",
           "asOf": "2024",
           "source": "https://inspirehep.net/authors/1311789"
+        }
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Student",
+          "start": 2013,
+          "end": 2018,
+          "ongoing": false
         }
       ]
     },
@@ -1987,6 +3111,16 @@
           "asOf": "2023",
           "source": "https://inspirehep.net/authors/1403749"
         }
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Student",
+          "start": 2011,
+          "end": 2017,
+          "ongoing": false
+        }
       ]
     },
     {
@@ -2005,7 +3139,19 @@
           "position": "Impulse Company",
           "source": "https://cse.umn.edu/ftpi/alumni"
         }
-      ]
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Student",
+          "start": 2011,
+          "end": 2017,
+          "ongoing": false,
+          "estimatedStart": true
+        }
+      ],
+      "periodNote": "Entry year estimated for period browsing; the PhD or departure year is recorded."
     },
     {
       "slug": "adam-peterson",
@@ -2024,7 +3170,19 @@
           "asOf": "2025",
           "source": "https://cse.umn.edu/ftpi/alumni"
         }
-      ]
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Student",
+          "start": 2010,
+          "end": 2016,
+          "ongoing": false,
+          "estimatedStart": true
+        }
+      ],
+      "periodNote": "Entry year estimated for period browsing; the PhD or departure year is recorded."
     },
     {
       "slug": "ivan-gordeliy",
@@ -2042,7 +3200,19 @@
           "position": "EDHEC Business School",
           "source": "https://cse.umn.edu/ftpi/alumni"
         }
-      ]
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Student",
+          "start": 2010,
+          "end": 2016,
+          "ongoing": false,
+          "estimatedStart": true
+        }
+      ],
+      "periodNote": "Entry year estimated for period browsing; the PhD or departure year is recorded."
     },
     {
       "slug": "jin-chen",
@@ -2060,7 +3230,19 @@
           "position": "Xiamen University",
           "source": "https://cse.umn.edu/ftpi/alumni"
         }
-      ]
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Student",
+          "start": 2010,
+          "end": 2016,
+          "ongoing": false,
+          "estimatedStart": true
+        }
+      ],
+      "periodNote": "Entry year estimated for period browsing; the PhD or departure year is recorded."
     },
     {
       "slug": "marcos-garcia-garcia",
@@ -2084,6 +3266,16 @@
           "position": "Instituto de Física, Universidad Nacional Autónoma de México",
           "source": "https://cse.umn.edu/ftpi/alumni"
         }
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Student",
+          "start": 2010,
+          "end": 2016,
+          "ongoing": false
+        }
       ]
     },
     {
@@ -2102,7 +3294,19 @@
           "position": "PIMCO",
           "source": "https://cse.umn.edu/ftpi/alumni"
         }
-      ]
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Student",
+          "start": 2009,
+          "end": 2015,
+          "ongoing": false,
+          "estimatedStart": true
+        }
+      ],
+      "periodNote": "Entry year estimated for period browsing; the PhD or departure year is recorded."
     },
     {
       "slug": "ryo-namba",
@@ -2125,6 +3329,16 @@
           "label": "Current position",
           "position": "Lecturer, Shizuoka University",
           "source": "https://ithems.riken.jp/ja/members/ryo-namba"
+        }
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Student",
+          "start": 2008,
+          "end": 2013,
+          "ongoing": false
         }
       ]
     },
@@ -2150,7 +3364,19 @@
           "position": "Professor of Physics, Gonzaga University",
           "source": "https://www.gonzaga.edu/academics/faculty-listing/detail?person=erik-aver-phd-86a478f2"
         }
-      ]
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Student",
+          "start": 2006,
+          "end": 2012,
+          "ongoing": false,
+          "estimatedStart": true
+        }
+      ],
+      "periodNote": "Entry year estimated for period browsing; the PhD or departure year is recorded."
     },
     {
       "slug": "feng-luo",
@@ -2173,6 +3399,16 @@
           "label": "Latest known position",
           "position": "Sun Yat-sen University",
           "source": "https://cse.umn.edu/ftpi/alumni"
+        }
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Student",
+          "start": 2007,
+          "end": 2012,
+          "ongoing": false
         }
       ]
     },
@@ -2198,6 +3434,16 @@
           "position": "Associate Professor, Beijing Institute of Mathematical Sciences and Applications",
           "source": "https://www.bimsa.cn/detail/PeterKoroteev.html"
         }
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Student",
+          "start": 2008,
+          "end": 2012,
+          "ongoing": false
+        }
       ]
     },
     {
@@ -2222,6 +3468,16 @@
           "position": "Sun Yat-sen University",
           "source": "https://cse.umn.edu/ftpi/alumni"
         }
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Student",
+          "start": 2007,
+          "end": 2012,
+          "ongoing": false
+        }
       ]
     },
     {
@@ -2240,7 +3496,19 @@
           "position": "Seagate Technology",
           "source": "https://cse.umn.edu/ftpi/alumni"
         }
-      ]
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Student",
+          "start": 2006,
+          "end": 2012,
+          "ongoing": false,
+          "estimatedStart": true
+        }
+      ],
+      "periodNote": "Entry year estimated for period browsing; the PhD or departure year is recorded."
     },
     {
       "slug": "daniel-gregory-sword",
@@ -2251,7 +3519,19 @@
       "end": 2011,
       "atMinnesota": false,
       "profile": "https://inspirehep.net/authors/1270459",
-      "title": "PhD alumnus"
+      "title": "PhD alumnus",
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Student",
+          "start": 2005,
+          "end": 2011,
+          "ongoing": false,
+          "estimatedStart": true
+        }
+      ],
+      "periodNote": "Entry year estimated for period browsing; the PhD or departure year is recorded."
     },
     {
       "slug": "thomas-matthew-kelley",
@@ -2262,7 +3542,19 @@
       "end": 2011,
       "atMinnesota": false,
       "profile": "https://inspirehep.net/authors/1061919",
-      "title": "PhD alumnus"
+      "title": "PhD alumnus",
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Student",
+          "start": 2005,
+          "end": 2011,
+          "ongoing": false,
+          "estimatedStart": true
+        }
+      ],
+      "periodNote": "Entry year estimated for period browsing; the PhD or departure year is recorded."
     },
     {
       "slug": "ahmet-emir-gumrukcuoglu",
@@ -2287,7 +3579,19 @@
           "asOf": "2017",
           "source": "https://inspirehep.net/authors/1042671"
         }
-      ]
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Student",
+          "start": 2004,
+          "end": 2010,
+          "ongoing": false,
+          "estimatedStart": true
+        }
+      ],
+      "periodNote": "Entry year estimated for period browsing; the PhD or departure year is recorded."
     },
     {
       "slug": "alexander-monin",
@@ -2305,7 +3609,19 @@
           "position": "Assistant Professor, University of South Carolina",
           "source": "https://ftp.sc.edu/study/colleges_schools/artsandsciences/physics_and_astronomy/our_people/directory/monin_alexander.php"
         }
-      ]
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Student",
+          "start": 2004,
+          "end": 2010,
+          "ongoing": false,
+          "estimatedStart": true
+        }
+      ],
+      "periodNote": "Entry year estimated for period browsing; the PhD or departure year is recorded."
     },
     {
       "slug": "burak-himmetoglu",
@@ -2316,7 +3632,17 @@
       "end": 2010,
       "atMinnesota": false,
       "profile": "https://inspirehep.net/authors/1042457",
-      "title": "PhD alumnus"
+      "title": "PhD alumnus",
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Student",
+          "start": 2005,
+          "end": 2010,
+          "ongoing": false
+        }
+      ]
     },
     {
       "slug": "sergiy-dubynskiy",
@@ -2334,14 +3660,26 @@
           "position": "Microsoft",
           "source": "https://cse.umn.edu/ftpi/alumni"
         }
-      ]
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Student",
+          "start": 2003,
+          "end": 2009,
+          "ongoing": false,
+          "estimatedStart": true
+        }
+      ],
+      "periodNote": "Entry year estimated for period browsing; the PhD or departure year is recorded."
     },
     {
       "slug": "brian-t-batell",
       "name": "Brian T. Batell",
       "role": "Student",
       "period": "PhD 2008",
-      "start": null,
+      "start": 2003,
       "end": 2008,
       "atMinnesota": false,
       "profile": "https://inspirehep.net/authors/1041682",
@@ -2358,6 +3696,16 @@
           "position": "Associate Professor, University of Pittsburgh",
           "source": "https://www.physicsandastronomy.pitt.edu/people/brian-batell"
         }
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Student",
+          "start": 2003,
+          "end": 2008,
+          "ongoing": false
+        }
       ]
     },
     {
@@ -2369,7 +3717,19 @@
       "end": 2008,
       "atMinnesota": false,
       "profile": "https://inspirehep.net/authors/1062260",
-      "title": "PhD alumnus"
+      "title": "PhD alumnus",
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Student",
+          "start": 2002,
+          "end": 2008,
+          "ongoing": false,
+          "estimatedStart": true
+        }
+      ],
+      "periodNote": "Entry year estimated for period browsing; the PhD or departure year is recorded."
     },
     {
       "slug": "pearl-sandick",
@@ -2393,6 +3753,16 @@
           "position": "Professor of Physics and Dean of the College of Science, University of Utah",
           "source": "https://profiles.faculty.utah.edu/u0786002"
         }
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Student",
+          "start": 2003,
+          "end": 2008,
+          "ongoing": false
+        }
       ]
     },
     {
@@ -2411,7 +3781,11 @@
           "position": "Normandale Community College",
           "source": "https://cse.umn.edu/ftpi/alumni"
         }
-      ]
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [],
+      "datesUnknown": true
     },
     {
       "slug": "dmitri-ryzhikh",
@@ -2429,7 +3803,19 @@
           "position": "Homesite Insurance",
           "source": "https://cse.umn.edu/ftpi/alumni"
         }
-      ]
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Student",
+          "start": 2000,
+          "end": 2006,
+          "ongoing": false,
+          "estimatedStart": true
+        }
+      ],
+      "periodNote": "Entry year estimated for period browsing; the PhD or departure year is recorded."
     },
     {
       "slug": "seokcheon-lee",
@@ -2453,7 +3839,19 @@
           "position": "Sungkyunkwan University",
           "source": "https://cse.umn.edu/ftpi/alumni"
         }
-      ]
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Student",
+          "start": 1999,
+          "end": 2005,
+          "ongoing": false,
+          "estimatedStart": true
+        }
+      ],
+      "periodNote": "Entry year estimated for period browsing; the PhD or departure year is recorded."
     },
     {
       "slug": "soo-hyeon-nam",
@@ -2471,7 +3869,19 @@
           "position": "Korea University",
           "source": "https://cse.umn.edu/ftpi/alumni"
         }
-      ]
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Student",
+          "start": 1999,
+          "end": 2005,
+          "ongoing": false,
+          "estimatedStart": true
+        }
+      ],
+      "periodNote": "Entry year estimated for period browsing; the PhD or departure year is recorded."
     },
     {
       "slug": "hassib-amini",
@@ -2489,7 +3899,19 @@
           "position": "Seagate Technology",
           "source": "https://cse.umn.edu/ftpi/alumni"
         }
-      ]
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Student",
+          "start": 1997,
+          "end": 2003,
+          "ongoing": false,
+          "estimatedStart": true
+        }
+      ],
+      "periodNote": "Entry year estimated for period browsing; the PhD or departure year is recorded."
     },
     {
       "slug": "xinrui-hou",
@@ -2500,7 +3922,19 @@
       "end": 2003,
       "atMinnesota": false,
       "profile": "",
-      "title": "PhD alumnus"
+      "title": "PhD alumnus",
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Student",
+          "start": 1997,
+          "end": 2003,
+          "ongoing": false,
+          "estimatedStart": true
+        }
+      ],
+      "periodNote": "Entry year estimated for period browsing; the PhD or departure year is recorded."
     },
     {
       "slug": "andrew-ferstl",
@@ -2518,7 +3952,19 @@
           "position": "Winona State University",
           "source": "https://cse.umn.edu/ftpi/alumni"
         }
-      ]
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Student",
+          "start": 1994,
+          "end": 2000,
+          "ongoing": false,
+          "estimatedStart": true
+        }
+      ],
+      "periodNote": "Entry year estimated for period browsing; the PhD or departure year is recorded."
     },
     {
       "slug": "boris-chibisov",
@@ -2536,7 +3982,19 @@
           "position": "Morgan Stanley Smith Barney",
           "source": "https://cse.umn.edu/ftpi/alumni"
         }
-      ]
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Student",
+          "start": 1992,
+          "end": 1998,
+          "ongoing": false,
+          "estimatedStart": true
+        }
+      ],
+      "periodNote": "Entry year estimated for period browsing; the PhD or departure year is recorded."
     },
     {
       "slug": "henley-sean-quadling",
@@ -2547,7 +4005,19 @@
       "end": 1998,
       "atMinnesota": false,
       "profile": "",
-      "title": "PhD alumnus"
+      "title": "PhD alumnus",
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Student",
+          "start": 1992,
+          "end": 1998,
+          "ongoing": false,
+          "estimatedStart": true
+        }
+      ],
+      "periodNote": "Entry year estimated for period browsing; the PhD or departure year is recorded."
     },
     {
       "slug": "r-david-dikeman",
@@ -2565,7 +4035,19 @@
           "position": "Lockheed Martin",
           "source": "https://cse.umn.edu/ftpi/alumni"
         }
-      ]
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Student",
+          "start": 1992,
+          "end": 1998,
+          "ongoing": false,
+          "estimatedStart": true
+        }
+      ],
+      "periodNote": "Entry year estimated for period browsing; the PhD or departure year is recorded."
     },
     {
       "slug": "jamal-jalilian-marian",
@@ -2583,7 +4065,19 @@
           "position": "Professor of Physics, Baruch College, City University of New York",
           "source": "https://baruch.cuny.edu/profiles/faculty/Jamal-Jalilian_marian"
         }
-      ]
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Student",
+          "start": 1991,
+          "end": 1997,
+          "ongoing": false,
+          "estimatedStart": true
+        }
+      ],
+      "periodNote": "Entry year estimated for period browsing; the PhD or departure year is recorded."
     },
     {
       "slug": "sean-scully",
@@ -2601,7 +4095,19 @@
           "position": "James Madison University",
           "source": "https://cse.umn.edu/ftpi/alumni"
         }
-      ]
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Student",
+          "start": 1991,
+          "end": 1997,
+          "ongoing": false,
+          "estimatedStart": true
+        }
+      ],
+      "periodNote": "Entry year estimated for period browsing; the PhD or departure year is recorded."
     },
     {
       "slug": "lev-a-koyrakh",
@@ -2612,7 +4118,19 @@
       "end": 1996,
       "atMinnesota": false,
       "profile": "https://inspirehep.net/authors/1001956",
-      "title": "PhD alumnus"
+      "title": "PhD alumnus",
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Student",
+          "start": 1990,
+          "end": 1996,
+          "ongoing": false,
+          "estimatedStart": true
+        }
+      ],
+      "periodNote": "Entry year estimated for period browsing; the PhD or departure year is recorded."
     },
     {
       "slug": "richard-madden",
@@ -2623,7 +4141,19 @@
       "end": 1996,
       "atMinnesota": false,
       "profile": "",
-      "title": "PhD alumnus"
+      "title": "PhD alumnus",
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Student",
+          "start": 1990,
+          "end": 1996,
+          "ongoing": false,
+          "estimatedStart": true
+        }
+      ],
+      "periodNote": "Entry year estimated for period browsing; the PhD or departure year is recorded."
     },
     {
       "slug": "jose-alejandro-ayala-mercado",
@@ -2647,6 +4177,16 @@
           "position": "Researcher, Instituto de Ciencias Nucleares, Universidad Nacional Autónoma de México",
           "source": "https://sigi.nucleares.unam.mx/sgiicn/people/user/view/id/5/Project_sort/title.desc"
         }
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Student",
+          "start": 1990,
+          "end": 1995,
+          "ongoing": false
+        }
       ]
     },
     {
@@ -2658,7 +4198,19 @@
       "end": 1994,
       "atMinnesota": false,
       "profile": "https://inspirehep.net/authors/2276838",
-      "title": "PhD alumnus"
+      "title": "PhD alumnus",
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Student",
+          "start": 1988,
+          "end": 1994,
+          "ongoing": false,
+          "estimatedStart": true
+        }
+      ],
+      "periodNote": "Entry year estimated for period browsing; the PhD or departure year is recorded."
     },
     {
       "slug": "sun-myong-kim",
@@ -2669,7 +4221,19 @@
       "end": 1994,
       "atMinnesota": false,
       "profile": "",
-      "title": "PhD alumnus"
+      "title": "PhD alumnus",
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Student",
+          "start": 1988,
+          "end": 1994,
+          "ongoing": false,
+          "estimatedStart": true
+        }
+      ],
+      "periodNote": "Entry year estimated for period browsing; the PhD or departure year is recorded."
     },
     {
       "slug": "baohua-liu",
@@ -2680,7 +4244,19 @@
       "end": 1993,
       "atMinnesota": false,
       "profile": "",
-      "title": "PhD alumnus"
+      "title": "PhD alumnus",
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Student",
+          "start": 1987,
+          "end": 1993,
+          "ongoing": false,
+          "estimatedStart": true
+        }
+      ],
+      "periodNote": "Entry year estimated for period browsing; the PhD or departure year is recorded."
     },
     {
       "slug": "jin-choon-kim",
@@ -2691,7 +4267,19 @@
       "end": 1993,
       "atMinnesota": false,
       "profile": "",
-      "title": "PhD alumnus"
+      "title": "PhD alumnus",
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Student",
+          "start": 1987,
+          "end": 1993,
+          "ongoing": false,
+          "estimatedStart": true
+        }
+      ],
+      "periodNote": "Entry year estimated for period browsing; the PhD or departure year is recorded."
     },
     {
       "slug": "andreas-steinmetz",
@@ -2702,7 +4290,19 @@
       "end": 1992,
       "atMinnesota": false,
       "profile": "",
-      "title": "PhD alumnus"
+      "title": "PhD alumnus",
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Student",
+          "start": 1986,
+          "end": 1992,
+          "ongoing": false,
+          "estimatedStart": true
+        }
+      ],
+      "periodNote": "Entry year estimated for period browsing; the PhD or departure year is recorded."
     },
     {
       "slug": "nemanja-kaloper",
@@ -2726,7 +4326,19 @@
           "position": "Professor, University of California, Davis",
           "source": "https://physics.ucdavis.edu/people/faculty/nemanja-kaloper"
         }
-      ]
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Student",
+          "start": 1987,
+          "end": 1992,
+          "ongoing": false,
+          "estimatedStart": true
+        }
+      ],
+      "periodNote": "Entry year estimated for period browsing; the PhD or departure year is recorded."
     },
     {
       "slug": "xu-li",
@@ -2737,7 +4349,19 @@
       "end": 1992,
       "atMinnesota": false,
       "profile": "",
-      "title": "PhD alumnus"
+      "title": "PhD alumnus",
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Student",
+          "start": 1986,
+          "end": 1992,
+          "ongoing": false,
+          "estimatedStart": true
+        }
+      ],
+      "periodNote": "Entry year estimated for period browsing; the PhD or departure year is recorded."
     },
     {
       "slug": "david-thomas",
@@ -2755,6 +4379,16 @@
           "position": "Postdoctoral researcher, University of Chicago",
           "asOf": "1991",
           "source": "https://inspirehep.net/authors/986206"
+        }
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Student",
+          "start": 1987,
+          "end": 1991,
+          "ongoing": false
         }
       ]
     },
@@ -2780,7 +4414,19 @@
           "asOf": "2015",
           "source": "https://www.pacific.edu/sites/default/files/2020-09/cvjhetrick2015%20%281%29.pdf"
         }
-      ]
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Student",
+          "start": 1984,
+          "end": 1990,
+          "ongoing": false,
+          "estimatedStart": true
+        }
+      ],
+      "periodNote": "Entry year estimated for period browsing; the PhD or departure year is recorded."
     },
     {
       "slug": "choon-lin-ho",
@@ -2798,7 +4444,19 @@
           "position": "Professor, Tamkang University",
           "source": "https://qut.tku.edu.tw/phys/?page_id=29307"
         }
-      ]
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Student",
+          "start": 1983,
+          "end": 1989,
+          "ongoing": false,
+          "estimatedStart": true
+        }
+      ],
+      "periodNote": "Entry year estimated for period browsing; the PhD or departure year is recorded."
     },
     {
       "slug": "kin-wang-ng",
@@ -2821,7 +4479,19 @@
           "position": "Senior researcher, Institute of Physics, Academia Sinica",
           "source": "https://inspirehep.net/authors/995762"
         }
-      ]
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Student",
+          "start": 1983,
+          "end": 1989,
+          "ongoing": false,
+          "estimatedStart": true
+        }
+      ],
+      "periodNote": "Entry year estimated for period browsing; the PhD or departure year is recorded."
     },
     {
       "slug": "ina-sarcevic",
@@ -2839,7 +4509,19 @@
           "position": "Professor of Physics and Astronomy, University of Arizona",
           "source": "https://physics.arizona.edu/people/ina-sarcevic"
         }
-      ]
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Student",
+          "start": 1980,
+          "end": 1986,
+          "ongoing": false,
+          "estimatedStart": true
+        }
+      ],
+      "periodNote": "Entry year estimated for period browsing; the PhD or departure year is recorded."
     },
     {
       "slug": "miroslav-nikolic",
@@ -2850,7 +4532,19 @@
       "end": 1986,
       "atMinnesota": false,
       "profile": "",
-      "title": "PhD alumnus"
+      "title": "PhD alumnus",
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Student",
+          "start": 1980,
+          "end": 1986,
+          "ongoing": false,
+          "estimatedStart": true
+        }
+      ],
+      "periodNote": "Entry year estimated for period browsing; the PhD or departure year is recorded."
     },
     {
       "slug": "jeffrey-e-johnson",
@@ -2861,7 +4555,19 @@
       "end": 1985,
       "atMinnesota": false,
       "profile": "",
-      "title": "PhD alumnus"
+      "title": "PhD alumnus",
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Student",
+          "start": 1979,
+          "end": 1985,
+          "ongoing": false,
+          "estimatedStart": true
+        }
+      ],
+      "periodNote": "Entry year estimated for period browsing; the PhD or departure year is recorded."
     },
     {
       "slug": "xue-qian-li",
@@ -2886,6 +4592,16 @@
           "asOf": "2022",
           "source": "https://physics.nankai.edu.cn/2022/0928/c571a481052/page.htm"
         }
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Student",
+          "start": 1980,
+          "end": 1985,
+          "ongoing": false
+        }
       ]
     },
     {
@@ -2897,7 +4613,19 @@
       "end": 1984,
       "atMinnesota": false,
       "profile": "",
-      "title": "PhD alumnus"
+      "title": "PhD alumnus",
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Student",
+          "start": 1978,
+          "end": 1984,
+          "ongoing": false,
+          "estimatedStart": true
+        }
+      ],
+      "periodNote": "Entry year estimated for period browsing; the PhD or departure year is recorded."
     },
     {
       "slug": "chung-ngoc-leung",
@@ -2915,7 +4643,19 @@
           "position": "Professor Emeritus, University of Delaware",
           "source": "https://www.udel.edu/academics/colleges/cas/units/departments/physics-astronomy/our-people/"
         }
-      ]
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Student",
+          "start": 1977,
+          "end": 1983,
+          "ongoing": false,
+          "estimatedStart": true
+        }
+      ],
+      "periodNote": "Entry year estimated for period browsing; the PhD or departure year is recorded."
     },
     {
       "slug": "richard-w-robinett",
@@ -2939,6 +4679,16 @@
           "position": "Professor Emeritus of Physics, Penn State",
           "source": "https://cpest.psu.edu/people/"
         }
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Student",
+          "start": 1975,
+          "end": 1981,
+          "ongoing": false
+        }
       ]
     },
     {
@@ -2950,7 +4700,19 @@
       "end": 1976,
       "atMinnesota": false,
       "profile": "",
-      "title": "PhD alumnus"
+      "title": "PhD alumnus",
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Student",
+          "start": 1970,
+          "end": 1976,
+          "ongoing": false,
+          "estimatedStart": true
+        }
+      ],
+      "periodNote": "Entry year estimated for period browsing; the PhD or departure year is recorded."
     },
     {
       "slug": "wesley-p-petersen",
@@ -2969,7 +4731,19 @@
           "asOf": "2010",
           "source": "https://math.ethz.ch/sam/the-institute/history.html"
         }
-      ]
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Student",
+          "start": 1967,
+          "end": 1973,
+          "ongoing": false,
+          "estimatedStart": true
+        }
+      ],
+      "periodNote": "Entry year estimated for period browsing; the PhD or departure year is recorded."
     },
     {
       "slug": "william-a-bardeen",
@@ -2992,6 +4766,16 @@
           "label": "Last appointment",
           "position": "Scientist (retired), Fermilab",
           "source": "https://lss.fnal.gov/archive/2026/pub/fermilab-pub-26-0259.pdf"
+        }
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Student",
+          "start": 1962,
+          "end": 1966,
+          "ongoing": false
         }
       ]
     },
@@ -3017,7 +4801,20 @@
           "position": "Professor Emeritus of Particle Physics and Astrophysics, Stanford University / SLAC",
           "source": "https://faculty.slac.stanford.edu/person/stanley-brodsky-0"
         }
-      ]
+      ],
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Student",
+          "start": 1961,
+          "end": 1964,
+          "ongoing": false,
+          "estimatedStart": true
+        }
+      ],
+      "periodNote": "Graduate entry year estimated no earlier than the documented BS in 1961; PhD 1964.",
+      "periodSource": "https://ahro.slac.stanford.edu/resources/slac-history/faculty-and-staff-biographies/stan-brodsky"
     }
   ]
 }

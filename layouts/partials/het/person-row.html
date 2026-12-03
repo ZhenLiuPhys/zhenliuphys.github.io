@@ -2,20 +2,34 @@
 {{ $photos := dict "Keith Olive" "olive" "Mikhail Shifman" "shifman" "Tony Gherghetta" "gherghetta" "Maxim Pospelov" "pospelov" "Serge Rudaz" "rudaz" "Arkady Vainshtein" "vainshtein" "Thomas F. (Tom) Walsh" "walsh" "Zhen Liu" "liu" }}
 {{ $photo := printf "het/images/faculty-%s.jpg" (index $photos $p.name | default "none") }}
 {{ $hasPhoto := fileExists (printf "static/%s" $photo) }}
-<details class="directory-row" id="{{ $p.slug }}" data-name="{{ $p.name }}" data-role="{{ $p.role }}" data-episodes="{{ $p.episodes | jsonify }}" data-start="{{ $p.start }}" data-end="{{ $p.end }}" data-current="{{ $p.atMinnesota }}">
+<details class="directory-row" id="{{ $p.slug }}" data-name="{{ $p.name }}" data-role="{{ $p.role }}" data-episodes="{{ $p.episodes | jsonify }}" data-start="{{ $p.start }}" data-end="{{ $p.end }}" data-current="{{ $p.current }}" data-status="{{ $p.appointmentStatus }}">
   {{ $roles := slice $p.role }}{{ range $p.episodes }}{{ $roles = $roles | append .role }}{{ end }}
-  <summary><span class="person-name">{{ $p.name }}</span><span class="role-label">{{ delimit (uniq $roles) " · " }}{{ if in ($p.title | default "") "Emeritus" }} · Emeritus{{ end }}</span><span class="period-label">{{ $p.period }}</span><span class="expand-mark" aria-hidden="true">+</span></summary>
+  <summary><span class="person-name">{{ $p.name }}</span><span class="role-label">{{ delimit (uniq $roles) " · " }}{{ if eq $p.appointmentStatus "emeritus" }} · Emeritus{{ else if eq $p.appointmentStatus "deceased" }} · In memoriam{{ end }}</span><span class="period-label">{{ $p.period }}</span><span class="expand-mark" aria-hidden="true">+</span></summary>
   <div class="person-details {{ if $hasPhoto }}has-photo{{ end }}">
     {{ if $hasPhoto }}<img class="detail-portrait" src="{{ $photo | relURL }}" alt="{{ $p.name }}" loading="lazy" width="120" height="150">{{ end }}
     <div class="person-biography">
-      <p class="detail-label">At Minnesota</p><p>{{ $p.period }}</p>{{ with $p.title }}<p>{{ . }}</p>{{ end }}{{ with $p.topics }}<p>{{ . }}</p>{{ end }}
+      <p class="detail-label">At Minnesota</p><p>{{ $p.period }}</p>{{ with $p.periodNote }}<p class="period-note">{{ . }}</p>{{ end }}{{ with $p.title }}<p>{{ . }}</p>{{ end }}{{ with $p.topics }}<p>{{ . }}</p>{{ end }}
       {{ with $p.careers }}
+      {{ $firstPositions := slice }}
+      {{ range . }}
+        {{ if eq .label "First position after UMN" }}
+          {{ $key := .position | lower | replaceRE `\s*\([12][0-9]{3}(\s*[–—-]\s*([12][0-9]{3}|present))?\)\s*$` "" | replaceRE `\s+` " " | strings.TrimSpace }}
+          {{ $firstPositions = $firstPositions | append $key }}
+        {{ end }}
+      {{ end }}
       <dl class="career-details">
         {{ range . }}
+        {{ $label := .label }}
+        {{ if eq $label "Latest known position" }}{{ $label = "Current position" }}{{ end }}
+        {{ if eq $label "Latest known academic appointment" }}{{ $label = "Current academic appointment" }}{{ end }}
+        {{ $key := .position | lower | replaceRE `\s*\([12][0-9]{3}(\s*[–—-]\s*([12][0-9]{3}|present))?\)\s*$` "" | replaceRE `\s+` " " | strings.TrimSpace }}
+        {{ $repeated := and (in (slice "Current position" "Current academic appointment") $label) (in $firstPositions $key) }}
+        {{ if not $repeated }}
         <div class="career-entry">
-          <dt>{{ .label }}</dt>
+          <dt>{{ $label }}</dt>
           <dd>{{ if .source }}<a class="career-position" href="{{ .source }}">{{ .position }}</a>{{ else }}{{ .position }}{{ end }}{{ with .asOf }}<span class="career-date">As of {{ . }}</span>{{ end }}</dd>
         </div>
+        {{ end }}
         {{ end }}
       </dl>
       {{ end }}

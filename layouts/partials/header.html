@@ -6,7 +6,7 @@
   (dict "name" "Service" "url" "/service/")
   (dict "name" "Teaching" "url" "/teaching/")
   (dict "name" "Research Group" "url" "/mentoring/")
-  (dict "name" "UMNHET" "url" "/umnhet/")
+  (dict "name" "UMN-HET History" "url" "/umnhet/" "class" "nav-het")
   (dict "name" "Contact" "url" "/contact/")
 }}
 {{ $secondary := slice
@@ -22,7 +22,10 @@
     <nav class="nav-desktop" aria-label="Primary">
       {{ range $primary }}
         {{ $href := partial "rel-internal.html" (dict "href" .url) }}
-        <a href="{{ $href }}"{{ if or (and $page.IsHome (eq .url "/")) (eq $page.RelPermalink $href) }} class="is-active"{{ end }}>{{ .name }}</a>
+        {{ $classes := slice }}
+        {{ with .class }}{{ $classes = $classes | append . }}{{ end }}
+        {{ if or (and $page.IsHome (eq .url "/")) (eq $page.RelPermalink $href) }}{{ $classes = $classes | append "is-active" }}{{ end }}
+        <a href="{{ $href }}"{{ with $classes }} class="{{ delimit . " " }}"{{ end }}>{{ .name }}</a>
       {{ end }}
     </nav>
 
@@ -34,7 +37,10 @@
   <nav id="nav-mobile" class="nav-mobile" aria-label="Mobile" hidden>
     {{ range $primary }}
       {{ $href := partial "rel-internal.html" (dict "href" .url) }}
-      <a href="{{ $href }}"{{ if or (and $page.IsHome (eq .url "/")) (eq $page.RelPermalink $href) }} class="is-active"{{ end }}>{{ .name }}</a>
+      {{ $classes := slice }}
+      {{ with .class }}{{ $classes = $classes | append . }}{{ end }}
+      {{ if or (and $page.IsHome (eq .url "/")) (eq $page.RelPermalink $href) }}{{ $classes = $classes | append "is-active" }}{{ end }}
+      <a href="{{ $href }}"{{ with $classes }} class="{{ delimit . " " }}"{{ end }}>{{ .name }}</a>
     {{ end }}
     <p class="nav-mobile-label">More</p>
     {{ range $secondary }}

@@ -124,3 +124,6 @@
 }
 @media(max-width:380px){.history-figure{padding-inline:10px}.chart-legend{gap:7px 12px}.chart-legend svg{width:27px}.roster-heading{display:block}.roster-heading .text-link{margin-top:8px}}
 @media(prefers-reduced-motion:reduce){.period-controls button,.chart-legend>span{transition:none}}
+
+/* Historical totals where the faculty/emeritus split is not established. */
+.series-faculty-total { fill: none; stroke: #17567E; stroke-width: 3.5; stroke-dasharray: 2 5; stroke-linecap: round; }

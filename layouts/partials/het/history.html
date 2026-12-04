@@ -16,7 +16,9 @@
   <figure class="history-figure" aria-labelledby="chart-heading">
     <div class="chart-topline"><figcaption id="chart-heading">Recorded group composition <span id="chart-period">{{ $history.firstYear }}–{{ $history.lastYear }}</span></figcaption><span class="chart-updated">Updated December 2026</span></div>
     <div class="chart-legend" aria-label="Chart series">
-      <span data-legend="Faculty"><svg aria-hidden="true" viewBox="0 0 45 18"><rect x="1" y="1" width="43" height="8" class="faculty-band"/><path d="M1 9H44" class="series-faculty"/><circle cx="22" cy="9" r="3.8" class="marker-faculty"/></svg>Faculty</span>
+      <span data-legend="Faculty"><svg aria-hidden="true" viewBox="0 0 45 18"><path d="M1 9H44" class="series-faculty"/><circle cx="22" cy="9" r="3.8" class="marker-faculty"/></svg>Faculty</span>
+      <span data-legend="Faculty"><svg aria-hidden="true" viewBox="0 0 45 18"><rect x="1" y="3" width="43" height="12" class="faculty-band"/></svg>Emeritus addition</span>
+      <span data-legend="Faculty"><svg aria-hidden="true" viewBox="0 0 45 18"><path d="M1 9H44" class="series-faculty-total"/></svg>Total faculty, including emeriti</span>
       <span data-legend="Postdoc"><svg aria-hidden="true" viewBox="0 0 45 18"><path d="M1 9H44" class="series-postdocs"/><rect x="19" y="6" width="6" height="6" class="marker-postdocs"/></svg>Postdocs</span>
       <span data-legend="Student"><svg aria-hidden="true" viewBox="0 0 45 18"><path d="M1 9H44" class="series-students"/><path d="M22 5L26 12H18Z" class="marker-students"/></svg>PhD students</span>
     </div>
@@ -29,20 +31,20 @@
         <p id="year-readout" aria-live="polite" aria-atomic="true"></p>
       </div>
       <div class="year-members enhanced-only" id="year-members" aria-label="People counted in the selected year">
-        <div><h3>Faculty</h3><p id="faculty-year-names"></p></div>
+        <div><h3>Faculty, including emeriti</h3><p id="faculty-year-names"></p></div>
         <div><h3>Postdocs</h3><p id="postdocs-year-names"></p></div>
         <div><h3>PhD students</h3><p id="students-year-names"></p></div>
       </div>
     </div>
     <p class="chart-empty" id="chart-empty" hidden>These entries have dates still to establish. Choose a dated period to explore the figure; the matching records appear below.</p>
-    <p class="chart-caveat">The chart starts in 1985 because earlier records are incomplete; earlier members remain in the roster. Coverage before 2005 is still incomplete. Some trainee dates are estimated. The blue extension represents broader faculty connections and dates not fully established; it is not a statistical confidence interval.</p>
+    <p class="chart-caveat">The chart starts in 1985 because earlier records are incomplete; earlier members remain in the roster. Coverage before 2005 is still incomplete. Some trainee dates are estimated. The solid blue line counts faculty excluding emeriti; the pale-blue addition shows emeritus faculty. The dotted line shows the total including emeriti. Historical totals remain provisional; their emeritus split is omitted where retirement dates are unresolved. The split shown in 2026 reflects confirmed current status, not retirements in that year.</p>
   </figure>
   <details class="history-methods">
     <summary>How to read the figure</summary>
     <div class="methods-copy">
       {{ range $history.methods }}<p>{{ . }}</p>{{ end }}
       <div class="history-downloads"><a href="{{ "het/data/history.csv" | relURL }}" download>Download annual counts (CSV)</a></div>
-      <details class="history-table-details"><summary>Read the annual data table</summary><div class="history-table-wrap"><table><caption>Annual counts in the selected period. Faculty ranges run from the solid line to the top of the blue extension.</caption><thead><tr><th scope="col">Year</th><th scope="col">Faculty</th><th scope="col">Postdocs</th><th scope="col">PhD students</th></tr></thead><tbody id="history-data-rows">{{ range $history.annual }}<tr data-year="{{ .year }}"><th scope="row">{{ .year }}</th><td>{{ .faculty }}{{ if gt .facultyMax .faculty }}–{{ .facultyMax }}{{ end }}</td><td>{{ .postdocs }}</td><td>{{ .students }}</td></tr>{{ end }}</tbody></table></div></details>
+      <details class="history-table-details"><summary>Read the annual data table</summary><div class="history-table-wrap"><table><caption>Annual counts in the selected period. Faculty counts show either the solid line plus emeriti, or the recorded total where the historical split is unavailable.</caption><thead><tr><th scope="col">Year</th><th scope="col">Faculty</th><th scope="col">Postdocs</th><th scope="col">PhD students</th></tr></thead><tbody id="history-data-rows">{{ range $history.annual }}<tr data-year="{{ .year }}"><th scope="row">{{ .year }}</th><td>{{ if .facultySplitKnown }}{{ .faculty }}{{ if gt .facultyMax .faculty }} (+{{ sub .facultyMax .faculty }} emeritus faculty){{ end }}{{ else }}{{ .facultyMax }} total (split unavailable){{ end }}</td><td>{{ .postdocs }}</td><td>{{ .students }}</td></tr>{{ end }}</tbody></table></div></details>
     </div>
   </details>
   <div class="history-bottom enhanced-only"><p id="history-selection-note">The chart covers 1985 onward. The complete roster below includes earlier members.</p><button type="button" class="dates-button" data-period="undated" aria-pressed="false">Dates still to establish</button></div>

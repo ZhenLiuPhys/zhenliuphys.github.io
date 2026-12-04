@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 318" role="img" aria-labelledby="history-static-title history-static-desc">
 <title id="history-static-title">People through the years, 1985–2026</title>
-<desc id="history-static-desc">Annual faculty, postdoc and PhD student counts. The blue faculty extension represents broader faculty connections and dates not fully established; it is not a statistical confidence interval. Records before 2005 are incomplete. See the annual data table and counting explanation.</desc>
-<style>text{font:13px Arial,Helvetica,sans-serif;fill:#545e60}.series-faculty{fill:none;stroke:#17567E;stroke-width:4}.series-postdocs{fill:none;stroke:#EB7E6E;stroke-width:2.8;stroke-dasharray:9 5}.series-students{fill:none;stroke:#FFB838;stroke-width:3;stroke-dasharray:10 4 2 4}</style>
+<desc id="history-static-desc">Annual faculty, postdoc and PhD student counts. The solid blue line counts faculty excluding emeriti; the pale-blue addition shows emeritus faculty. Dotted blue shows the total including emeriti; the historical split is omitted where retirement dates are unresolved. Records before 2005 are incomplete. See the annual data table and counting explanation.</desc>
+<style>text{font:13px Arial,Helvetica,sans-serif;fill:#545e60}.series-faculty{fill:none;stroke:#17567E;stroke-width:4}.series-faculty-total{fill:none;stroke:#17567E;stroke-width:3.5;stroke-dasharray:2 5;stroke-linecap:round}.series-postdocs{fill:none;stroke:#EB7E6E;stroke-width:2.8;stroke-dasharray:9 5}.series-students{fill:none;stroke:#FFB838;stroke-width:3;stroke-dasharray:10 4 2 4}</style>
 <rect x="34" y="31" width="500.00" height="251" fill="#d9ddda" opacity=".19"/>
 <text x="42.00" y="18.00" >Records before 2005 are incomplete</text>
 <line x1="34" x2="1084" y1="282.00" y2="282.00" stroke="#e5e7e4"/>
@@ -28,42 +28,9 @@
 <text x="671.50" y="309.00" text-anchor="middle">2010</text>
 <text x="921.50" y="309.00" text-anchor="middle">2020</text>
 <text x="1071.50" y="309.00" text-anchor="middle">2026</text>
-<rect x="34.00" y="172.19" width="25.10" height="15.69" fill="#17567E" opacity=".13"/>
-<rect x="59.00" y="172.19" width="25.10" height="15.69" fill="#17567E" opacity=".13"/>
-<rect x="84.00" y="172.19" width="25.10" height="15.69" fill="#17567E" opacity=".13"/>
-<rect x="284.00" y="125.12" width="25.10" height="31.38" fill="#17567E" opacity=".13"/>
-<rect x="309.00" y="125.12" width="25.10" height="31.38" fill="#17567E" opacity=".13"/>
-<rect x="334.00" y="140.81" width="25.10" height="31.38" fill="#17567E" opacity=".13"/>
-<rect x="359.00" y="140.81" width="25.10" height="47.06" fill="#17567E" opacity=".13"/>
-<rect x="384.00" y="140.81" width="25.10" height="47.06" fill="#17567E" opacity=".13"/>
-<rect x="409.00" y="140.81" width="25.10" height="47.06" fill="#17567E" opacity=".13"/>
-<rect x="434.00" y="172.19" width="25.10" height="47.06" fill="#17567E" opacity=".13"/>
-<rect x="459.00" y="156.50" width="25.10" height="47.06" fill="#17567E" opacity=".13"/>
-<rect x="484.00" y="156.50" width="25.10" height="47.06" fill="#17567E" opacity=".13"/>
-<rect x="509.00" y="140.81" width="25.10" height="47.06" fill="#17567E" opacity=".13"/>
-<rect x="534.00" y="140.81" width="25.10" height="47.06" fill="#17567E" opacity=".13"/>
-<rect x="559.00" y="140.81" width="25.10" height="47.06" fill="#17567E" opacity=".13"/>
-<rect x="584.00" y="140.81" width="25.10" height="47.06" fill="#17567E" opacity=".13"/>
-<rect x="609.00" y="140.81" width="25.10" height="47.06" fill="#17567E" opacity=".13"/>
-<rect x="634.00" y="156.50" width="25.10" height="47.06" fill="#17567E" opacity=".13"/>
-<rect x="659.00" y="156.50" width="25.10" height="47.06" fill="#17567E" opacity=".13"/>
-<rect x="684.00" y="156.50" width="25.10" height="47.06" fill="#17567E" opacity=".13"/>
-<rect x="709.00" y="156.50" width="25.10" height="47.06" fill="#17567E" opacity=".13"/>
-<rect x="734.00" y="140.81" width="25.10" height="47.06" fill="#17567E" opacity=".13"/>
-<rect x="759.00" y="140.81" width="25.10" height="47.06" fill="#17567E" opacity=".13"/>
-<rect x="784.00" y="140.81" width="25.10" height="47.06" fill="#17567E" opacity=".13"/>
-<rect x="809.00" y="140.81" width="25.10" height="47.06" fill="#17567E" opacity=".13"/>
-<rect x="834.00" y="156.50" width="25.10" height="31.38" fill="#17567E" opacity=".13"/>
-<rect x="859.00" y="156.50" width="25.10" height="31.38" fill="#17567E" opacity=".13"/>
-<rect x="884.00" y="156.50" width="25.10" height="47.06" fill="#17567E" opacity=".13"/>
-<rect x="909.00" y="140.81" width="25.10" height="47.06" fill="#17567E" opacity=".13"/>
-<rect x="934.00" y="156.50" width="25.10" height="47.06" fill="#17567E" opacity=".13"/>
-<rect x="959.00" y="156.50" width="25.10" height="47.06" fill="#17567E" opacity=".13"/>
-<rect x="984.00" y="156.50" width="25.10" height="47.06" fill="#17567E" opacity=".13"/>
-<rect x="1009.00" y="156.50" width="25.10" height="47.06" fill="#17567E" opacity=".13"/>
-<rect x="1034.00" y="156.50" width="25.10" height="47.06" fill="#17567E" opacity=".13"/>
-<rect x="1059.00" y="156.50" width="25.10" height="47.06" fill="#17567E" opacity=".13"/>
+<rect x="1059.00" y="156.50" width="25.10" height="31.38" fill="#17567E" opacity=".13"/>
 <path d="M34.00 203.56H59.00V203.56H84.00V140.81H109.00V109.44H134.00V140.81H159.00V109.44H184.00V93.75H209.00V93.75H234.00V125.12H259.00V140.81H284.00V156.50H309.00V187.88H334.00V187.88H359.00V234.94H384.00V203.56H409.00V203.56H434.00V203.56H459.00V187.88H484.00V172.19H509.00V140.81H534.00V125.12H559.00V109.44H584.00V78.06H609.00V93.75H634.00V93.75H659.00V78.06H684.00V62.38H709.00V125.12H734.00V125.12H759.00V109.44H784.00V109.44H809.00V156.50H834.00V156.50H859.00V156.50H884.00V125.12H909.00V156.50H934.00V140.81H959.00V140.81H984.00V156.50H1009.00V156.50H1034.00V172.19H1059.00V172.19H1084.00" class="series-students"/>
 <path d="M34.00 250.62H59.00V219.25H84.00V234.94H109.00V219.25H134.00V187.88H159.00V234.94H184.00V234.94H209.00V219.25H234.00V172.19H259.00V187.88H284.00V187.88H309.00V219.25H334.00V250.62H359.00V187.88H384.00V203.56H409.00V219.25H434.00V203.56H459.00V234.94H484.00V219.25H509.00V203.56H534.00V203.56H559.00V219.25H584.00V219.25H609.00V219.25H634.00V234.94H659.00V234.94H684.00V219.25H709.00V203.56H734.00V234.94H759.00V203.56H784.00V234.94H809.00V266.31H834.00V266.31H859.00V250.62H884.00V250.62H909.00V234.94H934.00V187.88H959.00V172.19H984.00V156.50H1009.00V203.56H1034.00V219.25H1059.00V250.62H1084.00" class="series-postdocs"/>
-<path d="M34.00 187.88H59.00V187.88H84.00V187.88H109.00V172.19H134.00V172.19H159.00V125.12H184.00V125.12H209.00V125.12H234.00V125.12H259.00V125.12H284.00V156.50H309.00V156.50H334.00V172.19H359.00V187.88H384.00V187.88H409.00V187.88H434.00V219.25H459.00V203.56H484.00V203.56H509.00V187.88H534.00V187.88H559.00V187.88H584.00V187.88H609.00V187.88H634.00V203.56H659.00V203.56H684.00V203.56H709.00V203.56H734.00V187.88H759.00V187.88H784.00V187.88H809.00V187.88H834.00V187.88H859.00V187.88H884.00V203.56H909.00V187.88H934.00V203.56H959.00V203.56H984.00V203.56H1009.00V203.56H1034.00V203.56H1059.00V203.56H1084.00" class="series-faculty"/>
+<path d="M34.00 187.88H59.00V187.88H84.00V187.88H109.00V172.19H134.00V172.19H159.00V125.12H184.00V125.12H209.00V125.12H234.00V125.12H259.00V125.12H284.00V125.12H309.00V125.12H334.00V140.81H359.00V140.81H384.00V140.81H409.00V140.81H434.00V172.19H459.00V156.50H484.00V156.50H509.00V140.81H534.00V140.81H559.00V140.81H584.00V140.81H609.00V140.81H634.00V156.50H659.00V156.50H684.00V156.50H709.00V156.50H734.00V140.81H759.00V140.81H784.00V140.81H809.00V140.81H834.00V156.50H859.00V156.50H884.00V156.50H909.00V140.81H934.00V156.50H959.00V156.50H984.00V156.50H1009.00V156.50H1034.00V156.50H1059.00V156.50H1084.00" class="series-faculty-total"/>
+<path d="M1059.00 187.88H1084.00" class="series-faculty"/>
 </svg>

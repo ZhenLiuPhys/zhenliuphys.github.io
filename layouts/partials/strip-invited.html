@@ -1,0 +1,5 @@
+{{ $s := . | default "" }}
+{{ $s = replaceRE `(?i)\binvited\b` "" $s }}
+{{ $s = replaceRE `\s{2,}` " " $s }}
+{{ $s = replaceRE `\s+([,;:])` "$1" $s }}
+{{ return ($s | strings.TrimSpace) }}

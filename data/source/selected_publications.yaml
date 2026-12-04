@@ -3,6 +3,17 @@
 # topic, theme_ids, and highlight_note are curation metadata for /publications/ cards.
 # Homepage figures: drop static/images/plots/{arxiv}.gif (preferred) or .png/.webp/.jpg/.svg; optional
 # figure: block below for caption and alt only.
+- arxiv: "2611.35092"
+  title: "An Emergent Variance Scale in Learned Representations of QCD Jets"
+  year: 2026
+  topic: qcd
+  theme_ids: []
+  highlight_note: "Unsupervised VAEs find a shared variance scale in representations of QCD jets."
+  figure:
+    alt: "Correlation structure of VAE latent means and log variances for particle-level and image-level jet models"
+    caption: |
+      Particle-level and image-level VAEs trained on QCD jets: latent means stay
+      weakly correlated, while the log variances move together.
 - arxiv: "2611.10115"
   title: "Fast, training-free simplification of spinor-helicity amplitudes"
   year: 2026

@@ -21,6 +21,25 @@
   event_display: Summer School ``Quantum Sensors for Fundamental Physics'', Sao Paulo,
     Brazil · September 2027
   placeholder: false
+- id: talk-l6-001-scheduled-muon-collider-neutrinos
+  title: Muon Collider Neutrinos
+  year: 2027
+  date: '2027-04-01'
+  event: CERN Neutrino Platform Pheno Week 2027, CERN, Geneva, Switzerland, Apr. 2027
+  host: CERN
+  location: Geneva, Switzerland
+  talk_type: invited
+  slides_url: https://indico.cern.ch/event/1753641/overview
+  video_url: ''
+  source: Material/ZhenLiu_CV.tex
+  raw_text: (scheduled)Muon Collider Neutrinos , invited talk at CERN Neutrino Platform
+    Pheno Week 2027, CERN, Geneva, Switzerland, Apr. 2027
+  date_display: April 2027
+  venue: CERN Neutrino Platform Pheno Week 2027
+  category: workshop
+  scheduled: true
+  event_display: CERN Neutrino Platform Pheno Week 2027 · Geneva, Switzerland · April 2027
+  placeholder: false
 - id: talk-l6-001-scheduled-theory-overview
   title: Theory Overview
   year: 2027
@@ -30,7 +49,7 @@
   host: MITP topical workshop “Mechanical Quantum Sensors for New Physics Searches”
   location: Mainz, Germany
   talk_type: invited
-  slides_url: ''
+  slides_url: https://indico.mitp.uni-mainz.de/event/472/
   video_url: ''
   source: Material/ZhenLiu_CV.tex
   raw_text: (scheduled)Theory Overview , invited overview talk at MITP topical workshop
@@ -41,6 +60,28 @@
   scheduled: true
   event_display: MITP topical workshop “Mechanical Quantum Sensors for New Physics
     Searches” · Mainz, Germany · January 2027
+  placeholder: false
+- id: talk-l6-003-scheduled-constructive-amplitudes-and-recent-developments
+  title: Constructive amplitudes and recent developments
+  year: 2026
+  date: '2026-12-01'
+  event: the Scattering Amplitudes with Artificial Intelligence workshop, Seoul, Korea,
+    Dec. 2026
+  host: ''
+  location: Seoul, Korea
+  talk_type: invited
+  slides_url: https://indico.global/event/19983/overview
+  video_url: ''
+  source: Material/ZhenLiu_CV.tex
+  raw_text: (scheduled)Constructive amplitudes and recent developments , invited talk
+    at the Scattering Amplitudes with Artificial Intelligence workshop, Seoul, Korea,
+    Dec. 2026
+  date_display: December 2026
+  venue: the Scattering Amplitudes with Artificial Intelligence workshop
+  category: workshop
+  scheduled: true
+  event_display: the Scattering Amplitudes with Artificial Intelligence workshop ·
+    Seoul, Korea · December 2026
   placeholder: false
 - id: talk-l6-002-scheduled-constructive-amplitudes-and-recent-developments
   title: Constructive amplitudes and recent developments
@@ -236,7 +277,7 @@
   event_display: Fudan Particle Physics Summer School 2026 · Shanghai, China · August
     2026
   placeholder: false
-- id: talk-l5-001-eft-amplitudes-and-colliders-massive-amplitudes-and-constructability-theory-seminar-jointly-with
+- id: talk-l5-001-eft-amplitudes-and-colliders-massive-amplitudes-and-constructability
   title: 'EFT, Amplitudes, and Colliders: Massive Amplitudes and Constructability'
   year: 2026
   date: '2026-07-01'

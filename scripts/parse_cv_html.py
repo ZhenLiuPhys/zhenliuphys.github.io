@@ -176,12 +176,13 @@ def extract_doi(text: str, links: list[str]) -> str:
 # so titles with internal commas (e.g. "New Gauge Forces, Neutron Stars and ...") keep.
 AUTHOR_LIST_START_RE = re.compile(
     r",\s*(?:"
-    r"[A-Z](?:\.-[A-Z]|\.[A-Z])*\.?\s+[A-Z][A-Za-z\-]+"  # Z. Liu / J.Y. Choi / H.-R. Cui
+    r"[A-Z](?:\.-[A-Z]|\.[A-Z])*\.?\s+(?:(?:de|van|von|di|da|del)\s+)?[A-Z][A-Za-z\-]+"  # Z. Liu / J. de Blas
+    r"|[A-Z][A-Za-z\-]+(?=,\s*[A-Z]\.)"  # Bojorquez-Lopez, M. Hostert
     r"|[A-Z][a-zA-Z\-]+\s+et\s+al\.?"  # Name et al
     r")"
 )
 TALK_ROLE_AFTER_COMMA_RE = re.compile(
-    r",\s*(?:\(scheduled\)\s*)?(?:invited|contributed|parallel|plenary|overview|review|seminar|colloquium)\b",
+    r",\s*(?:\(scheduled\)\s*)?(?:invited|contributed|parallel|plenary|overview|review|theory\s+seminar|seminar|colloquium)\b",
     re.I,
 )
 

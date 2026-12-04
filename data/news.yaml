@@ -1,3 +1,7 @@
+- date: "2026-12"
+  text: "New machine-learning study with local UMN colleagues finds a surprising emergent variance scale in unsupervised representations of QCD jets."
+  url: "https://arxiv.org/abs/2611.35092"
+  pinned: true
 - date: "2026-11"
   text: "Celebrating the history of the UMN high energy theory group — see more on the UMNHET archive."
   url: "/umnhet/"

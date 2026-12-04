@@ -58,6 +58,27 @@
   tags:
   - amplitudes
   - ai-ml
+- id: pub-l1-004-an-emergent-variance-scale-in-learned-representations-of-qcd-jets
+  title: An Emergent Variance Scale in Learned Representations of QCD Jets
+  year: 2026
+  date: '2026-11-01'
+  authors: ''
+  venue: P. Li, Z. Liu, S. Pan, N. Strobbe, Q. Wang, submitted, 2611.35092 [hep-ph](2026)
+  doi: ''
+  arxiv: '2611.35092'
+  journal_url: ''
+  section: refereed_journals
+  featured: true
+  source: Material/ZhenLiu_CV.tex
+  raw_text: An Emergent Variance Scale in Learned Representations of QCD Jets, P.
+    Li, Z. Liu, S. Pan, N. Strobbe, Q. Wang, submitted, 2611.35092 [hep-ph](2026)
+  journal: ''
+  status: ''
+  venue_display: submitted
+  tags:
+  - ai-ml
+  - standard-model
+  - lhc
 - id: pub-l1-001-the-forward-neutrino-flux-and-its-secondaries-at-a-10-tev-muon-collider
   title: The Forward Neutrino Flux and its Secondaries at a 10 TeV Muon Collider
   year: 2026
@@ -492,8 +513,8 @@
   year: 2024
   date: '2024-12-01'
   authors: ''
-  venue: M. Hostert, C. Argüelles, Z. Liu, Phys.Rev.Lett. 135 (2025) 9, 091803, 2412.14115
-    [hep-ph] (2024)
+  venue: Bojorquez-Lopez, M. Hostert, C. Argüelles, Z. Liu, Phys.Rev.Lett. 135 (2025)
+    9, 091803, 2412.14115 [hep-ph] (2024)
   doi: 10.1103/4sj1-ycft
   arxiv: '2412.14115'
   journal_url: https://journals.aps.org/prl/abstract/10.1103/4sj1-ycft
@@ -1636,7 +1657,7 @@
   year: 2022
   date: '2022-03-01'
   authors: ''
-  venue: J. Gu, Z. Liu, PhysRevD.106.073007, 2203.04324[hep-ph](2022)
+  venue: J. de Blas, J. Gu, Z. Liu, PhysRevD.106.073007, 2203.04324[hep-ph](2022)
   doi: 10.1103/PhysRevD.106.073007
   arxiv: '2203.04324'
   journal_url: https://journals.aps.org/prd/abstract/10.1103/PhysRevD.106.073007

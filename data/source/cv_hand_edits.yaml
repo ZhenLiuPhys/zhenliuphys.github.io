@@ -48,8 +48,6 @@ service:
   referee_journals|20: true
   referee_journals|21: true
   referee_journals|22: true
-  workshops|1: true
-  workshops|2: true
   workshops|3: true
   workshops|4: true
   workshops|5: true
@@ -58,6 +56,8 @@ service:
   workshops|8: true
   workshops|9: true
   workshops|10: true
+  workshops|11: true
+  workshops|12: true
   committee_membership|0: true
   referee_services|0: true
   referee_services|1: true
@@ -66,12 +66,11 @@ service:
   university_service|6: true
   university_service|7: true
   university_service|8: true
-  grant_review|0: true
-  grant_review|1: true
-  grant_review|3: true
+  grant_review|2: true
   grant_review|4: true
   grant_review|5: true
   grant_review|6: true
+  grant_review|7: true
 publications:
   pub-l1-001-new-gauge-forces:
     title: true

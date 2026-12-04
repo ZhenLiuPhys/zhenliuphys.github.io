@@ -1,8 +1,9 @@
 {{ $talk := .talk }}
 {{ $title := replaceRE "(?i)^\\(scheduled\\)\\s*" "" $talk.title }}
 {{ $title = replaceRE "\\s*\\(link\\)\\s*" "" $title | strings.TrimSpace }}
-{{ $venue := $talk.venue | default "" }}
-{{ $host := $talk.host | default "" }}
+{{ $title = partial "strip-invited.html" $title }}
+{{ $venue := partial "strip-invited.html" ($talk.venue | default "") }}
+{{ $host := partial "strip-invited.html" ($talk.host | default "") }}
 {{ $location := $talk.location | default "" }}
 {{ $dateLabel := $talk.date_display | default $talk.year }}
 {{ $category := $talk.category | default "other" }}

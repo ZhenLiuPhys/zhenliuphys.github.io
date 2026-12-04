@@ -79,7 +79,7 @@
                 <h3 class="talk-row-title">{{ .title }}</h3>
                 <p class="talk-row-meta">
                   <span class="row-meta-primary">
-                    {{ with .venue }}<span class="talk-venue">{{ . }}</span>{{ end }}
+                    {{ with partial "strip-invited.html" .venue }}<span class="talk-venue">{{ . }}</span>{{ end }}
                     {{ with .location }} · <span class="talk-location">{{ . }}</span>{{ end }}
                     {{ with .year }} · <span>{{ . }}</span>{{ end }}
                   </span>

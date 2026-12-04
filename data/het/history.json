@@ -6,8 +6,8 @@
   "annual": [
     {
       "year": 1985,
-      "faculty": null,
-      "facultyMax": 6,
+      "faculty": 6,
+      "facultyMax": 7,
       "postdocs": 2,
       "students": 5,
       "estimatedPostdocs": 0,
@@ -19,6 +19,7 @@
           "stephen-gasiorowicz",
           "thomas-f-tom-walsh",
           "yutaka-hosotani",
+          "larry-mclerran",
           "hiroshi-suura"
         ],
         "postdocs": [
@@ -32,13 +33,12 @@
           "ina-sarcevic",
           "miroslav-nikolic"
         ]
-      },
-      "facultySplitKnown": false
+      }
     },
     {
       "year": 1986,
-      "faculty": null,
-      "facultyMax": 6,
+      "faculty": 6,
+      "facultyMax": 7,
       "postdocs": 4,
       "students": 5,
       "estimatedPostdocs": 0,
@@ -50,6 +50,7 @@
           "stephen-gasiorowicz",
           "thomas-f-tom-walsh",
           "yutaka-hosotani",
+          "larry-mclerran",
           "hiroshi-suura"
         ],
         "postdocs": [
@@ -65,13 +66,12 @@
           "choon-lin-ho",
           "kin-wang-ng"
         ]
-      },
-      "facultySplitKnown": false
+      }
     },
     {
       "year": 1987,
-      "faculty": null,
-      "facultyMax": 6,
+      "faculty": 6,
+      "facultyMax": 7,
       "postdocs": 3,
       "students": 9,
       "estimatedPostdocs": 0,
@@ -83,6 +83,7 @@
           "stephen-gasiorowicz",
           "thomas-f-tom-walsh",
           "yutaka-hosotani",
+          "larry-mclerran",
           "hiroshi-suura"
         ],
         "postdocs": [
@@ -101,12 +102,11 @@
           "choon-lin-ho",
           "kin-wang-ng"
         ]
-      },
-      "facultySplitKnown": false
+      }
     },
     {
       "year": 1988,
-      "faculty": null,
+      "faculty": 7,
       "facultyMax": 7,
       "postdocs": 4,
       "students": 11,
@@ -141,12 +141,11 @@
           "choon-lin-ho",
           "kin-wang-ng"
         ]
-      },
-      "facultySplitKnown": false
+      }
     },
     {
       "year": 1989,
-      "faculty": null,
+      "faculty": 7,
       "facultyMax": 7,
       "postdocs": 6,
       "students": 9,
@@ -181,12 +180,11 @@
           "david-thomas",
           "james-e-hetrick"
         ]
-      },
-      "facultySplitKnown": false
+      }
     },
     {
       "year": 1990,
-      "faculty": null,
+      "faculty": 10,
       "facultyMax": 10,
       "postdocs": 3,
       "students": 11,
@@ -223,12 +221,11 @@
           "xu-li",
           "david-thomas"
         ]
-      },
-      "facultySplitKnown": false
+      }
     },
     {
       "year": 1991,
-      "faculty": null,
+      "faculty": 10,
       "facultyMax": 10,
       "postdocs": 3,
       "students": 12,
@@ -266,12 +263,11 @@
           "nemanja-kaloper",
           "xu-li"
         ]
-      },
-      "facultySplitKnown": false
+      }
     },
     {
       "year": 1992,
-      "faculty": null,
+      "faculty": 10,
       "facultyMax": 10,
       "postdocs": 4,
       "students": 12,
@@ -310,12 +306,11 @@
           "baohua-liu",
           "jin-choon-kim"
         ]
-      },
-      "facultySplitKnown": false
+      }
     },
     {
       "year": 1993,
-      "faculty": null,
+      "faculty": 10,
       "facultyMax": 10,
       "postdocs": 7,
       "students": 10,
@@ -355,12 +350,11 @@
           "brian-h-smith",
           "sun-myong-kim"
         ]
-      },
-      "facultySplitKnown": false
+      }
     },
     {
       "year": 1994,
-      "faculty": null,
+      "faculty": 10,
       "facultyMax": 10,
       "postdocs": 6,
       "students": 9,
@@ -398,12 +392,11 @@
           "richard-madden",
           "jose-alejandro-ayala-mercado"
         ]
-      },
-      "facultySplitKnown": false
+      }
     },
     {
       "year": 1995,
-      "faculty": null,
+      "faculty": 8,
       "facultyMax": 10,
       "postdocs": 6,
       "students": 8,
@@ -440,12 +433,11 @@
           "lev-a-koyrakh",
           "richard-madden"
         ]
-      },
-      "facultySplitKnown": false
+      }
     },
     {
       "year": 1996,
-      "faculty": null,
+      "faculty": 8,
       "facultyMax": 10,
       "postdocs": 4,
       "students": 6,
@@ -478,12 +470,11 @@
           "jamal-jalilian-marian",
           "sean-scully"
         ]
-      },
-      "facultySplitKnown": false
+      }
     },
     {
       "year": 1997,
-      "faculty": null,
+      "faculty": 8,
       "facultyMax": 9,
       "postdocs": 2,
       "students": 6,
@@ -513,12 +504,11 @@
           "henley-sean-quadling",
           "r-david-dikeman"
         ]
-      },
-      "facultySplitKnown": false
+      }
     },
     {
       "year": 1998,
-      "faculty": null,
+      "faculty": 7,
       "facultyMax": 9,
       "postdocs": 6,
       "students": 3,
@@ -549,12 +539,11 @@
           "xinrui-hou",
           "andrew-ferstl"
         ]
-      },
-      "facultySplitKnown": false
+      }
     },
     {
       "year": 1999,
-      "faculty": null,
+      "faculty": 7,
       "facultyMax": 9,
       "postdocs": 5,
       "students": 5,
@@ -586,12 +575,11 @@
           "xinrui-hou",
           "andrew-ferstl"
         ]
-      },
-      "facultySplitKnown": false
+      }
     },
     {
       "year": 2000,
-      "faculty": null,
+      "faculty": 7,
       "facultyMax": 9,
       "postdocs": 4,
       "students": 5,
@@ -622,12 +610,11 @@
           "hassib-amini",
           "xinrui-hou"
         ]
-      },
-      "facultySplitKnown": false
+      }
     },
     {
       "year": 2001,
-      "faculty": null,
+      "faculty": 5,
       "facultyMax": 7,
       "postdocs": 5,
       "students": 5,
@@ -657,12 +644,11 @@
           "hassib-amini",
           "xinrui-hou"
         ]
-      },
-      "facultySplitKnown": false
+      }
     },
     {
       "year": 2002,
-      "faculty": null,
+      "faculty": 6,
       "facultyMax": 8,
       "postdocs": 3,
       "students": 6,
@@ -692,12 +678,11 @@
           "hassib-amini",
           "xinrui-hou"
         ]
-      },
-      "facultySplitKnown": false
+      }
     },
     {
       "year": 2003,
-      "faculty": null,
+      "faculty": 6,
       "facultyMax": 8,
       "postdocs": 4,
       "students": 7,
@@ -729,12 +714,11 @@
           "seokcheon-lee",
           "soo-hyeon-nam"
         ]
-      },
-      "facultySplitKnown": false
+      }
     },
     {
       "year": 2004,
-      "faculty": null,
+      "faculty": 7,
       "facultyMax": 9,
       "postdocs": 5,
       "students": 9,
@@ -770,12 +754,11 @@
           "seokcheon-lee",
           "soo-hyeon-nam"
         ]
-      },
-      "facultySplitKnown": false
+      }
     },
     {
       "year": 2005,
-      "faculty": null,
+      "faculty": 7,
       "facultyMax": 9,
       "postdocs": 5,
       "students": 10,
@@ -812,12 +795,11 @@
           "pearl-sandick",
           "dmitri-ryzhikh"
         ]
-      },
-      "facultySplitKnown": false
+      }
     },
     {
       "year": 2006,
-      "faculty": null,
+      "faculty": 7,
       "facultyMax": 9,
       "postdocs": 4,
       "students": 11,
@@ -854,12 +836,11 @@
           "matthew-g-sexton",
           "pearl-sandick"
         ]
-      },
-      "facultySplitKnown": false
+      }
     },
     {
       "year": 2007,
-      "faculty": null,
+      "faculty": 7,
       "facultyMax": 9,
       "postdocs": 4,
       "students": 13,
@@ -898,12 +879,11 @@
           "matthew-g-sexton",
           "pearl-sandick"
         ]
-      },
-      "facultySplitKnown": false
+      }
     },
     {
       "year": 2008,
-      "faculty": null,
+      "faculty": 7,
       "facultyMax": 9,
       "postdocs": 4,
       "students": 12,
@@ -941,12 +921,11 @@
           "burak-himmetoglu",
           "sergiy-dubynskiy"
         ]
-      },
-      "facultySplitKnown": false
+      }
     },
     {
       "year": 2009,
-      "faculty": null,
+      "faculty": 6,
       "facultyMax": 8,
       "postdocs": 3,
       "students": 12,
@@ -982,12 +961,11 @@
           "alexander-monin",
           "burak-himmetoglu"
         ]
-      },
-      "facultySplitKnown": false
+      }
     },
     {
       "year": 2010,
-      "faculty": null,
+      "faculty": 6,
       "facultyMax": 8,
       "postdocs": 3,
       "students": 13,
@@ -1024,12 +1002,11 @@
           "daniel-gregory-sword",
           "thomas-matthew-kelley"
         ]
-      },
-      "facultySplitKnown": false
+      }
     },
     {
       "year": 2011,
-      "faculty": null,
+      "faculty": 6,
       "facultyMax": 8,
       "postdocs": 4,
       "students": 14,
@@ -1068,12 +1045,11 @@
           "xiaoyi-cui",
           "serkay-olmez"
         ]
-      },
-      "facultySplitKnown": false
+      }
     },
     {
       "year": 2012,
-      "faculty": null,
+      "faculty": 6,
       "facultyMax": 8,
       "postdocs": 5,
       "students": 10,
@@ -1109,12 +1085,11 @@
           "xin-li",
           "ryo-namba"
         ]
-      },
-      "facultySplitKnown": false
+      }
     },
     {
       "year": 2013,
-      "faculty": null,
+      "faculty": 7,
       "facultyMax": 9,
       "postdocs": 3,
       "students": 10,
@@ -1149,12 +1124,11 @@
           "marcos-garcia-garcia",
           "xin-li"
         ]
-      },
-      "facultySplitKnown": false
+      }
     },
     {
       "year": 2014,
-      "faculty": null,
+      "faculty": 7,
       "facultyMax": 9,
       "postdocs": 5,
       "students": 11,
@@ -1192,12 +1166,11 @@
           "marcos-garcia-garcia",
           "xin-li"
         ]
-      },
-      "facultySplitKnown": false
+      }
     },
     {
       "year": 2015,
-      "faculty": null,
+      "faculty": 7,
       "facultyMax": 9,
       "postdocs": 3,
       "students": 11,
@@ -1233,12 +1206,11 @@
           "jin-chen",
           "marcos-garcia-garcia"
         ]
-      },
-      "facultySplitKnown": false
+      }
     },
     {
       "year": 2016,
-      "faculty": null,
+      "faculty": 7,
       "facultyMax": 9,
       "postdocs": 1,
       "students": 8,
@@ -1269,12 +1241,11 @@
           "jiaming-zheng",
           "sergey-monin"
         ]
-      },
-      "facultySplitKnown": false
+      }
     },
     {
       "year": 2017,
-      "faculty": null,
+      "faculty": 7,
       "facultyMax": 8,
       "postdocs": 1,
       "students": 8,
@@ -1304,12 +1275,11 @@
           "yusuf-buyukdag",
           "caner-unal"
         ]
-      },
-      "facultySplitKnown": false
+      }
     },
     {
       "year": 2018,
-      "faculty": null,
+      "faculty": 7,
       "facultyMax": 8,
       "postdocs": 2,
       "students": 8,
@@ -1340,12 +1310,11 @@
           "andrew-miller",
           "yusuf-buyukdag"
         ]
-      },
-      "facultySplitKnown": false
+      }
     },
     {
       "year": 2019,
-      "faculty": null,
+      "faculty": 6,
       "facultyMax": 8,
       "postdocs": 2,
       "students": 10,
@@ -1378,12 +1347,11 @@
           "andrew-miller",
           "yusuf-buyukdag"
         ]
-      },
-      "facultySplitKnown": false
+      }
     },
     {
       "year": 2020,
-      "faculty": null,
+      "faculty": 7,
       "facultyMax": 9,
       "postdocs": 3,
       "students": 8,
@@ -1416,12 +1384,11 @@
           "alexandros-papageorgiou",
           "minh-nguyen"
         ]
-      },
-      "facultySplitKnown": false
+      }
     },
     {
       "year": 2021,
-      "faculty": null,
+      "faculty": 6,
       "facultyMax": 8,
       "postdocs": 6,
       "students": 9,
@@ -1457,12 +1424,11 @@
           "daniel-schubring",
           "sarunas-verner"
         ]
-      },
-      "facultySplitKnown": false
+      }
     },
     {
       "year": 2022,
-      "faculty": null,
+      "faculty": 6,
       "facultyMax": 8,
       "postdocs": 7,
       "students": 9,
@@ -1499,12 +1465,11 @@
           "chao-hsiang-sheu",
           "evgeny-kurianovych"
         ]
-      },
-      "facultySplitKnown": false
+      }
     },
     {
       "year": 2023,
-      "faculty": null,
+      "faculty": 6,
       "facultyMax": 8,
       "postdocs": 8,
       "students": 8,
@@ -1541,12 +1506,11 @@
           "ting-gao",
           "chao-hsiang-sheu"
         ]
-      },
-      "facultySplitKnown": false
+      }
     },
     {
       "year": 2024,
-      "faculty": null,
+      "faculty": 6,
       "facultyMax": 8,
       "postdocs": 5,
       "students": 8,
@@ -1580,12 +1544,11 @@
           "ravneet-bedi",
           "ting-gao"
         ]
-      },
-      "facultySplitKnown": false
+      }
     },
     {
       "year": 2025,
-      "faculty": null,
+      "faculty": 6,
       "facultyMax": 8,
       "postdocs": 4,
       "students": 7,
@@ -1617,8 +1580,7 @@
           "ishmam-mahbub",
           "peiran-li"
         ]
-      },
-      "facultySplitKnown": false
+      }
     },
     {
       "year": 2026,
@@ -1652,14 +1614,12 @@
           "ishmam-mahbub",
           "peiran-li"
         ]
-      },
-      "facultySplitKnown": true
+      }
     }
   ],
   "methods": [
-    "Faculty use calendar years, with arrival and final years included. Where the appointment status is established, solid blue counts faculty excluding emeriti and pale-blue shading adds emeritus faculty. Each person is counted once per year.",
-    "Dotted blue shows the recorded faculty total, including emeriti. The historical split is omitted where retirement dates are not sufficiently established. The current-year split is established; its appearance in 2026 does not imply retirements in that year. The faculty name list includes everyone counted.",
-    "Historical faculty totals remain provisional. Conflicting appointment dates use the intervals shown in the roster; missing retirement dates are not inferred from publication records. Corrections to these dates are welcome.",
+    "The solid faculty line follows the recorded group history by calendar year, including arrival and departure years. Historical counts are provisional where service dates remain uncertain.",
+    "For the current year, the solid line counts six faculty and the blue addition counts two emeritus colleagues. Historical shaded additions remain provisional because some appointment and retirement dates are unresolved; they should not be read as a verified retirement chronology. Names are listed together.",
     "Postdocs and PhD students use academic years beginning in the year shown and ending the following June. Closed appointments count entry ≤ year < departure; incoming and outgoing summer cohorts do not overlap.",
     "Where only one endpoint is recorded, the chart estimates three years for a postdoc and six years for PhD study, subject to documented exceptions. Estimated dates are not confirmed appointment or enrollment dates.",
     "The chart begins in 1985 because earlier records are incomplete; earlier members remain in the roster. Coverage is still incomplete, especially before 2005. Missing records and approximate dates can change the annual counts. The 2026–27 trainee cohort is in progress.",

@@ -6,9 +6,8 @@
   "annual": [
     {
       "year": 1985,
-      "faculty": 4,
+      "faculty": 6,
       "facultyMax": 7,
-      "facultyUncertain": true,
       "postdocs": 2,
       "students": 5,
       "estimatedPostdocs": 0,
@@ -18,10 +17,8 @@
           "keith-olive",
           "serge-rudaz",
           "stephen-gasiorowicz",
-          "yutaka-hosotani"
-        ],
-        "facultyUncertain": [
           "thomas-f-tom-walsh",
+          "yutaka-hosotani",
           "larry-mclerran",
           "hiroshi-suura"
         ],
@@ -40,9 +37,8 @@
     },
     {
       "year": 1986,
-      "faculty": 4,
+      "faculty": 6,
       "facultyMax": 7,
-      "facultyUncertain": true,
       "postdocs": 4,
       "students": 5,
       "estimatedPostdocs": 0,
@@ -52,10 +48,8 @@
           "keith-olive",
           "serge-rudaz",
           "stephen-gasiorowicz",
-          "yutaka-hosotani"
-        ],
-        "facultyUncertain": [
           "thomas-f-tom-walsh",
+          "yutaka-hosotani",
           "larry-mclerran",
           "hiroshi-suura"
         ],
@@ -76,9 +70,8 @@
     },
     {
       "year": 1987,
-      "faculty": 4,
+      "faculty": 6,
       "facultyMax": 7,
-      "facultyUncertain": true,
       "postdocs": 3,
       "students": 9,
       "estimatedPostdocs": 0,
@@ -88,10 +81,8 @@
           "keith-olive",
           "serge-rudaz",
           "stephen-gasiorowicz",
-          "yutaka-hosotani"
-        ],
-        "facultyUncertain": [
           "thomas-f-tom-walsh",
+          "yutaka-hosotani",
           "larry-mclerran",
           "hiroshi-suura"
         ],
@@ -115,9 +106,8 @@
     },
     {
       "year": 1988,
-      "faculty": 5,
+      "faculty": 7,
       "facultyMax": 7,
-      "facultyUncertain": true,
       "postdocs": 4,
       "students": 11,
       "estimatedPostdocs": 0,
@@ -127,11 +117,9 @@
           "keith-olive",
           "serge-rudaz",
           "stephen-gasiorowicz",
-          "yutaka-hosotani",
-          "larry-mclerran"
-        ],
-        "facultyUncertain": [
           "thomas-f-tom-walsh",
+          "yutaka-hosotani",
+          "larry-mclerran",
           "hiroshi-suura"
         ],
         "postdocs": [
@@ -157,9 +145,8 @@
     },
     {
       "year": 1989,
-      "faculty": 5,
+      "faculty": 7,
       "facultyMax": 7,
-      "facultyUncertain": true,
       "postdocs": 6,
       "students": 9,
       "estimatedPostdocs": 0,
@@ -169,11 +156,9 @@
           "keith-olive",
           "serge-rudaz",
           "stephen-gasiorowicz",
-          "yutaka-hosotani",
-          "larry-mclerran"
-        ],
-        "facultyUncertain": [
           "thomas-f-tom-walsh",
+          "yutaka-hosotani",
+          "larry-mclerran",
           "hiroshi-suura"
         ],
         "postdocs": [
@@ -199,9 +184,8 @@
     },
     {
       "year": 1990,
-      "faculty": 8,
+      "faculty": 10,
       "facultyMax": 10,
-      "facultyUncertain": true,
       "postdocs": 3,
       "students": 11,
       "estimatedPostdocs": 0,
@@ -212,13 +196,11 @@
           "mikhail-shifman",
           "serge-rudaz",
           "stephen-gasiorowicz",
+          "thomas-f-tom-walsh",
           "yutaka-hosotani",
           "larry-mclerran",
           "arkady-vainshtein",
-          "mikhail-voloshin"
-        ],
-        "facultyUncertain": [
-          "thomas-f-tom-walsh",
+          "mikhail-voloshin",
           "hiroshi-suura"
         ],
         "postdocs": [
@@ -243,9 +225,8 @@
     },
     {
       "year": 1991,
-      "faculty": 8,
+      "faculty": 10,
       "facultyMax": 10,
-      "facultyUncertain": true,
       "postdocs": 3,
       "students": 12,
       "estimatedPostdocs": 0,
@@ -256,13 +237,11 @@
           "mikhail-shifman",
           "serge-rudaz",
           "stephen-gasiorowicz",
+          "thomas-f-tom-walsh",
           "yutaka-hosotani",
           "larry-mclerran",
           "arkady-vainshtein",
-          "mikhail-voloshin"
-        ],
-        "facultyUncertain": [
-          "thomas-f-tom-walsh",
+          "mikhail-voloshin",
           "hiroshi-suura"
         ],
         "postdocs": [
@@ -288,9 +267,8 @@
     },
     {
       "year": 1992,
-      "faculty": 8,
+      "faculty": 10,
       "facultyMax": 10,
-      "facultyUncertain": true,
       "postdocs": 4,
       "students": 12,
       "estimatedPostdocs": 0,
@@ -301,13 +279,11 @@
           "mikhail-shifman",
           "serge-rudaz",
           "stephen-gasiorowicz",
+          "thomas-f-tom-walsh",
           "yutaka-hosotani",
           "larry-mclerran",
           "arkady-vainshtein",
-          "mikhail-voloshin"
-        ],
-        "facultyUncertain": [
-          "thomas-f-tom-walsh",
+          "mikhail-voloshin",
           "hiroshi-suura"
         ],
         "postdocs": [
@@ -334,9 +310,8 @@
     },
     {
       "year": 1993,
-      "faculty": 8,
+      "faculty": 10,
       "facultyMax": 10,
-      "facultyUncertain": true,
       "postdocs": 7,
       "students": 10,
       "estimatedPostdocs": 0,
@@ -347,13 +322,11 @@
           "mikhail-shifman",
           "serge-rudaz",
           "stephen-gasiorowicz",
+          "thomas-f-tom-walsh",
           "yutaka-hosotani",
           "larry-mclerran",
           "arkady-vainshtein",
-          "mikhail-voloshin"
-        ],
-        "facultyUncertain": [
-          "thomas-f-tom-walsh",
+          "mikhail-voloshin",
           "hiroshi-suura"
         ],
         "postdocs": [
@@ -381,9 +354,8 @@
     },
     {
       "year": 1994,
-      "faculty": 8,
+      "faculty": 10,
       "facultyMax": 10,
-      "facultyUncertain": true,
       "postdocs": 6,
       "students": 9,
       "estimatedPostdocs": 0,
@@ -394,13 +366,11 @@
           "mikhail-shifman",
           "serge-rudaz",
           "stephen-gasiorowicz",
+          "thomas-f-tom-walsh",
           "yutaka-hosotani",
           "larry-mclerran",
           "arkady-vainshtein",
-          "mikhail-voloshin"
-        ],
-        "facultyUncertain": [
-          "thomas-f-tom-walsh",
+          "mikhail-voloshin",
           "hiroshi-suura"
         ],
         "postdocs": [
@@ -428,7 +398,6 @@
       "year": 1995,
       "faculty": 8,
       "facultyMax": 10,
-      "facultyUncertain": true,
       "postdocs": 6,
       "students": 8,
       "estimatedPostdocs": 0,
@@ -439,13 +408,11 @@
           "mikhail-shifman",
           "serge-rudaz",
           "stephen-gasiorowicz",
+          "thomas-f-tom-walsh",
           "yutaka-hosotani",
           "larry-mclerran",
           "arkady-vainshtein",
-          "mikhail-voloshin"
-        ],
-        "facultyUncertain": [
-          "thomas-f-tom-walsh",
+          "mikhail-voloshin",
           "hiroshi-suura"
         ],
         "postdocs": [
@@ -472,7 +439,6 @@
       "year": 1996,
       "faculty": 8,
       "facultyMax": 10,
-      "facultyUncertain": true,
       "postdocs": 4,
       "students": 6,
       "estimatedPostdocs": 0,
@@ -483,13 +449,11 @@
           "mikhail-shifman",
           "serge-rudaz",
           "stephen-gasiorowicz",
+          "thomas-f-tom-walsh",
           "yutaka-hosotani",
           "larry-mclerran",
           "arkady-vainshtein",
-          "mikhail-voloshin"
-        ],
-        "facultyUncertain": [
-          "thomas-f-tom-walsh",
+          "mikhail-voloshin",
           "hiroshi-suura"
         ],
         "postdocs": [
@@ -510,9 +474,8 @@
     },
     {
       "year": 1997,
-      "faculty": 8,
+      "faculty": 7,
       "facultyMax": 9,
-      "facultyUncertain": true,
       "postdocs": 2,
       "students": 6,
       "estimatedPostdocs": 0,
@@ -523,13 +486,11 @@
           "mikhail-shifman",
           "serge-rudaz",
           "stephen-gasiorowicz",
+          "thomas-f-tom-walsh",
           "yutaka-hosotani",
           "larry-mclerran",
           "arkady-vainshtein",
           "mikhail-voloshin"
-        ],
-        "facultyUncertain": [
-          "thomas-f-tom-walsh"
         ],
         "postdocs": [
           "brian-d-fields",
@@ -547,9 +508,8 @@
     },
     {
       "year": 1998,
-      "faculty": 7,
-      "facultyMax": 8,
-      "facultyUncertain": true,
+      "faculty": 6,
+      "facultyMax": 9,
       "postdocs": 6,
       "students": 3,
       "estimatedPostdocs": 0,
@@ -559,13 +519,12 @@
           "keith-olive",
           "mikhail-shifman",
           "serge-rudaz",
+          "stephen-gasiorowicz",
+          "thomas-f-tom-walsh",
           "yutaka-hosotani",
           "larry-mclerran",
           "arkady-vainshtein",
           "mikhail-voloshin"
-        ],
-        "facultyUncertain": [
-          "thomas-f-tom-walsh"
         ],
         "postdocs": [
           "maxim-pospelov",
@@ -584,9 +543,8 @@
     },
     {
       "year": 1999,
-      "faculty": 7,
-      "facultyMax": 8,
-      "facultyUncertain": true,
+      "faculty": 6,
+      "facultyMax": 9,
       "postdocs": 5,
       "students": 5,
       "estimatedPostdocs": 0,
@@ -596,13 +554,12 @@
           "keith-olive",
           "mikhail-shifman",
           "serge-rudaz",
+          "stephen-gasiorowicz",
+          "thomas-f-tom-walsh",
           "yutaka-hosotani",
           "larry-mclerran",
           "arkady-vainshtein",
           "mikhail-voloshin"
-        ],
-        "facultyUncertain": [
-          "thomas-f-tom-walsh"
         ],
         "postdocs": [
           "maxim-pospelov",
@@ -623,8 +580,7 @@
     {
       "year": 2000,
       "faculty": 6,
-      "facultyMax": 8,
-      "facultyUncertain": true,
+      "facultyMax": 9,
       "postdocs": 4,
       "students": 5,
       "estimatedPostdocs": 0,
@@ -634,13 +590,12 @@
           "keith-olive",
           "mikhail-shifman",
           "serge-rudaz",
+          "stephen-gasiorowicz",
+          "thomas-f-tom-walsh",
           "yutaka-hosotani",
+          "larry-mclerran",
           "arkady-vainshtein",
           "mikhail-voloshin"
-        ],
-        "facultyUncertain": [
-          "thomas-f-tom-walsh",
-          "larry-mclerran"
         ],
         "postdocs": [
           "maxim-pospelov",
@@ -659,9 +614,8 @@
     },
     {
       "year": 2001,
-      "faculty": 5,
-      "facultyMax": 6,
-      "facultyUncertain": true,
+      "faculty": 4,
+      "facultyMax": 7,
       "postdocs": 5,
       "students": 5,
       "estimatedPostdocs": 0,
@@ -671,11 +625,10 @@
           "keith-olive",
           "mikhail-shifman",
           "serge-rudaz",
+          "stephen-gasiorowicz",
+          "thomas-f-tom-walsh",
           "arkady-vainshtein",
           "mikhail-voloshin"
-        ],
-        "facultyUncertain": [
-          "thomas-f-tom-walsh"
         ],
         "postdocs": [
           "maxim-pospelov",
@@ -695,9 +648,8 @@
     },
     {
       "year": 2002,
-      "faculty": 6,
-      "facultyMax": 7,
-      "facultyUncertain": true,
+      "faculty": 5,
+      "facultyMax": 8,
       "postdocs": 3,
       "students": 6,
       "estimatedPostdocs": 0,
@@ -708,11 +660,10 @@
           "mikhail-shifman",
           "tony-gherghetta",
           "serge-rudaz",
+          "stephen-gasiorowicz",
+          "thomas-f-tom-walsh",
           "arkady-vainshtein",
           "mikhail-voloshin"
-        ],
-        "facultyUncertain": [
-          "thomas-f-tom-walsh"
         ],
         "postdocs": [
           "vassilis-c-spanos",
@@ -731,9 +682,8 @@
     },
     {
       "year": 2003,
-      "faculty": 6,
-      "facultyMax": 7,
-      "facultyUncertain": true,
+      "faculty": 5,
+      "facultyMax": 8,
       "postdocs": 4,
       "students": 7,
       "estimatedPostdocs": 0,
@@ -744,11 +694,10 @@
           "mikhail-shifman",
           "tony-gherghetta",
           "serge-rudaz",
+          "stephen-gasiorowicz",
+          "thomas-f-tom-walsh",
           "arkady-vainshtein",
           "mikhail-voloshin"
-        ],
-        "facultyUncertain": [
-          "thomas-f-tom-walsh"
         ],
         "postdocs": [
           "roman-zwicky",
@@ -769,9 +718,8 @@
     },
     {
       "year": 2004,
-      "faculty": 7,
-      "facultyMax": 8,
-      "facultyUncertain": true,
+      "faculty": 6,
+      "facultyMax": 9,
       "postdocs": 5,
       "students": 9,
       "estimatedPostdocs": 0,
@@ -782,12 +730,11 @@
           "mikhail-shifman",
           "tony-gherghetta",
           "serge-rudaz",
+          "stephen-gasiorowicz",
+          "thomas-f-tom-walsh",
           "arkady-vainshtein",
           "mikhail-voloshin",
           "marco-peloso"
-        ],
-        "facultyUncertain": [
-          "thomas-f-tom-walsh"
         ],
         "postdocs": [
           "nelson-nunes",
@@ -811,9 +758,8 @@
     },
     {
       "year": 2005,
-      "faculty": 7,
-      "facultyMax": 8,
-      "facultyUncertain": true,
+      "faculty": 6,
+      "facultyMax": 9,
       "postdocs": 5,
       "students": 10,
       "estimatedPostdocs": 0,
@@ -824,12 +770,11 @@
           "mikhail-shifman",
           "tony-gherghetta",
           "serge-rudaz",
+          "stephen-gasiorowicz",
+          "thomas-f-tom-walsh",
           "arkady-vainshtein",
           "mikhail-voloshin",
           "marco-peloso"
-        ],
-        "facultyUncertain": [
-          "thomas-f-tom-walsh"
         ],
         "postdocs": [
           "joel-giedt",
@@ -854,9 +799,8 @@
     },
     {
       "year": 2006,
-      "faculty": 7,
-      "facultyMax": 8,
-      "facultyUncertain": true,
+      "faculty": 6,
+      "facultyMax": 9,
       "postdocs": 4,
       "students": 11,
       "estimatedPostdocs": 0,
@@ -867,12 +811,11 @@
           "mikhail-shifman",
           "tony-gherghetta",
           "serge-rudaz",
+          "stephen-gasiorowicz",
+          "thomas-f-tom-walsh",
           "arkady-vainshtein",
           "mikhail-voloshin",
           "marco-peloso"
-        ],
-        "facultyUncertain": [
-          "thomas-f-tom-walsh"
         ],
         "postdocs": [
           "christopher-savage",
@@ -897,9 +840,8 @@
     },
     {
       "year": 2007,
-      "faculty": 7,
-      "facultyMax": 8,
-      "facultyUncertain": true,
+      "faculty": 6,
+      "facultyMax": 9,
       "postdocs": 4,
       "students": 13,
       "estimatedPostdocs": 0,
@@ -910,12 +852,11 @@
           "mikhail-shifman",
           "tony-gherghetta",
           "serge-rudaz",
+          "stephen-gasiorowicz",
+          "thomas-f-tom-walsh",
           "arkady-vainshtein",
           "mikhail-voloshin",
           "marco-peloso"
-        ],
-        "facultyUncertain": [
-          "thomas-f-tom-walsh"
         ],
         "postdocs": [
           "jose-alberto-ruiz-cembranos",
@@ -942,9 +883,8 @@
     },
     {
       "year": 2008,
-      "faculty": 7,
-      "facultyMax": 8,
-      "facultyUncertain": true,
+      "faculty": 6,
+      "facultyMax": 9,
       "postdocs": 4,
       "students": 12,
       "estimatedPostdocs": 0,
@@ -955,12 +895,11 @@
           "mikhail-shifman",
           "tony-gherghetta",
           "serge-rudaz",
+          "stephen-gasiorowicz",
+          "thomas-f-tom-walsh",
           "arkady-vainshtein",
           "mikhail-voloshin",
           "marco-peloso"
-        ],
-        "facultyUncertain": [
-          "thomas-f-tom-walsh"
         ],
         "postdocs": [
           "osamu-seto",
@@ -986,9 +925,8 @@
     },
     {
       "year": 2009,
-      "faculty": 6,
-      "facultyMax": 7,
-      "facultyUncertain": true,
+      "faculty": 5,
+      "facultyMax": 8,
       "postdocs": 3,
       "students": 12,
       "estimatedPostdocs": 0,
@@ -998,12 +936,11 @@
           "keith-olive",
           "mikhail-shifman",
           "serge-rudaz",
+          "stephen-gasiorowicz",
+          "thomas-f-tom-walsh",
           "arkady-vainshtein",
           "mikhail-voloshin",
           "marco-peloso"
-        ],
-        "facultyUncertain": [
-          "thomas-f-tom-walsh"
         ],
         "postdocs": [
           "azar-mustafayev",
@@ -1028,9 +965,8 @@
     },
     {
       "year": 2010,
-      "faculty": 6,
-      "facultyMax": 7,
-      "facultyUncertain": true,
+      "faculty": 5,
+      "facultyMax": 8,
       "postdocs": 3,
       "students": 13,
       "estimatedPostdocs": 0,
@@ -1040,12 +976,11 @@
           "keith-olive",
           "mikhail-shifman",
           "serge-rudaz",
+          "stephen-gasiorowicz",
+          "thomas-f-tom-walsh",
           "arkady-vainshtein",
           "mikhail-voloshin",
           "marco-peloso"
-        ],
-        "facultyUncertain": [
-          "thomas-f-tom-walsh"
         ],
         "postdocs": [
           "neil-barnaby",
@@ -1071,9 +1006,8 @@
     },
     {
       "year": 2011,
-      "faculty": 6,
-      "facultyMax": 7,
-      "facultyUncertain": true,
+      "faculty": 5,
+      "facultyMax": 8,
       "postdocs": 4,
       "students": 14,
       "estimatedPostdocs": 0,
@@ -1083,12 +1017,11 @@
           "keith-olive",
           "mikhail-shifman",
           "serge-rudaz",
+          "stephen-gasiorowicz",
+          "thomas-f-tom-walsh",
           "arkady-vainshtein",
           "mikhail-voloshin",
           "marco-peloso"
-        ],
-        "facultyUncertain": [
-          "thomas-f-tom-walsh"
         ],
         "postdocs": [
           "david-tran",
@@ -1116,9 +1049,8 @@
     },
     {
       "year": 2012,
-      "faculty": 6,
-      "facultyMax": 7,
-      "facultyUncertain": true,
+      "faculty": 5,
+      "facultyMax": 8,
       "postdocs": 5,
       "students": 10,
       "estimatedPostdocs": 0,
@@ -1128,12 +1060,11 @@
           "keith-olive",
           "mikhail-shifman",
           "serge-rudaz",
+          "stephen-gasiorowicz",
+          "thomas-f-tom-walsh",
           "arkady-vainshtein",
           "mikhail-voloshin",
           "marco-peloso"
-        ],
-        "facultyUncertain": [
-          "thomas-f-tom-walsh"
         ],
         "postdocs": [
           "aleksey-cherman",
@@ -1158,9 +1089,8 @@
     },
     {
       "year": 2013,
-      "faculty": 7,
-      "facultyMax": 8,
-      "facultyUncertain": true,
+      "faculty": 6,
+      "facultyMax": 9,
       "postdocs": 3,
       "students": 10,
       "estimatedPostdocs": 0,
@@ -1171,12 +1101,11 @@
           "mikhail-shifman",
           "tony-gherghetta",
           "serge-rudaz",
+          "stephen-gasiorowicz",
+          "thomas-f-tom-walsh",
           "arkady-vainshtein",
           "mikhail-voloshin",
           "marco-peloso"
-        ],
-        "facultyUncertain": [
-          "thomas-f-tom-walsh"
         ],
         "postdocs": [
           "aleksey-cherman",
@@ -1199,9 +1128,8 @@
     },
     {
       "year": 2014,
-      "faculty": 7,
-      "facultyMax": 8,
-      "facultyUncertain": true,
+      "faculty": 6,
+      "facultyMax": 9,
       "postdocs": 5,
       "students": 11,
       "estimatedPostdocs": 0,
@@ -1212,12 +1140,11 @@
           "mikhail-shifman",
           "tony-gherghetta",
           "serge-rudaz",
+          "stephen-gasiorowicz",
+          "thomas-f-tom-walsh",
           "arkady-vainshtein",
           "mikhail-voloshin",
           "marco-peloso"
-        ],
-        "facultyUncertain": [
-          "thomas-f-tom-walsh"
         ],
         "postdocs": [
           "lauren-pearce",
@@ -1243,9 +1170,8 @@
     },
     {
       "year": 2015,
-      "faculty": 7,
-      "facultyMax": 8,
-      "facultyUncertain": true,
+      "faculty": 6,
+      "facultyMax": 9,
       "postdocs": 3,
       "students": 11,
       "estimatedPostdocs": 0,
@@ -1256,12 +1182,11 @@
           "mikhail-shifman",
           "tony-gherghetta",
           "serge-rudaz",
+          "stephen-gasiorowicz",
+          "thomas-f-tom-walsh",
           "arkady-vainshtein",
           "mikhail-voloshin",
           "marco-peloso"
-        ],
-        "facultyUncertain": [
-          "thomas-f-tom-walsh"
         ],
         "postdocs": [
           "lauren-pearce",
@@ -1285,9 +1210,8 @@
     },
     {
       "year": 2016,
-      "faculty": 7,
-      "facultyMax": 8,
-      "facultyUncertain": true,
+      "faculty": 6,
+      "facultyMax": 9,
       "postdocs": 1,
       "students": 8,
       "estimatedPostdocs": 0,
@@ -1298,12 +1222,11 @@
           "mikhail-shifman",
           "tony-gherghetta",
           "serge-rudaz",
+          "stephen-gasiorowicz",
+          "thomas-f-tom-walsh",
           "arkady-vainshtein",
           "mikhail-voloshin",
           "marco-peloso"
-        ],
-        "facultyUncertain": [
-          "thomas-f-tom-walsh"
         ],
         "postdocs": [
           "lauren-pearce"
@@ -1322,9 +1245,8 @@
     },
     {
       "year": 2017,
-      "faculty": 7,
+      "faculty": 6,
       "facultyMax": 8,
-      "facultyUncertain": true,
       "postdocs": 1,
       "students": 8,
       "estimatedPostdocs": 0,
@@ -1335,12 +1257,10 @@
           "mikhail-shifman",
           "tony-gherghetta",
           "serge-rudaz",
+          "thomas-f-tom-walsh",
           "arkady-vainshtein",
           "mikhail-voloshin",
           "marco-peloso"
-        ],
-        "facultyUncertain": [
-          "thomas-f-tom-walsh"
         ],
         "postdocs": [
           "edwin-ireson"
@@ -1359,9 +1279,8 @@
     },
     {
       "year": 2018,
-      "faculty": 7,
+      "faculty": 6,
       "facultyMax": 8,
-      "facultyUncertain": true,
       "postdocs": 2,
       "students": 8,
       "estimatedPostdocs": 0,
@@ -1372,12 +1291,10 @@
           "mikhail-shifman",
           "tony-gherghetta",
           "serge-rudaz",
+          "thomas-f-tom-walsh",
           "arkady-vainshtein",
           "mikhail-voloshin",
           "marco-peloso"
-        ],
-        "facultyUncertain": [
-          "thomas-f-tom-walsh"
         ],
         "postdocs": [
           "kunio-kaneta",
@@ -1397,9 +1314,8 @@
     },
     {
       "year": 2019,
-      "faculty": 6,
-      "facultyMax": 7,
-      "facultyUncertain": true,
+      "faculty": 5,
+      "facultyMax": 8,
       "postdocs": 2,
       "students": 10,
       "estimatedPostdocs": 0,
@@ -1411,10 +1327,9 @@
           "tony-gherghetta",
           "maxim-pospelov",
           "serge-rudaz",
+          "thomas-f-tom-walsh",
+          "arkady-vainshtein",
           "mikhail-voloshin"
-        ],
-        "facultyUncertain": [
-          "thomas-f-tom-walsh"
         ],
         "postdocs": [
           "matheus-hostert",
@@ -1436,9 +1351,8 @@
     },
     {
       "year": 2020,
-      "faculty": 7,
-      "facultyMax": 8,
-      "facultyUncertain": true,
+      "faculty": 6,
+      "facultyMax": 9,
       "postdocs": 3,
       "students": 8,
       "estimatedPostdocs": 0,
@@ -1451,10 +1365,9 @@
           "maxim-pospelov",
           "zhen-liu",
           "serge-rudaz",
+          "thomas-f-tom-walsh",
+          "arkady-vainshtein",
           "mikhail-voloshin"
-        ],
-        "facultyUncertain": [
-          "thomas-f-tom-walsh"
         ],
         "postdocs": [
           "andrey-shkerin",
@@ -1475,9 +1388,8 @@
     },
     {
       "year": 2021,
-      "faculty": 6,
-      "facultyMax": 7,
-      "facultyUncertain": true,
+      "faculty": 5,
+      "facultyMax": 8,
       "postdocs": 6,
       "students": 9,
       "estimatedPostdocs": 0,
@@ -1489,10 +1401,9 @@
           "tony-gherghetta",
           "maxim-pospelov",
           "zhen-liu",
-          "serge-rudaz"
-        ],
-        "facultyUncertain": [
-          "thomas-f-tom-walsh"
+          "serge-rudaz",
+          "thomas-f-tom-walsh",
+          "arkady-vainshtein"
         ],
         "postdocs": [
           "kunfeng-lyu",
@@ -1517,9 +1428,8 @@
     },
     {
       "year": 2022,
-      "faculty": 6,
-      "facultyMax": 7,
-      "facultyUncertain": true,
+      "faculty": 5,
+      "facultyMax": 8,
       "postdocs": 7,
       "students": 9,
       "estimatedPostdocs": 0,
@@ -1531,10 +1441,9 @@
           "tony-gherghetta",
           "maxim-pospelov",
           "zhen-liu",
-          "serge-rudaz"
-        ],
-        "facultyUncertain": [
-          "thomas-f-tom-walsh"
+          "serge-rudaz",
+          "thomas-f-tom-walsh",
+          "arkady-vainshtein"
         ],
         "postdocs": [
           "saarik-kalia",
@@ -1560,9 +1469,8 @@
     },
     {
       "year": 2023,
-      "faculty": 6,
-      "facultyMax": 7,
-      "facultyUncertain": true,
+      "faculty": 5,
+      "facultyMax": 8,
       "postdocs": 8,
       "students": 8,
       "estimatedPostdocs": 0,
@@ -1574,10 +1482,9 @@
           "tony-gherghetta",
           "maxim-pospelov",
           "zhen-liu",
-          "serge-rudaz"
-        ],
-        "facultyUncertain": [
-          "thomas-f-tom-walsh"
+          "serge-rudaz",
+          "thomas-f-tom-walsh",
+          "arkady-vainshtein"
         ],
         "postdocs": [
           "evgenii-ievlev",
@@ -1603,9 +1510,8 @@
     },
     {
       "year": 2024,
-      "faculty": 6,
-      "facultyMax": 7,
-      "facultyUncertain": true,
+      "faculty": 5,
+      "facultyMax": 8,
       "postdocs": 5,
       "students": 8,
       "estimatedPostdocs": 0,
@@ -1617,10 +1523,9 @@
           "tony-gherghetta",
           "maxim-pospelov",
           "zhen-liu",
-          "serge-rudaz"
-        ],
-        "facultyUncertain": [
-          "thomas-f-tom-walsh"
+          "serge-rudaz",
+          "thomas-f-tom-walsh",
+          "arkady-vainshtein"
         ],
         "postdocs": [
           "evgenii-ievlev",
@@ -1643,9 +1548,8 @@
     },
     {
       "year": 2025,
-      "faculty": 6,
-      "facultyMax": 7,
-      "facultyUncertain": true,
+      "faculty": 5,
+      "facultyMax": 8,
       "postdocs": 4,
       "students": 7,
       "estimatedPostdocs": 0,
@@ -1657,10 +1561,9 @@
           "tony-gherghetta",
           "maxim-pospelov",
           "zhen-liu",
-          "serge-rudaz"
-        ],
-        "facultyUncertain": [
-          "thomas-f-tom-walsh"
+          "serge-rudaz",
+          "thomas-f-tom-walsh",
+          "arkady-vainshtein"
         ],
         "postdocs": [
           "evgenii-ievlev",
@@ -1681,9 +1584,8 @@
     },
     {
       "year": 2026,
-      "faculty": 6,
-      "facultyMax": 7,
-      "facultyUncertain": true,
+      "faculty": 5,
+      "facultyMax": 8,
       "postdocs": 2,
       "students": 7,
       "estimatedPostdocs": 0,
@@ -1695,10 +1597,9 @@
           "tony-gherghetta",
           "maxim-pospelov",
           "zhen-liu",
-          "serge-rudaz"
-        ],
-        "facultyUncertain": [
-          "thomas-f-tom-walsh"
+          "serge-rudaz",
+          "thomas-f-tom-walsh",
+          "arkady-vainshtein"
         ],
         "postdocs": [
           "erwin-tanin",
@@ -1717,8 +1618,8 @@
     }
   ],
   "methods": [
-    "Non-emeritus faculty appointments by calendar year, with arrival and departure years included. The line counts records within documented appointment ranges.",
-    "The shaded range adds possible appointment years where appointment dates are unresolved. It is an archival date range, not a statistical confidence interval. Earlier unrecorded service and missing people may remain.",
+    "The solid faculty line follows reviewed group-counting intervals by calendar year, including arrival and departure years. Some historical intervals are approximate and should not be read as exact employment dates.",
+    "The blue extension represents the broader faculty community, including records whose dates are incomplete. The range spans the main count and this broader community; it is not a statistical confidence interval. Names are listed together without assigning individual participation categories.",
     "Postdocs and PhD students use academic years beginning in the year shown and ending the following June. Closed appointments count entry ≤ year < departure; incoming and outgoing summer cohorts do not overlap.",
     "Where only one endpoint is recorded, the chart estimates three years for a postdoc and six years for PhD study, subject to documented exceptions. Estimated dates are not confirmed appointment or enrollment dates.",
     "The chart begins in 1985 because earlier records are incomplete; earlier members remain in the roster. Coverage is still incomplete, especially before 2005. Missing records and approximate dates can change the annual counts. The 2026–27 trainee cohort is in progress.",

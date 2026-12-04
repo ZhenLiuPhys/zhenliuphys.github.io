@@ -69,7 +69,6 @@
 .year-members p{color:var(--muted);margin:0;overflow-wrap:anywhere}
 .year-members a{color:inherit;text-decoration:none;border-bottom:1px solid #dfe0da}
 .year-members a:hover{color:var(--maroon);border-color:var(--maroon)}
-.year-members .year-members-note{grid-column:1/-1;font-size:.8125rem}
 .chart-caveat{font-size:.8125rem;line-height:1.6;color:var(--muted);margin-top:13px!important;max-width:930px}
 .chart-empty{padding:32px 0;font-size:1rem;max-width:650px}
 .history-methods{border-bottom:1px solid var(--line);margin-top:8px;font-size:.875rem}

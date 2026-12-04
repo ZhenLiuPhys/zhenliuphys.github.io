@@ -40,24 +40,16 @@
     if (memberYear !== year) {
       memberYear = year;
       for (const key of ['faculty','postdocs','students']) {
-        const entries = (row.members?.[key] || []).map(slug => ({slug,uncertain:false}));
-        if (key === 'faculty') entries.push(...(row.members?.facultyUncertain || []).map(slug => ({slug,uncertain:true})));
+        const entries = row.members?.[key] || [];
         const list = memberLists[key]; list.replaceChildren();
-        entries.forEach(({slug,uncertain}, index) => {
+        entries.forEach((slug, index) => {
           if (index) list.append(document.createTextNode(', '));
-          const name = document.createElement('span');
           const link = document.createElement('a');
           link.href = '#' + encodeURIComponent(slug); link.textContent = personLabels.get(slug);
-          name.append(link);
-          if (uncertain) {
-            const mark = document.createElement('sup'); mark.textContent = '*'; name.append(mark);
-            link.setAttribute('aria-describedby','year-members-note');
-          }
-          list.append(name);
+          list.append(link);
         });
         if (!entries.length) list.textContent = 'None recorded';
       }
-      document.getElementById('year-members-note').hidden = !row.members?.facultyUncertain?.length;
     }
     selectionGroup.replaceChildren();
     const x = geometry.x(year + 0.5);
@@ -76,7 +68,7 @@
     geometry = {x,y,top,bottom};
     const svg = node('svg', {viewBox:`0 0 ${width} ${height}`, width, height, role:'img', 'aria-labelledby':'history-svg-title history-svg-description'});
     svg.append(node('title', {id:'history-svg-title'}, `Recorded group composition, ${selected.label}`));
-    svg.append(node('desc', {id:'history-svg-description'}, `Vertical scale is 0 to ${maximum} people and adjusts to the selected period. Faculty are the thick solid line with circles, postdocs are dashed with squares, and PhD students are dash-dot with triangles. Faculty shading shows unresolved appointment dates. Exact annual values are in the data table below.`));
+    svg.append(node('desc', {id:'history-svg-description'}, `Vertical scale is 0 to ${maximum} people and adjusts to the selected period. Faculty are the thick solid line with circles, postdocs are dashed with squares, and PhD students are dash-dot with triangles. The pale-blue faculty extension represents broader faculty connections and dates not fully established. The faculty name list includes everyone represented by the solid line and shaded extension. Exact annual values are in the data table below.`));
     if (selected.start < 2005) {
       svg.append(node('rect', {x:left, y:top, width:x(Math.min(2005,selected.end+1))-left, height:bottom-top, class:'chart-early'}));
       svg.append(node('text', {x:left+8, y:18, class:'chart-early-label'}, width < 500 ? 'Early records incomplete' : 'Records before 2005 are incomplete'));
@@ -94,7 +86,7 @@
     }
     if(x(selected.end)-x(ticks.at(-1))>40) ticks.push(selected.end);
     for(const value of ticks) svg.append(node('text',{x:x(value+0.5),y:height-9,'text-anchor':'middle',class:'chart-tick'},value));
-    // Each shaded rectangle spans possible additional faculty appointments in that calendar year.
+    // The shaded extension is distinct from the solid faculty series.
     const band=node('g', {class:'faculty-band', opacity:role && role!=='Faculty'?0.4:1});
     for (const row of data) if(row.facultyMax>row.faculty) band.append(node('rect',{x:x(row.year),y:y(row.facultyMax),width:x(row.year+1)-x(row.year)+0.1,height:y(row.faculty)-y(row.facultyMax)}));
     svg.append(band);

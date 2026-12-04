@@ -193,8 +193,16 @@
           "start": 1961,
           "end": 1997,
           "ongoing": false
+        },
+        {
+          "role": "Faculty",
+          "start": 1998,
+          "end": 2016,
+          "ongoing": false,
+          "status": "emeritus"
         }
-      ]
+      ],
+      "periodNote": "Retired in 1997; remained Professor Emeritus until 2016."
     },
     {
       "slug": "jonathan-l-rosner",

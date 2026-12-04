@@ -12,6 +12,8 @@ assert [r['year'] for r in rows] == list(range(data['firstYear'], data['lastYear
 keys = ('faculty', 'postdocs', 'students')
 assert all(isinstance(r[k], int) and r[k] >= 0 for r in rows for k in (*keys, 'facultyMax'))
 assert all(r['facultyMax'] >= r['faculty'] for r in rows)
+assert all(len(r['members']['faculty']) == r['facultyMax'] for r in rows)
+assert all(len(r['members']['faculty']) == len(set(r['members']['faculty'])) for r in rows)
 maximum = 2 * math.ceil((max(max(r[k] for k in (*keys, 'facultyMax')) for r in rows) + 1) / 2)
 width, height, left, right, top, bottom = 1100, 318, 34, 16, 31, 282
 first, last = data['firstYear'], data['lastYear']
@@ -21,7 +23,7 @@ def text(px, py, value, extra=''):
     return f'<text x="{px:.2f}" y="{py:.2f}" {extra}>{html.escape(str(value))}</text>'
 svg = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height}" role="img" aria-labelledby="history-static-title history-static-desc">',
        f'<title id="history-static-title">People through the years, {first}–{last}</title>',
-       '<desc id="history-static-desc">Annual faculty, postdoc and PhD student counts. Faculty shading represents unresolved appointment dates. Records before 2005 are incomplete. See the annual data table and counting explanation.</desc>',
+       '<desc id="history-static-desc">Annual faculty, postdoc and PhD student counts. The blue faculty extension represents broader faculty connections and dates not fully established; it is not a statistical confidence interval. Records before 2005 are incomplete. See the annual data table and counting explanation.</desc>',
        '<style>text{font:13px Arial,Helvetica,sans-serif;fill:#545e60}.series-faculty{fill:none;stroke:#17567E;stroke-width:4}.series-postdocs{fill:none;stroke:#EB7E6E;stroke-width:2.8;stroke-dasharray:9 5}.series-students{fill:none;stroke:#FFB838;stroke-width:3;stroke-dasharray:10 4 2 4}</style>',
        f'<rect x="{left}" y="{top}" width="{x(2005)-left:.2f}" height="{bottom-top}" fill="#d9ddda" opacity=".19"/>',
        text(left+8, 18, 'Records before 2005 are incomplete')]
@@ -45,6 +47,6 @@ output = ROOT / 'static/het/data/history.csv'
 output.parent.mkdir(parents=True, exist_ok=True)
 with output.open('w', newline='') as stream:
     writer = csv.writer(stream, lineterminator="\n")
-    writer.writerow(['Calendar year / academic-year start', 'Faculty supported by dated records', 'Faculty including unresolved appointment dates', 'Postdocs (including fellows)', 'PhD students', 'Postdocs with estimated dates', 'Students with estimated dates'])
+    writer.writerow(['Calendar year / academic-year start', 'Faculty (solid line)', 'Faculty including shaded extension', 'Postdocs (including fellows)', 'PhD students', 'Postdocs with estimated dates', 'Students with estimated dates'])
     for r in rows: writer.writerow([r['year'],r['faculty'],r['facultyMax'],r['postdocs'],r['students'],r.get('estimatedPostdocs',0),r.get('estimatedStudents',0)])
 print(f'Built static figure and CSV for {len(rows)} years; fixed y-axis 0–{maximum}.')

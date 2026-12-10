@@ -124,3 +124,8 @@
 }
 @media(max-width:380px){.history-figure{padding-inline:10px}.chart-legend{gap:7px 12px}.chart-legend svg{width:27px}.roster-heading{display:block}.roster-heading .text-link{margin-top:8px}}
 @media(prefers-reduced-motion:reduce){.period-controls button,.chart-legend>span{transition:none}}
+
+.university-line .container{align-items:center;gap:16px}
+.university-line span{margin-left:.75em}
+.university-line .home-link{color:white;text-decoration:none;white-space:nowrap}
+.university-line .home-link:hover{color:#f3dfa6;text-decoration:underline}

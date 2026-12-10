@@ -1,0 +1,23 @@
+{{- $text := .text | default "" -}}
+{{- $url := .url | default "" -}}
+{{- if not $url -}}
+  {{- $text | safeHTML -}}
+{{- else -}}
+  {{- $href := partial "rel-internal.html" (dict "href" $url) -}}
+  {{- $hrefEsc := $href | htmlEscape -}}
+  {{- $anchors := findRE `<a\s[\s\S]*?</a>` $text -}}
+  {{- if $anchors -}}
+    {{- range $i, $a := $anchors -}}
+      {{- $text = replace $text $a (printf "@@A%d@@" $i) -}}
+    {{- end -}}
+    {{- $wrapped := printf `<a class="feed-sentence" href="%s">%s</a>` $hrefEsc $text -}}
+    {{- range $i, $a := $anchors -}}
+      {{- $wrapped = replace $wrapped (printf "@@A%d@@" $i) (printf `</a>%s<a class="feed-sentence" href="%s">` $a $hrefEsc) -}}
+    {{- end -}}
+    {{- $wrapped = replaceRE `<a class="feed-sentence" href="[^"]*">\s*</a>` "" $wrapped -}}
+    {{- $wrapped = replaceRE `<a class="feed-sentence" href="[^"]*">([.!?…,;:]+)</a>` "$1" $wrapped -}}
+    {{- $wrapped | safeHTML -}}
+  {{- else -}}
+    <a class="feed-sentence" href="{{ $href }}">{{ $text | safeHTML }}</a>
+  {{- end -}}
+{{- end -}}

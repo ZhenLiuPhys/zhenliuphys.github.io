@@ -1,17 +1,37 @@
+- id: pub-l1-001-low-scale-baryon-portal-baryogenesis
+  title: Low-scale baryon-portal baryogenesis
+  year: 2026
+  date: '2026-12-01'
+  authors: S. Kalia, Z. Liu, M. Pospelov
+  venue: S. Kalia, Z. Liu, M. Pospelov, submitted, 2612.06401 [hep-ph] (2026)
+  doi: ''
+  arxiv: '2612.06401'
+  journal_url: ''
+  section: refereed_journals
+  featured: false
+  source: Material/ZhenLiu_CV.tex
+  raw_text: Low-scale baryon-portal baryogenesis, S. Kalia, Z. Liu, M. Pospelov, submitted,
+    2612.06401 [hep-ph] (2026)
+  journal: ''
+  status: ''
+  venue_display: submitted
+  tags:
+  - bsm
+  - dark-sector
 - id: pub-l1-001-unstable-particle-collisions-in-space-and-time
   title: Unstable particle collisions in space and time
   year: 2026
   date: '2026-11-01'
-  authors: ''
-  venue: I. Lorences, Z. Liu, G. Panico, A. Wulzer, submitted, 2611.26844 [hep-ph](2026)
+  authors: I. Corral Lorences, Z. Liu, G. Panico, A. Wulzer
+  venue: I. Corral Lorences, Z. Liu, G. Panico, A. Wulzer, submitted, 2611.26844 [hep-ph](2026)
   doi: ''
   arxiv: '2611.26844'
   journal_url: ''
   section: refereed_journals
   featured: true
   source: Material/ZhenLiu_CV.tex
-  raw_text: Unstable particle collisions in space and time, I. Lorences, Z. Liu, G.
-    Panico, A. Wulzer, submitted, 2611.26844 [hep-ph](2026)
+  raw_text: Unstable particle collisions in space and time, I. Corral Lorences, Z.
+    Liu, G. Panico, A. Wulzer, submitted, 2611.26844 [hep-ph](2026)
   journal: ''
   status: ''
   venue_display: submitted
@@ -22,7 +42,7 @@
   title: Off-shell continuation from on-shell recursion
   year: 2026
   date: '2026-11-01'
-  authors: ''
+  authors: W. Ke, Z. Liu, I. Mahbub
   venue: W. Ke, Z.Liu, I. Mahbub, submitted, 2611.13096 [hep-ph](2026)
   doi: ''
   arxiv: '2611.13096'
@@ -42,7 +62,7 @@
   title: Fast, training-free simplification of spinor-helicity amplitudes
   year: 2026
   date: '2026-11-01'
-  authors: ''
+  authors: Y. Fei, Z. Liu
   venue: Y. Fei, Z. Liu, submitted, 2611.10115 [hep-th](2026)
   doi: ''
   arxiv: '2611.10115'
@@ -62,7 +82,7 @@
   title: An Emergent Variance Scale in Learned Representations of QCD Jets
   year: 2026
   date: '2026-11-01'
-  authors: ''
+  authors: P. Li, Z. Liu, S. Pan, N. Strobbe, Q. Wang
   venue: P. Li, Z. Liu, S. Pan, N. Strobbe, Q. Wang, submitted, 2611.35092 [hep-ph](2026)
   doi: ''
   arxiv: '2611.35092'
@@ -79,11 +99,31 @@
   - ai-ml
   - standard-model
   - lhc
+- id: pub-l3-001-blueprint-for-an-ai-enabled-particle-theory-community
+  title: Blueprint for an AI-Enabled Particle Theory Community
+  year: 2026
+  date: '2026-10-01'
+  authors: G. Fleming et al
+  venue: G. Fleming et al, 2610.28505 [hep-ph] (2026)
+  doi: ''
+  arxiv: '2610.28505'
+  journal_url: ''
+  section: other_publications_contributor
+  featured: false
+  source: Material/ZhenLiu_CV.tex
+  raw_text: Blueprint for an AI-Enabled Particle Theory Community, G. Fleming et al,
+    2610.28505 [hep-ph] (2026)
+  journal: ''
+  status: ''
+  venue_display: ''
+  tags:
+  - ai-ml
+  - bsm
 - id: pub-l1-001-the-forward-neutrino-flux-and-its-secondaries-at-a-10-tev-muon-collider
   title: The Forward Neutrino Flux and its Secondaries at a 10 TeV Muon Collider
   year: 2026
   date: '2026-08-01'
-  authors: ''
+  authors: J. Y. Choi, M. Hostert, P. R. Li, Z. Liu
   venue: J.Y. Choi, M.Hostert, P.R. Li, Z. Liu, submitted, 2608.02718 [hep-ph](2026)
   doi: ''
   arxiv: '2608.02718'
@@ -105,7 +145,7 @@
   title: New Gauge Forces, Neutron Stars and Schwinger Neutrino Production
   year: 2026
   date: '2026-06-01'
-  authors: ''
+  authors: Y. X. Liu, Z. Liu, A. Shkerin, J. Shu, Y. Zhao
   venue: Y.X. Liu, Z. Liu, A. Shkerin, J. Shu, Y. Zhao, submitted, 2606.20393 [hep-ph](2026)
   doi: ''
   arxiv: '2606.20393'
@@ -127,7 +167,7 @@
   title: 'Electroweak Restoration: SMEFT and HEFT'
   year: 2026
   date: '2026-05-01'
-  authors: ''
+  authors: I. Lewis, Z. Liu, I. Mahbub
   venue: I. Lewis, Z. Liu, I. Mahbub, submitted, 2605.08433 [hep-ph](2026)
   doi: ''
   arxiv: '2605.08433'
@@ -149,7 +189,7 @@
     Absorber'
   year: 2026
   date: '2026-05-01'
-  authors: ''
+  authors: J. Adhikary, P. R. Li, Z. Liu, S. Trojanowski, A. Zabihi
   venue: J. Adhikary, P.R. Li, Z. Liu, S. Trojanowski, A. Zabihi, Phys.Rev.D 114 (2026)
     1, 015011 , 2605.13964 [hep-ph](2026)
   doi: 10.1103/5s3t-x8l1
@@ -172,7 +212,7 @@
   title: Z Boson Radiative Decay Z-> mu^+mu^-gamma at the LHC
   year: 2026
   date: '2026-04-01'
-  authors: ''
+  authors: Y. F. Fei, P. R. Li, Z. Liu, M. Pospelov
   venue: Y.F. Fei, P.R. Li, Z. Liu, M. Pospelov, JHEP 09 (2026) 154, 2604.13156 [hep-ph](2026)
   doi: 10.1007/JHEP09(2026)154
   arxiv: '2604.13156'
@@ -193,7 +233,7 @@
   title: A Busy Higgs Signal
   year: 2026
   date: '2026-04-01'
-  authors: ''
+  authors: P. R. Li, Z. Liu, L. T. Wang
   venue: P.R. Li, Z. Liu, L.T. Wang, submitted, 2604.14284 [hep-ph](2026)
   doi: ''
   arxiv: '2604.14284'
@@ -216,7 +256,7 @@
     A Community Vision'
   year: 2026
   date: '2026-02-01'
-  authors: ''
+  authors: Aarrestad et al
   venue: Aarrestad et al, 2602.17582 [hep-ex] (2026)
   doi: ''
   arxiv: '2602.17582'
@@ -226,9 +266,9 @@
   source: Material/ZhenLiu_CV.tex
   raw_text: 'Building an AI-native Research Ecosystem for Experimental Particle Physics:
     A Community Vision, Aarrestad et al, 2602.17582 [hep-ex] (2026)'
-  journal: Aarrestad et al
+  journal: ''
   status: ''
-  venue_display: Aarrestad et al
+  venue_display: ''
   tags:
   - bsm
   - ai-ml
@@ -236,7 +276,7 @@
   title: LHC Shines on Positivity
   year: 2025
   date: '2025-12-01'
-  authors: ''
+  authors: Z. Liu, K. F. Lyu, T. Wu
   venue: Z. Liu, K.F. Lyu, T. Wu, Chin.Phys.C 50 (2026) 9, 091003, 2512.04336 [hep-ph](2025)
   doi: 10.1088/1674-1137/ae74be
   arxiv: '2512.04336'
@@ -257,8 +297,8 @@
   title: 'MuCol Milestone Report No. 7: Consolidated Parameters'
   year: 2025
   date: '2025-10-01'
-  authors: ''
-  venue: MuCol Collaboration, 2510.27437 [hep-acc-ph] (2025)
+  authors: MuCol Collaboration
+  venue: MuCol Collaboration, 2510.27437 [physics.acc-ph] (2025)
   doi: ''
   arxiv: '2510.27437'
   journal_url: ''
@@ -266,30 +306,32 @@
   featured: false
   source: Material/ZhenLiu_CV.tex
   raw_text: 'MuCol Milestone Report No. 7: Consolidated Parameters, MuCol Collaboration,
-    2510.27437 [hep-acc-ph] (2025)'
-  journal: MuCol Collaboration
+    2510.27437 [physics.acc-ph] (2025)'
+  journal: ''
   status: ''
-  venue_display: MuCol Collaboration
+  venue_display: ''
   tags:
   - bsm
   - muon-collider
 - id: pub-l1-006-improved-dark-photon-sensitivity-from-the-dark-srf-experiment
-  title: Improved Dark Photon Sensitivity from the Dark SRF Experiment
+  title: Improved Dark Photon Sensitivity from a Superconducting-Radio-Frequency-Cavity
+    Experiment
   year: 2025
   date: '2025-10-01'
-  authors: ''
-  venue: S. Kalia, Z. Liu et al, Phys.Rev.Lett. 136, 111802, 2510.02427 [hep-ex](2025)
+  authors: S. Kalia, Z. Liu et al
+  venue: S. Kalia, Z. Liu et al, Phys. Rev. Lett. 136, 111802 (2026), 2510.02427 [hep-ex](2025)
   doi: 10.1103/p7r3-c15d
   arxiv: '2510.02427'
   journal_url: https://journals.aps.org/prl/abstract/10.1103/p7r3-c15d
   section: refereed_journals
   featured: false
   source: Material/ZhenLiu_CV.tex
-  raw_text: Improved Dark Photon Sensitivity from the Dark SRF Experiment, S. Kalia,
-    Z. Liu et al, Phys.Rev.Lett. 136, 111802, 2510.02427 [hep-ex](2025)
-  journal: Phys.Rev.Lett. 136, 111802
+  raw_text: Improved Dark Photon Sensitivity from a Superconducting-Radio-Frequency-Cavity
+    Experiment, S. Kalia, Z. Liu et al, Phys. Rev. Lett. 136, 111802 (2026), 2510.02427
+    [hep-ex](2025)
+  journal: Phys. Rev. Lett. 136, 111802
   status: ''
-  venue_display: Phys.Rev.Lett. 136, 111802
+  venue_display: Phys. Rev. Lett. 136, 111802
   tags:
   - dark-sector
   - sensing-qis
@@ -297,7 +339,7 @@
   title: CEPC Technical Design Report - Reference Detector
   year: 2025
   date: '2025-10-01'
-  authors: ''
+  authors: CEPC Study Group
   venue: CEPC Study Group, 2510.05260 [hep-ex] (2025)
   doi: ''
   arxiv: '2510.05260'
@@ -307,9 +349,9 @@
   source: Material/ZhenLiu_CV.tex
   raw_text: CEPC Technical Design Report - Reference Detector, CEPC Study Group, 2510.05260
     [hep-ex] (2025)
-  journal: CEPC Study Group
+  journal: ''
   status: ''
-  venue_display: CEPC Study Group
+  venue_display: ''
   tags:
   - bsm
   - cepc-fcc
@@ -317,19 +359,20 @@
   title: A Beamdump Facility at Jefferson Lab
   year: 2025
   date: '2025-10-01'
-  authors: ''
-  venue: P. Achenbach et al, 2510.09652 [hep.acc-ph] (2025)
-  doi: ''
+  authors: P. Achenbach et al
+  venue: P. Achenbach et al, Eur. Phys. J. A 61, 285 (2025), 2510.09652 [physics.acc-ph]
+    (2025)
+  doi: 10.1140/epja/s10050-025-01748-6
   arxiv: '2510.09652'
   journal_url: ''
   section: other_publications_contributor
   featured: false
   source: Material/ZhenLiu_CV.tex
-  raw_text: A Beamdump Facility at Jefferson Lab, P. Achenbach et al, 2510.09652 [hep.acc-ph]
-    (2025)
-  journal: P. Achenbach et al
+  raw_text: A Beamdump Facility at Jefferson Lab, P. Achenbach et al, Eur. Phys. J.
+    A 61, 285 (2025), 2510.09652 [physics.acc-ph] (2025)
+  journal: Eur. Phys. J. A 61, 285
   status: ''
-  venue_display: P. Achenbach et al
+  venue_display: Eur. Phys. J. A 61, 285
   tags:
   - bsm
   - beamdump
@@ -337,7 +380,7 @@
   title: Heavy QCD Axions at High-Energy Muon Colliders
   year: 2025
   date: '2025-09-01'
-  authors: ''
+  authors: R. Bedi, T. Gherghetta, S. Kumar, P. R. Li, Z. Liu
   venue: R. Bedi, T. Gherghetta, S. Kumar, P.R. Li, Z. Liu, JHEP01(2026)003 2509.10605[hep-ph](2025)
   doi: 10.1007/JHEP01(2026)003
   arxiv: '2509.10605'
@@ -359,7 +402,7 @@
   title: Constraints on Symmetric Dark Matter from Neutron Star Capture and Collapse
   year: 2025
   date: '2025-08-01'
-  authors: ''
+  authors: Y. X. Liu, Z. Liu, M. Pospelov, S. Reddy
   venue: Y.X. Liu, Z. Liu, M. Pospelov, S. Reddy, Phys.Rev.Lett. 136 (2026) 20, 201002,
     2508.04961 [hep-ph](2025)
   doi: 10.1103/5wsg-z61z
@@ -382,7 +425,7 @@
   title: On-shell recursion relations for higher-spin Compton amplitudes
   year: 2025
   date: '2025-06-01'
-  authors: ''
+  authors: Y. Ema, T. Gao, W. Ke, Z. Liu, I. Mahbub
   venue: Y. Ema, T. Gao, W. Ke, Z. Liu, I. Mahbub, JHEP01(2026)069, 2506.02106 [hep-th]
     (2025)
   doi: 10.1007/JHEP01(2026)069
@@ -403,27 +446,50 @@
   title: 'New Physics Search at the CEPC: a General Perspective'
   year: 2025
   date: '2025-05-01'
-  authors: ''
-  venue: S. Antusch et al, 2505.24810 [hep-ex] (2025)
-  doi: ''
+  authors: S. Antusch et al
+  venue: S. Antusch et al, Chin. Phys. C 49, 123108 (2025), 2505.24810 [hep-ex] (2025)
+  doi: 10.1088/1674-1137/ae1194
   arxiv: '2505.24810'
   journal_url: ''
   section: other_publications_editor
   featured: false
   source: Material/ZhenLiu_CV.tex
   raw_text: 'New Physics Search at the CEPC: a General Perspective, S. Antusch et
-    al, 2505.24810 [hep-ex] (2025)'
-  journal: S. Antusch et al
+    al, Chin. Phys. C 49, 123108 (2025), 2505.24810 [hep-ex] (2025)'
+  journal: Chin. Phys. C 49, 123108
   status: ''
-  venue_display: S. Antusch et al
+  venue_display: Chin. Phys. C 49, 123108
   tags:
   - bsm
   - cepc-fcc
+- id: pub-l3-006-future-circular-collider-feasibility-study-report-volume-1-physics-experiments
+  title: 'Future Circular Collider Feasibility Study Report: Volume 1, Physics, Experiments'
+  year: 2025
+  date: '2025-05-01'
+  authors: Detectors, M. Benedikt et al
+  venue: Detectors, M. Benedikt et al., Eur. Phys. J. C 85, 1468 (2025), 2505.00272
+    [hep-ex] (2025)
+  doi: 10.1140/epjc/s10052-025-15077-x
+  arxiv: '2505.00272'
+  journal_url: ''
+  section: other_publications_contributor
+  featured: false
+  source: Material/ZhenLiu_CV.tex
+  raw_text: 'Future Circular Collider Feasibility Study Report: Volume 1, Physics,
+    Experiments, Detectors, M. Benedikt et al., Eur. Phys. J. C 85, 1468 (2025), 2505.00272
+    [hep-ex] (2025)'
+  journal: Eur. Phys. J. C 85, 1468
+  status: ''
+  venue_display: Eur. Phys. J. C 85, 1468
+  tags:
+  - cepc-fcc
+  - higgs
+  - bsm
 - id: pub-l3-005-the-muon-collider
   title: The Muon Collider
   year: 2025
   date: '2025-04-01'
-  authors: ''
+  authors: International Muon Collider Collaboration (IMCC)
   venue: International Muon Collider Collaboration (IMCC), 2504.21417 [physics.acc-ph]
     (2025)
   doi: ''
@@ -434,9 +500,9 @@
   source: Material/ZhenLiu_CV.tex
   raw_text: The Muon Collider, International Muon Collider Collaboration (IMCC), 2504.21417
     [physics.acc-ph] (2025)
-  journal: International Muon Collider Collaboration (IMCC)
+  journal: ''
   status: ''
-  venue_display: International Muon Collider Collaboration (IMCC)
+  venue_display: ''
   tags:
   - bsm
   - muon-collider
@@ -444,7 +510,7 @@
   title: Modeling frequency instability in high-quality resonant experiments
   year: 2025
   date: '2025-04-01'
-  authors: ''
+  authors: H.-R. Cui, S. Kalia, Z. Liu
   venue: H.-R. Cui, S. Kalia, Z. Liu, Phys. Rev. D 113, 052008, 2504.15307 [physics.ins-det]
     (2025)
   doi: 10.1103/w43x-xwh9
@@ -463,22 +529,43 @@
   - bsm
   - dark-sector
   - sensing-qis
+- id: pub-l3-008-mathusla-an-external-long-lived-particle-detector-to-maximize-the-discovery-potential-of-the-hl-
+  title: 'MATHUSLA: An External Long-Lived Particle Detector to Maximize the Discovery
+    Potential of the HL-LHC'
+  year: 2025
+  date: '2025-04-01'
+  authors: B. Aitken et al
+  venue: B. Aitken et al., 2504.01999 [physics.ins-det] (2025)
+  doi: ''
+  arxiv: '2504.01999'
+  journal_url: ''
+  section: other_publications_contributor
+  featured: false
+  source: Material/ZhenLiu_CV.tex
+  raw_text: 'MATHUSLA: An External Long-Lived Particle Detector to Maximize the Discovery
+    Potential of the HL-LHC, B. Aitken et al., 2504.01999 [physics.ins-det] (2025)'
+  journal: ''
+  status: ''
+  venue_display: ''
+  tags:
+  - long-lived-particles
+  - lhc
+  - bsm
 - id: pub-l3-006-united-states-muon-collider-community-white-paper-for-the-european-strategy-for-particle-physics
   title: United States Muon Collider Community White Paper for the European Strategy
     for Particle Physics Update
   year: 2025
   date: '2025-03-01'
-  authors: ''
-  venue: Abdelhamid et al, Chin.Phys. 49 (2025) 10, 103003, 2503.23695 [hep-ex] (2025)
+  authors: Abdelhamid et al
+  venue: Abdelhamid et al, 2503.23695 [hep-ex] (2025)
   doi: 10.1088/1674-1137/adf1f0
   arxiv: '2503.23695'
-  journal_url: https://iopscience.iop.org/article/10.1088/1674-1137/adf1f0
+  journal_url: ''
   section: other_publications_contributor
   featured: false
   source: Material/ZhenLiu_CV.tex
   raw_text: United States Muon Collider Community White Paper for the European Strategy
-    for Particle Physics Update, Abdelhamid et al, Chin.Phys. 49 (2025) 10, 103003,
-    2503.23695 [hep-ex] (2025)
+    for Particle Physics Update, Abdelhamid et al, 2503.23695 [hep-ex] (2025)
   journal: Chin.Phys. 49 (2025) 10, 103003
   status: ''
   venue_display: Chin.Phys. 49 (2025) 10, 103003
@@ -490,7 +577,7 @@
     CMS
   year: 2025
   date: '2025-03-01'
-  authors: ''
+  authors: Aitken et al
   venue: Aitken et al, 2503.20893 [physics.ins-det] (2025)
   doi: ''
   arxiv: '2503.20893'
@@ -500,29 +587,30 @@
   source: Material/ZhenLiu_CV.tex
   raw_text: Conceptual Design Report for the MATHUSLA Long-Lived Particle Detector
     near CMS, Aitken et al, 2503.20893 [physics.ins-det] (2025)
-  journal: Aitken et al
+  journal: ''
   status: ''
-  venue_display: Aitken et al
+  venue_display: ''
   tags:
   - bsm
   - long-lived-particles
   - forward-physics
   - lhc
 - id: pub-l1-011-the-neutrino-slice-at-muon-colliders
-  title: The Neutrino Slice at Muon Colliders
+  title: Muon Colliders and the Neutrino Slice
   year: 2024
   date: '2024-12-01'
-  authors: ''
-  venue: Bojorquez-Lopez, M. Hostert, C. Argüelles, Z. Liu, Phys.Rev.Lett. 135 (2025)
-    9, 091803, 2412.14115 [hep-ph] (2024)
+  authors: L. Bojorquez-Lopez, M. Hostert, C. A. Argüelles, Z. Liu
+  venue: L. Bojorquez-Lopez, M. Hostert, C. A. Argüelles, Z. Liu, Phys.Rev.Lett. 135
+    (2025) 9, 091803, 2412.14115 [hep-ph] (2024)
   doi: 10.1103/4sj1-ycft
   arxiv: '2412.14115'
   journal_url: https://journals.aps.org/prl/abstract/10.1103/4sj1-ycft
   section: refereed_journals
   featured: true
   source: Material/ZhenLiu_CV.tex
-  raw_text: The Neutrino Slice at Muon Colliders, Bojorquez-Lopez, M. Hostert, C.
-    Argüelles, Z. Liu, Phys.Rev.Lett. 135 (2025) 9, 091803, 2412.14115 [hep-ph] (2024)
+  raw_text: Muon Colliders and the Neutrino Slice, L. Bojorquez-Lopez, M. Hostert,
+    C. A. Argüelles, Z. Liu, Phys.Rev.Lett. 135 (2025) 9, 091803, 2412.14115 [hep-ph]
+    (2024)
   journal: Phys.Rev.Lett. 135 (2025) 9, 091803
   status: ''
   venue_display: Phys.Rev.Lett. 135 (2025) 9, 091803
@@ -535,9 +623,9 @@
     Sensors
   year: 2024
   date: '2024-12-01'
-  authors: ''
-  venue: R. Essig, P. Li, Z. Liu, M. McDuffie, H. Xu, JHEP04(2025)057, 2412.09652
-    [hep-ph] (2024)
+  authors: R. Essig, P. Li, Z. Liu, M. McDuffie, R. Plestid, H. Xu
+  venue: R. Essig, P. Li, Z. Liu, M. McDuffie, R. Plestid, H. Xu, JHEP04(2025)057,
+    2412.09652 [hep-ph] (2024)
   doi: 10.1007/JHEP04(2025)057
   arxiv: '2412.09652'
   journal_url: https://link.springer.com/article/10.1007/JHEP04(2025)057
@@ -545,8 +633,8 @@
   featured: false
   source: Material/ZhenLiu_CV.tex
   raw_text: Probing Millicharged Particles at an Electron Beam Dump with Ultralow-Threshold
-    Sensors, R. Essig, P. Li, Z. Liu, M. McDuffie, H. Xu, JHEP04(2025)057, 2412.09652
-    [hep-ph] (2024)
+    Sensors, R. Essig, P. Li, Z. Liu, M. McDuffie, R. Plestid, H. Xu, JHEP04(2025)057,
+    2412.09652 [hep-ph] (2024)
   journal: JHEP04(2025)057
   status: ''
   venue_display: JHEP04(2025)057
@@ -560,19 +648,19 @@
   title: 'Flavor Physics at CEPC: a General Perspective'
   year: 2024
   date: '2024-12-01'
-  authors: ''
-  venue: Ai et al, 2412.19743 [hep-ex] (2024)
-  doi: ''
+  authors: Ai et al
+  venue: Ai et al, Chin. Phys. C 49, 103003 (2025), 2412.19743 [hep-ex] (2024)
+  doi: 10.1088/1674-1137/adf1f0
   arxiv: '2412.19743'
   journal_url: ''
   section: other_publications_contributor
   featured: false
   source: Material/ZhenLiu_CV.tex
-  raw_text: 'Flavor Physics at CEPC: a General Perspective, Ai et al, 2412.19743 [hep-ex]
-    (2024)'
-  journal: Ai et al
+  raw_text: 'Flavor Physics at CEPC: a General Perspective, Ai et al, Chin. Phys.
+    C 49, 103003 (2025), 2412.19743 [hep-ex] (2024)'
+  journal: Chin. Phys. C 49, 103003
   status: ''
-  venue_display: Ai et al
+  venue_display: Chin. Phys. C 49, 103003
   tags:
   - bsm
   - cepc-fcc
@@ -580,7 +668,7 @@
   title: 'MuCol Milestone Report No. 5: Preliminary Parameters'
   year: 2024
   date: '2024-11-01'
-  authors: ''
+  authors: MuCoL collaboration
   venue: MuCoL collaboration, 2411.02966 [physics.acc-ph] (2024)
   doi: ''
   arxiv: '2411.02966'
@@ -590,26 +678,9 @@
   source: Material/ZhenLiu_CV.tex
   raw_text: 'MuCol Milestone Report No. 5: Preliminary Parameters, MuCoL collaboration,
     2411.02966 [physics.acc-ph] (2024)'
-  journal: MuCoL collaboration
+  journal: ''
   status: ''
-  venue_display: MuCoL collaboration
-  tags:
-  - bsm
-  - muon-collider
-- id: pub-l3-010-mucol-milestone-report-no-5-preliminary-parameters
-  title: 'MuCol Milestone Report No. 5: Preliminary Parameters'
-  year: 2024
-  date: '2024-11-01'
-  authors: ''
-  venue: MuCoL Collaboration, 2411.02966 [physics.acc-ph](2024)
-  doi: ''
-  arxiv: '2411.02966'
-  journal_url: ''
-  section: other_publications_contributor
-  featured: false
-  journal: MuCoL Collaboration
-  status: ''
-  venue_display: MuCoL Collaboration
+  venue_display: ''
   tags:
   - bsm
   - muon-collider
@@ -617,7 +688,8 @@
   title: Ultralight dark matter detection with levitated ferromagnets
   year: 2024
   date: '2024-08-01'
-  authors: ''
+  authors: S. Kalia, D. Budker, D. Kimball, W. Ji, Z. Liu, A. Sushkov, C. Timberlake,
+    H. Ulbricht, A. Vinante, T. Wang
   venue: S. Kalia, D. Budker, D. Kimball, W. Ji, Z. Liu, A. Sushkov, C. Timberlake,
     H. Ulbricht, A. Vinante, T. Wang, PhysRevD.110.115029, 2408.15330 [hep-ph] (2024)
   doi: 10.1103/PhysRevD.110.115029
@@ -641,7 +713,7 @@
   title: Accidental Suppression of Wilson Coefficients in Higgs Coupling
   year: 2024
   date: '2024-08-01'
-  authors: ''
+  authors: Y. Bao, J. Gu, Z. Liu, C. Shu, L. Wang
   venue: Y. Bao, J. Gu, Z. Liu, C. Shu, L. Wang, JHEP12(2024)121, 2408.08948 [hep-ph]
     (2024)
   doi: 10.1007/JHEP12(2024)121
@@ -663,7 +735,7 @@
   title: W-Boson Exotic Decay into Three Charged Leptons at the LHC
   year: 2024
   date: '2024-07-01'
-  authors: ''
+  authors: Y. Fei, P. Li, Z. Liu, K. Lyu, M. Pospelov
   venue: Y. Fei, P. Li, Z. Liu, K. Lyu, M. Pospelov, Phys.Rev.D 110 (2024) 11, L111302,
     2407.15930 [hep-ph] (2024)
   doi: 10.1103/PhysRevD.110.L111302
@@ -686,7 +758,7 @@
   title: Momentum shift and on-shell recursion relation for electroweak theory
   year: 2024
   date: '2024-07-01'
-  authors: ''
+  authors: Y. Ema, T. Gao, W. Ke, Z. Liu, K. Lyu, I. Mahbub
   venue: Y. Ema, T. Gao, W. Ke, Z. Liu, K. Lyu, I. Mahbub, PhysRevD.110.105002 (editors'
     suggestion), 2407.14587 [hep-ph] (2024)
   doi: 10.1103/PhysRevD.110.105002
@@ -709,7 +781,7 @@
   title: Interim report for the International Muon Collider Collaboration (IMCC)
   year: 2024
   date: '2024-07-01'
-  authors: ''
+  authors: International Muon Collider Collaboration
   venue: International Muon Collider Collaboration, 2407.12450 [physics.acc-ph](2024)
   doi: ''
   arxiv: '2407.12450'
@@ -719,9 +791,9 @@
   source: Material/ZhenLiu_CV.tex
   raw_text: Interim report for the International Muon Collider Collaboration (IMCC),
     International Muon Collider Collaboration, 2407.12450 [physics.acc-ph](2024)
-  journal: International Muon Collider Collaboration
+  journal: ''
   status: ''
-  venue_display: International Muon Collider Collaboration
+  venue_display: ''
   tags:
   - bsm
   - muon-collider
@@ -729,7 +801,7 @@
   title: A Light QCD Axion with Hilltop Misalignment
   year: 2024
   date: '2024-07-01'
-  authors: ''
+  authors: R. Co, T. Gherghetta, K. Lyu, Z. Liu
   venue: R. Co, T. Gherghetta, K. Lyu, Z. Liu, JHEP09(2024)145, 2407.12930 [hep-ph]
     (2024)
   doi: 10.1007/JHEP09(2024)145
@@ -750,7 +822,7 @@
   title: Dark sector searches with the CMS experiment
   year: 2024
   date: '2024-05-01'
-  authors: ''
+  authors: CMS Collaboration
   venue: CMS Collaboration, 2405.13778 [hep-ex] (2024)
   doi: ''
   arxiv: '2405.13778'
@@ -760,9 +832,9 @@
   source: Material/ZhenLiu_CV.tex
   raw_text: Dark sector searches with the CMS experiment, CMS Collaboration, 2405.13778
     [hep-ex] (2024)
-  journal: CMS Collaboration
+  journal: ''
   status: ''
-  venue_display: CMS Collaboration
+  venue_display: ''
   tags:
   - bsm
   - dark-sector
@@ -771,7 +843,7 @@
   title: Momentum shift and on-shell constructible massive amplitudes
   year: 2024
   date: '2024-03-01'
-  authors: ''
+  authors: Y. Ema, T. Gao, W. Ke, Z. Liu, K. Lyu, I. Mahbub
   venue: Y. Ema, T. Gao, W. Ke, Z. Liu, K. Lyu, I. Mahbub, PhysRevD.110.105003 (editors'
     suggestion), 2403.15538 [hep-ph] (2024)
   doi: 10.1103/PhysRevD.110.105003
@@ -794,7 +866,7 @@
     Detection
   year: 2024
   date: '2024-01-01'
-  authors: ''
+  authors: P. Li, Z. Liu, K. Lyu
   venue: P. Li, Z. Liu, K. Lyu, Phys. Rev. D 109, 073009, 2401.08756 [hep-ph] (2024)
   doi: 10.1103/PhysRevD.109.073009
   arxiv: '2401.08756'
@@ -819,7 +891,7 @@
   title: CEPC Technical Design Report -- Accelerator
   year: 2023
   date: '2023-12-01'
-  authors: ''
+  authors: CEPC study group
   venue: CEPC study group, 2312.14363 [physics.acc-ph](2023)
   doi: ''
   arxiv: '2312.14363'
@@ -829,9 +901,9 @@
   source: Material/ZhenLiu_CV.tex
   raw_text: CEPC Technical Design Report -- Accelerator, CEPC study group, 2312.14363
     [physics.acc-ph](2023)
-  journal: CEPC study group
+  journal: ''
   status: ''
-  venue_display: CEPC study group
+  venue_display: ''
   tags:
   - bsm
   - cepc-fcc
@@ -839,7 +911,7 @@
   title: Physics Opportunities at a Beam Dump Facility at PIP-II at Fermilab and Beyond
   year: 2023
   date: '2023-11-01'
-  authors: ''
+  authors: A. A. Aguilar-Arevalo et al
   venue: A.A. Aguilar-Arevalo et al, 2311.09915 [hep-ex] (2023)
   doi: ''
   arxiv: '2311.09915'
@@ -849,9 +921,9 @@
   source: Material/ZhenLiu_CV.tex
   raw_text: Physics Opportunities at a Beam Dump Facility at PIP-II at Fermilab and
     Beyond, A.A. Aguilar-Arevalo et al, 2311.09915 [hep-ex] (2023)
-  journal: A.A. Aguilar-Arevalo et al
+  journal: ''
   status: ''
-  venue_display: A.A. Aguilar-Arevalo et al
+  venue_display: ''
   tags:
   - bsm
   - beamdump
@@ -860,7 +932,7 @@
     superconductors'
   year: 2023
   date: '2023-10-01'
-  authors: ''
+  authors: G. Higgins, S. Kalia, Z. Liu
   venue: G. Higgins, S. Kalia, Z. Liu, Phys. Rev. D 109, 055024, 2310.18398 [hep-ph]
     (2023)
   doi: 10.1103/PhysRevD.109.055024
@@ -883,7 +955,7 @@
   title: Top Yukawa Coupling Determination at High Energy Muon Collider
   year: 2023
   date: '2023-08-01'
-  authors: ''
+  authors: Z. Liu, K. F. Lyu, I. Mahbub, L. T. Wang
   venue: Z. Liu, K.F. Lyu, I. Mahbub, L.T. Wang, Phys. Rev. D 109, 035021, 2308.06323
     [hep-ph] (2023)
   doi: 10.1103/PhysRevD.109.035021
@@ -905,7 +977,7 @@
   title: Searching for axions with kaon decay at rest
   year: 2023
   date: '2023-08-01'
-  authors: ''
+  authors: Y. Ema, Z. Liu, R. Plestid
   venue: Y. Ema, Z. Liu, R. Plestid, Phys. Rev. D 109, L031702, 2308.08589 [hep-ph]
     (2023)
   doi: 10.1103/PhysRevD.109.L031702
@@ -928,7 +1000,7 @@
   title: Heavy Neutral Leptons from Stopped Muons and Pions
   year: 2023
   date: '2023-06-01'
-  authors: ''
+  authors: Y. Ema, Z. Liu, K. F. Lyu, M. Pospelov
   venue: Y. Ema, Z. Liu, K.F. Lyu, M. Pospelov, JHEP08(2023)169, 2306.07315 [hep-ph]
     (2023)
   doi: 10.1007/JHEP08(2023)169
@@ -950,7 +1022,7 @@
   title: A Guide to Diagnosing Colored Resonances at Hadron Colliders
   year: 2023
   date: '2023-06-01'
-  authors: ''
+  authors: T. Han, I. Lewis, H. Liu, Z. Liu, X. Wang
   venue: T. Han, I. Lewis, H. Liu, Z. Liu, X. Wang, JHEP08(2023)173, 2306.00079 [hep-ph]
     (2023)
   doi: 10.1007/JHEP08(2023)173
@@ -973,7 +1045,7 @@
   title: 'SENSEI: Search for Millicharged Particles produced in the NuMI Beam'
   year: 2023
   date: '2023-05-01'
-  authors: ''
+  authors: with SENSEI collaboration
   venue: with SENSEI collaboration, Phys.Rev.Lett.133.071801, 2305.04964 [hep-ex]
     (2023)
   doi: 10.1103/PhysRevLett.133.071801
@@ -996,7 +1068,7 @@
     NuMI beam at Fermilab
   year: 2023
   date: '2023-04-01'
-  authors: ''
+  authors: with Oscura collaboration
   venue: with Oscura collaboration, JHEP02(2024)072, 2304.08625 [hep-ex] (2023)
   doi: 10.1007/JHEP02(2024)072
   arxiv: '2304.08625'
@@ -1018,7 +1090,7 @@
   title: Towards a Muon Collider
   year: 2023
   date: '2023-03-01'
-  authors: ''
+  authors: C. Accettura et al
   venue: C. Accettura et al, 2303.08533 [physics.acc-ph] (2023)
   doi: ''
   arxiv: '2303.08533'
@@ -1028,9 +1100,9 @@
   source: Material/ZhenLiu_CV.tex
   raw_text: Towards a Muon Collider, C. Accettura et al, 2303.08533 [physics.acc-ph]
     (2023)
-  journal: C. Accettura et al
+  journal: ''
   status: ''
-  venue_display: C. Accettura et al
+  venue_display: ''
   tags:
   - bsm
   - muon-collider
@@ -1039,7 +1111,7 @@
     SRF)
   year: 2023
   date: '2023-01-01'
-  authors: ''
+  authors: A. Romanenko et al
   venue: A. Romanenko et al. (Z. Liu is one of the corresponding authors), Phys.Rev.Lett.
     130 (2023) 26, 261801, 2301.11512[hep-ex] (2023)
   doi: 10.1103/PhysRevLett.130.261801
@@ -1061,7 +1133,7 @@
   title: Heavy Neutral Leptons at Muon Colliders
   year: 2023
   date: '2023-01-01'
-  authors: ''
+  authors: P. Li, Z. Liu, K.-F. Lyu
   venue: P. Li, Z. Liu, K.-F. Lyu, JHEP 03 (2023) 231, 2301.07117[hep-ph] (2023)
   doi: 10.1007/JHEP03(2023)231
   arxiv: '2301.07117'
@@ -1082,7 +1154,7 @@
   title: A ``Cool” route to the Higgs boson and beyond. The Cool Copper Collider
   year: 2023
   date: '2023-01-01'
-  authors: ''
+  authors: C. Vernieri et al
   venue: C. Vernieri et al, JINST 18 (2023) 07, P07053 [hep-ex] (2023)
   doi: 10.1088/1748-0221/18/07/P07053
   arxiv: ''
@@ -1092,9 +1164,9 @@
   source: Material/ZhenLiu_CV.tex
   raw_text: A ``Cool” route to the Higgs boson and beyond. The Cool Copper Collider,
     C. Vernieri et al, JINST 18 (2023) 07, P07053 [hep-ex] (2023)
-  journal: JINST 18 (2023) 07, P07053 [hep-ex]
+  journal: JINST 18 (2023) 07, P07053
   status: ''
-  venue_display: JINST 18 (2023) 07, P07053 [hep-ex]
+  venue_display: JINST 18 (2023) 07, P07053
   tags:
   - higgs
   - bsm
@@ -1103,7 +1175,7 @@
   title: The Future of US Particle Physics -- The Snowmass 2021 Energy Frontier Report
   year: 2022
   date: '2022-11-01'
-  authors: ''
+  authors: M. Narain et al
   venue: M. Narain et al, 2211.11084 [hep-ph](2022)
   doi: ''
   arxiv: '2211.11084'
@@ -1113,9 +1185,9 @@
   source: Material/ZhenLiu_CV.tex
   raw_text: The Future of US Particle Physics -- The Snowmass 2021 Energy Frontier
     Report, M. Narain et al, 2211.11084 [hep-ph](2022)
-  journal: M. Narain et al
+  journal: ''
   status: ''
-  venue_display: M. Narain et al
+  venue_display: ''
   tags:
   - bsm
   - cepc-fcc
@@ -1123,7 +1195,7 @@
   title: Flavor-changing light bosons with accidental longevity
   year: 2022
   date: '2022-11-01'
-  authors: ''
+  authors: Y. Ema, Z. Liu, K.-F. Lyu, M. Pospelov
   venue: Y. Ema, Z. Liu, K.-F. Lyu, M. Pospelov, JHEP 02 (2023) 135, 2211.00664[hep-ph]
     (2022)
   doi: 10.1007/JHEP02(2023)135
@@ -1145,7 +1217,7 @@
   title: 'TF07 Snowmass Report: Theory of Collider Phenomena'
   year: 2022
   date: '2022-10-01'
-  authors: ''
+  authors: F. Maltoni et al
   venue: F. Maltoni et al, 2210.02591[hep-ph](2022)
   doi: ''
   arxiv: '2210.02591'
@@ -1155,9 +1227,9 @@
   source: Material/ZhenLiu_CV.tex
   raw_text: 'TF07 Snowmass Report: Theory of Collider Phenomena, F. Maltoni et al,
     2210.02591[hep-ph](2022)'
-  journal: F. Maltoni et al
+  journal: ''
   status: ''
-  venue_display: F. Maltoni et al
+  venue_display: ''
   tags:
   - bsm
   - cepc-fcc
@@ -1165,7 +1237,8 @@
   title: Entanglement-enhanced optomechanical sensor array for dark matter searches
   year: 2022
   date: '2022-10-01'
-  authors: ''
+  authors: A. Brady, X. Chen, K. Xiao, Y. Xia, Z. Liu, R. Harnik, D. Wilson, Z. Zhang,
+    Q. Zhuang
   venue: A. Brady, X. Chen, K. Xiao, Y. Xia, Z. Liu, R. Harnik, D. Wilson, Z. Zhang,
     Q. Zhuang, Commun Phys 6, 237 (2023), 2210.07291[quant-ph] (2022)
   doi: 10.1038/s42005-023-01357-z
@@ -1177,11 +1250,9 @@
   raw_text: Entanglement-enhanced optomechanical sensor array for dark matter searches,
     A. Brady, X. Chen, K. Xiao, Y. Xia, Z. Liu, R. Harnik, D. Wilson, Z. Zhang, Q.
     Zhuang, Commun Phys 6, 237 (2023), 2210.07291[quant-ph] (2022)
-  journal: X. Chen, K. Xiao, Y. Xia, Z. Liu, R. Harnik, D. Wilson, Z. Zhang, Q. Zhuang,
-    Commun Phys 6, 237
+  journal: Commun Phys 6, 237
   status: ''
-  venue_display: X. Chen, K. Xiao, Y. Xia, Z. Liu, R. Harnik, D. Wilson, Z. Zhang,
-    Q. Zhuang, Commun Phys 6, 237
+  venue_display: Commun Phys 6, 237
   tags:
   - dark-sector
   - sensing-qis
@@ -1190,7 +1261,8 @@
   title: Entanglement-Enhanced Optomechanical Sensing
   year: 2022
   date: '2022-10-01'
-  authors: ''
+  authors: Y. Xia, A. Agrawal, C. Pluchar, A. Brady, Z. Liu, Q. Zhuang, D. Wilson,
+    Z. Zhang
   venue: Y. Xia, A. Agrawal, C. Pluchar, A. Brady, Z. Liu, Q. Zhuang, D. Wilson, Z.
     Zhang, Nature Photon. 17 (2023) 6, 470-477, 2210.16180[quant-ph] (2022)
   doi: 10.1038/s41566-023-01178-0
@@ -1214,7 +1286,7 @@
   title: Enhancing Searches for Heavy QCD Axions via Dimuon Final States
   year: 2022
   date: '2022-10-01'
-  authors: ''
+  authors: R. Co, S. Kumar, Z. Liu
   venue: R. Co, S. Kumar, Z. Liu, JHEP02(2023)111, 2210.02462[hep-ph](2022)
   doi: 10.1007/JHEP02(2023)111
   arxiv: '2210.02462'
@@ -1236,7 +1308,7 @@
     Frontier for Snowmass 2021
   year: 2022
   date: '2022-09-01'
-  authors: ''
+  authors: T. Bose et al
   venue: T. Bose et al, 2209.13128[hep-ph] (2022)
   doi: ''
   arxiv: '2209.13128'
@@ -1246,9 +1318,9 @@
   source: Material/ZhenLiu_CV.tex
   raw_text: Report of the Topical Group on Physics Beyond the Standard Model at Energy
     Frontier for Snowmass 2021, T. Bose et al, 2209.13128[hep-ph] (2022)
-  journal: T. Bose et al
+  journal: ''
   status: ''
-  venue_display: T. Bose et al
+  venue_display: ''
   tags:
   - standard-model
   - bsm
@@ -1258,7 +1330,7 @@
     for Precision Higgs Physics'
   year: 2022
   date: '2022-09-01'
-  authors: ''
+  authors: S. Dawson et al
   venue: S. Dawson et al, 2209.07510[hep-ph](2022)
   doi: ''
   arxiv: '2209.07510'
@@ -1268,18 +1340,39 @@
   source: Material/ZhenLiu_CV.tex
   raw_text: 'Report of the Topical Group on Higgs Physics for Snowmass 2021: The Case
     for Precision Higgs Physics, S. Dawson et al, 2209.07510[hep-ph](2022)'
-  journal: S. Dawson et al
+  journal: ''
   status: ''
-  venue_display: S. Dawson et al
+  venue_display: ''
   tags:
   - higgs
   - bsm
   - cepc-fcc
+- id: pub-l3-019-report-of-the-topical-group-on-electroweak-precision-physics-and-constraining-new-physics-for-sn
+  title: Report of the Topical Group on Electroweak Precision Physics and Constraining
+    New Physics for Snowmass 2021
+  year: 2022
+  date: '2022-09-01'
+  authors: A. Belloni et al
+  venue: A. Belloni et al., 2209.08078 [hep-ph] (2022)
+  doi: ''
+  arxiv: '2209.08078'
+  journal_url: ''
+  section: other_publications_contributor
+  featured: false
+  source: Material/ZhenLiu_CV.tex
+  raw_text: Report of the Topical Group on Electroweak Precision Physics and Constraining
+    New Physics for Snowmass 2021, A. Belloni et al., 2209.08078 [hep-ph] (2022)
+  journal: ''
+  status: ''
+  venue_display: ''
+  tags:
+  - bsm
+  - eft
 - id: pub-l3-018-muon-collider-forum-report
   title: Muon Collider Forum Report
   year: 2022
   date: '2022-09-01'
-  authors: ''
+  authors: K. Black et al
   venue: K. Black et al, 2209.01318[hep-ex] (2022)
   doi: ''
   arxiv: '2209.01318'
@@ -1288,9 +1381,9 @@
   featured: false
   source: Material/ZhenLiu_CV.tex
   raw_text: Muon Collider Forum Report, K. Black et al, 2209.01318[hep-ex] (2022)
-  journal: K. Black et al
+  journal: ''
   status: ''
-  venue_display: K. Black et al
+  venue_display: ''
   tags:
   - bsm
   - muon-collider
@@ -1299,7 +1392,7 @@
     Chamber using the ArgoNeuT Experiment
   year: 2022
   date: '2022-07-01'
-  authors: ''
+  authors: ArgoNeuT Collaboration
   venue: ArgoNeuT Collaboration (Z. Liu is one of the corresponding authors), Phys.Rev.Lett.
     130 (2023) 22, 221802( Editor's Suggestion ), 2207.08448[hep-ph](2022)
   doi: 10.1103/PhysRevLett.130.221802
@@ -1324,7 +1417,7 @@
   title: The Physics potential of the CEPC
   year: 2022
   date: '2022-05-01'
-  authors: ''
+  authors: H. Cheng et al
   venue: H. Cheng et al, 2205.08553[hep-ph] (2022)
   doi: ''
   arxiv: '2205.08553'
@@ -1334,9 +1427,9 @@
   source: Material/ZhenLiu_CV.tex
   raw_text: The Physics potential of the CEPC, H. Cheng et al, 2205.08553[hep-ph]
     (2022)
-  journal: H. Cheng et al
+  journal: ''
   status: ''
-  venue_display: H. Cheng et al
+  venue_display: ''
   tags:
   - bsm
   - cepc-fcc
@@ -1344,7 +1437,7 @@
   title: 'Physics at Future Colliders: the Interplay Between Energy and Luminosity'
   year: 2022
   date: '2022-05-01'
-  authors: ''
+  authors: L.-T. Wang and Z. Liu
   venue: L.-T. Wang and Z. Liu, 2205.00031[hep-ph](2022)
   doi: ''
   arxiv: '2205.00031'
@@ -1354,9 +1447,9 @@
   source: Material/ZhenLiu_CV.tex
   raw_text: 'Physics at Future Colliders: the Interplay Between Energy and Luminosity,
     L.-T. Wang and Z. Liu, 2205.00031[hep-ph](2022)'
-  journal: L.-T. Wang and Z. Liu
+  journal: ''
   status: ''
-  venue_display: L.-T. Wang and Z. Liu
+  venue_display: ''
   tags:
   - bsm
   - lhc
@@ -1364,7 +1457,7 @@
   title: Speculations on the W-Mass Measurement at CDF
   year: 2022
   date: '2022-04-01'
-  authors: ''
+  authors: J. Gu, Z. Liu, T. Ma, J. Shu
   venue: J. Gu, Z. Liu, T. Ma, J. Shu, Chin.Phys.C 46 (2022) 12, 123107, 2204.05296[hep-ph](2022)
   doi: 10.1088/1674-1137/ac8cd5
   arxiv: '2204.05296'
@@ -1386,7 +1479,7 @@
     2021
   year: 2022
   date: '2022-03-01'
-  authors: ''
+  authors: T. Han, Z. Liu, L.-T. Wang, X. Wang
   venue: T. Han, Z. Liu, L.-T. Wang, X. Wang, 2203.07351[hep-ph](2022)
   doi: ''
   arxiv: '2203.07351'
@@ -1396,9 +1489,9 @@
   source: Material/ZhenLiu_CV.tex
   raw_text: WIMP Dark Matter at High Energy Muon Colliders --A White Paper for Snowmass
     2021, T. Han, Z. Liu, L.-T. Wang, X. Wang, 2203.07351[hep-ph](2022)
-  journal: Z. Liu, L.-T. Wang, X. Wang
+  journal: ''
   status: ''
-  venue_display: Z. Liu, L.-T. Wang, X. Wang
+  venue_display: ''
   tags:
   - bsm
   - dark-sector
@@ -1408,7 +1501,7 @@
   title: The physics case of a 3 TeV muon collider stage
   year: 2022
   date: '2022-03-01'
-  authors: ''
+  authors: Muon Collider Collaboration
   venue: Muon Collider Collaboration, 2203.07261[hep-ph](2022)
   doi: ''
   arxiv: '2203.07261'
@@ -1418,9 +1511,9 @@
   source: Material/ZhenLiu_CV.tex
   raw_text: The physics case of a 3 TeV muon collider stage, Muon Collider Collaboration,
     2203.07261[hep-ph](2022)
-  journal: Muon Collider Collaboration
+  journal: ''
   status: ''
-  venue_display: Muon Collider Collaboration
+  venue_display: ''
   tags:
   - bsm
   - muon-collider
@@ -1428,7 +1521,7 @@
   title: 'The International Linear Collider: Report to Snowmass 2021'
   year: 2022
   date: '2022-03-01'
-  authors: ''
+  authors: ILC International Development Team
   venue: ILC International Development Team, 2203.07622[hep-ph](2022)
   doi: ''
   arxiv: '2203.07622'
@@ -1438,9 +1531,9 @@
   source: Material/ZhenLiu_CV.tex
   raw_text: 'The International Linear Collider: Report to Snowmass 2021, ILC International
     Development Team, 2203.07622[hep-ph](2022)'
-  journal: ILC International Development Team
+  journal: ''
   status: ''
-  venue_display: ILC International Development Team
+  venue_display: ''
   tags:
   - bsm
   - cepc-fcc
@@ -1448,7 +1541,7 @@
   title: The Forward Physics Facility at the High-Luminosity LHC
   year: 2022
   date: '2022-03-01'
-  authors: ''
+  authors: J. Feng et al
   venue: J. Feng et al, 2203.05090[hep-ex](2022)
   doi: ''
   arxiv: '2203.05090'
@@ -1458,9 +1551,9 @@
   source: Material/ZhenLiu_CV.tex
   raw_text: The Forward Physics Facility at the High-Luminosity LHC, J. Feng et al,
     2203.05090[hep-ex](2022)
-  journal: J. Feng et al
+  journal: ''
   status: ''
-  venue_display: J. Feng et al
+  venue_display: ''
   tags:
   - bsm
   - dark-sector
@@ -1470,7 +1563,7 @@
   title: 'Strategy for Understanding the Higgs Physics: The Cool Copper Collider'
   year: 2022
   date: '2022-03-01'
-  authors: ''
+  authors: S. Dasu et al
   venue: S. Dasu et al, 2203.07646[hep-ex] (2022)
   doi: ''
   arxiv: '2203.07646'
@@ -1480,9 +1573,9 @@
   source: Material/ZhenLiu_CV.tex
   raw_text: 'Strategy for Understanding the Higgs Physics: The Cool Copper Collider,
     S. Dasu et al, 2203.07646[hep-ex] (2022)'
-  journal: S. Dasu et al
+  journal: ''
   status: ''
-  venue_display: S. Dasu et al
+  venue_display: ''
   tags:
   - higgs
   - bsm
@@ -1491,7 +1584,7 @@
   title: 'Snowmass Whitepaper: The Windchime Project'
   year: 2022
   date: '2022-03-01'
-  authors: ''
+  authors: Windchime Collaboration
   venue: Windchime Collaboration, 2203.07242[hep-ex](2022)
   doi: ''
   arxiv: '2203.07242'
@@ -1501,9 +1594,9 @@
   source: Material/ZhenLiu_CV.tex
   raw_text: 'Snowmass Whitepaper: The Windchime Project, Windchime Collaboration,
     2203.07242[hep-ex](2022)'
-  journal: Windchime Collaboration
+  journal: ''
   status: ''
-  venue_display: Windchime Collaboration
+  venue_display: ''
   tags:
   - bsm
   - cepc-fcc
@@ -1511,7 +1604,7 @@
   title: 'Sleptonic SUSY: From UV Framework to IR Phenomenology'
   year: 2022
   date: '2022-03-01'
-  authors: ''
+  authors: K. Agashe, M. Ekhterachian, Z. Liu, R. Sundrum
   venue: K. Agashe, M.Ekhterachian, Z. Liu, R. Sundrum, JHEP09(2022)142, 2203.01796[hep-ph](2022)
   doi: 10.1007/JHEP09(2022)142
   arxiv: '2203.01796'
@@ -1533,7 +1626,7 @@
     Cavities
   year: 2022
   date: '2022-03-01'
-  authors: ''
+  authors: A. Berlin et al
   venue: A. Berlin et al, 2203.12714[hep-ph] (2022)
   doi: ''
   arxiv: '2203.12714'
@@ -1543,9 +1636,9 @@
   source: Material/ZhenLiu_CV.tex
   raw_text: Searches for New Particles, Dark Matter, and Gravitational Waves with
     SRF Cavities, A. Berlin et al, 2203.12714[hep-ph] (2022)
-  journal: A. Berlin et al
+  journal: ''
   status: ''
-  venue_display: A. Berlin et al
+  venue_display: ''
   tags:
   - bsm
   - dark-sector
@@ -1554,7 +1647,7 @@
   title: Recent Progress and Next Steps for the MATHUSLA LLP Detector
   year: 2022
   date: '2022-03-01'
-  authors: ''
+  authors: MATHUSLA Collaboration
   venue: MATHUSLA Collaboration, 2203.08126[hep-ex](2022)
   doi: ''
   arxiv: '2203.08126'
@@ -1564,9 +1657,9 @@
   source: Material/ZhenLiu_CV.tex
   raw_text: Recent Progress and Next Steps for the MATHUSLA LLP Detector, MATHUSLA
     Collaboration, 2203.08126[hep-ex](2022)
-  journal: MATHUSLA Collaboration
+  journal: ''
   status: ''
-  venue_display: MATHUSLA Collaboration
+  venue_display: ''
   tags:
   - bsm
   - long-lived-particles
@@ -1576,7 +1669,7 @@
   title: Probing the Electroweak Phase Transition with Exotic Higgs Decays
   year: 2022
   date: '2022-03-01'
-  authors: ''
+  authors: M. Carena et al
   venue: M. Carena et al, LHEP 2023 (2023) 432, 2203.08206[hep-ph](2022)
   doi: 10.31526/lhep.2023.432
   arxiv: '2203.08206'
@@ -1597,7 +1690,7 @@
   title: 'New Horizons: Scalar and Vector Ultralight Dark Matter'
   year: 2022
   date: '2022-03-01'
-  authors: ''
+  authors: D. Antypas et al
   venue: D. Antypas et al, 2203.14915[hep-ex] (2022)
   doi: ''
   arxiv: '2203.14915'
@@ -1607,9 +1700,9 @@
   source: Material/ZhenLiu_CV.tex
   raw_text: 'New Horizons: Scalar and Vector Ultralight Dark Matter, D. Antypas et
     al, 2203.14915[hep-ex] (2022)'
-  journal: D. Antypas et al
+  journal: ''
   status: ''
-  venue_display: D. Antypas et al
+  venue_display: ''
   tags:
   - bsm
   - dark-sector
@@ -1617,7 +1710,7 @@
   title: 'Neutrino Self-Interactions: A White Paper'
   year: 2022
   date: '2022-03-01'
-  authors: ''
+  authors: J. Berryman et al
   venue: J. Berryman et al, Phys.Dark Univ. 42 (2023) 101267, 2203.01955[hep-ph](2022)
   doi: 10.1016/j.dark.2023.101267
   arxiv: '2203.01955'
@@ -1637,7 +1730,7 @@
   title: Muon Collider Physics Summary
   year: 2022
   date: '2022-03-01'
-  authors: ''
+  authors: C. Amie et al
   venue: C. Amie et al, 2203.07256[hep-ph](2022)
   doi: ''
   arxiv: '2203.07256'
@@ -1646,9 +1739,9 @@
   featured: false
   source: Material/ZhenLiu_CV.tex
   raw_text: Muon Collider Physics Summary, C. Amie et al, 2203.07256[hep-ph](2022)
-  journal: C. Amie et al
+  journal: ''
   status: ''
-  venue_display: C. Amie et al
+  venue_display: ''
   tags:
   - bsm
   - muon-collider
@@ -1656,7 +1749,7 @@
   title: Higgs Precision at a 125 GeV Muon Collider
   year: 2022
   date: '2022-03-01'
-  authors: ''
+  authors: J. de Blas, J. Gu, Z. Liu
   venue: J. de Blas, J. Gu, Z. Liu, PhysRevD.106.073007, 2203.04324[hep-ph](2022)
   doi: 10.1103/PhysRevD.106.073007
   arxiv: '2203.04324'
@@ -1677,7 +1770,7 @@
   title: Entangled sensor-networks for dark-matter searches
   year: 2022
   date: '2022-03-01'
-  authors: ''
+  authors: A. Brady, C. Gao, R. Harnik, Z. Liu, Z. Zhang, Q. Zhuang
   venue: A. Brady, C. Gao, R. Harnik, Z. Liu, Z. Zhang, Q. Zhuang, PRX Quantum 3,
     030333, 2203.05375[quant-ph](2022)
   doi: 10.1103/PRXQuantum.3.030333
@@ -1688,9 +1781,9 @@
   source: Material/ZhenLiu_CV.tex
   raw_text: Entangled sensor-networks for dark-matter searches, A. Brady, C. Gao,
     R. Harnik, Z. Liu, Z. Zhang, Q. Zhuang, PRX Quantum 3, 030333, 2203.05375[quant-ph](2022)
-  journal: C. Gao, R. Harnik, Z. Liu, Z. Zhang, Q. Zhuang, PRX Quantum 3, 030333
+  journal: PRX Quantum 3, 030333
   status: ''
-  venue_display: C. Gao, R. Harnik, Z. Liu, Z. Zhang, Q. Zhuang, PRX Quantum 3, 030333
+  venue_display: PRX Quantum 3, 030333
   tags:
   - dark-sector
   - sensing-qis
@@ -1698,7 +1791,7 @@
   title: A Muon Collider Facility for Physics Discovery
   year: 2022
   date: '2022-03-01'
-  authors: ''
+  authors: International Muon Collider Collaboration
   venue: International Muon Collider Collaboration, 2203.08033[physics.acc-ph](2022)
   doi: ''
   arxiv: '2203.08033'
@@ -1708,9 +1801,9 @@
   source: Material/ZhenLiu_CV.tex
   raw_text: A Muon Collider Facility for Physics Discovery, International Muon Collider
     Collaboration, 2203.08033[physics.acc-ph](2022)
-  journal: International Muon Collider Collaboration
+  journal: ''
   status: ''
-  venue_display: International Muon Collider Collaboration
+  venue_display: ''
   tags:
   - bsm
   - muon-collider
@@ -1718,7 +1811,7 @@
   title: Unveiling Hidden Physics at the LHC
   year: 2021
   date: '2021-09-01'
-  authors: ''
+  authors: O. Fischer et al
   venue: O. Fischer et al, The European Physical Journal C 82 (8), 1-58, 2109.06065[hep-ph]
     (2021)
   doi: 10.1140/epjc/s10052-022-10541-4
@@ -1739,7 +1832,7 @@
   title: 'The Forward Physics Facility: Sites, Experiments, and Physics Potential'
   year: 2021
   date: '2021-09-01'
-  authors: ''
+  authors: L. Anchordoqui et al
   venue: L. Anchordoqui et al, 2109.10905[hep-ph] (2021)
   doi: ''
   arxiv: '2109.10905'
@@ -1749,9 +1842,9 @@
   source: Material/ZhenLiu_CV.tex
   raw_text: 'The Forward Physics Facility: Sites, Experiments, and Physics Potential,
     L. Anchordoqui et al, 2109.10905[hep-ph] (2021)'
-  journal: L. Anchordoqui et al
+  journal: ''
   status: ''
-  venue_display: L. Anchordoqui et al
+  venue_display: ''
   tags:
   - bsm
   - dark-sector
@@ -1761,7 +1854,7 @@
   title: Probing Higgs exotic decay at the LHC with machine learning
   year: 2021
   date: '2021-09-01'
-  authors: ''
+  authors: S. Jung, Z. Liu, L.-T. Wang, K.-P. Xie
   venue: S. Jung, Z. Liu, L.-T. Wang, K.-P. Xie, PhysRevD.105.035008, 2109.03294[hep-ph]
     (2021)
   doi: 10.1103/PhysRevD.105.035008
@@ -1784,7 +1877,7 @@
   title: Jet Timing
   year: 2021
   date: '2021-09-01'
-  authors: ''
+  authors: W.-H. Chiu, Z. Liu, M. Low, L.-T. Wang
   venue: W.-H. Chiu, Z. Liu, M. Low, L.-T. Wang, JHEP 01 (2022) 014, 2109.01682[hep-ph]
     (2021)
   doi: ''
@@ -1806,7 +1899,7 @@
   title: Exploring Uncharted Soft Displaced Vertices in Open Data
   year: 2021
   date: '2021-07-01'
-  authors: ''
+  authors: H. An, Z. Hu, Z. Liu, D. Yang
   venue: H. An, Z. Hu, Z. Liu, D. Yang, submitted, 2107.11405[hep-ph] (2021)
   doi: ''
   arxiv: '2107.11405'
@@ -1827,7 +1920,7 @@
   title: A New Approach to Electroweak Symmetry Non-Restoration
   year: 2021
   date: '2021-04-01'
-  authors: ''
+  authors: M. Carena, C. Krause, Z. Liu, Y. Wang
   venue: M. Carena, C. Krause, Z. Liu, Y. Wang, Phys.Rev.D 104 (2021) 5, 055016, 2104.00638[hep-ph]
     (2021)
   doi: 10.1103/PhysRevD.104.055016
@@ -1849,7 +1942,7 @@
   title: The Muon Smasher's Guide
   year: 2021
   date: '2021-03-01'
-  authors: ''
+  authors: Ali et al
   venue: Ali et al, Rept.Prog.Phys. 85 (2022) 8, 084201, 2103.14043[hep-ph](2021)
   doi: 10.1088/1361-6633/ac6678
   arxiv: '2103.14043'
@@ -1872,7 +1965,7 @@
   title: Neutrino Masses from Low Scale Partial Compositeness
   year: 2020
   date: '2020-12-01'
-  authors: ''
+  authors: Z. Chacko, P. Fox, R. Harnik, Z. Liu
   venue: Z. Chacko, P. Fox, R. Harnik, Z. Liu, JHEP 03 (2021) 112, 2012.01443[hep-ph]
     (2020)
   doi: ''
@@ -1894,7 +1987,7 @@
   title: 'Electroweak Restoration at the LHC and Beyond: The Vh Channel'
   year: 2020
   date: '2020-12-01'
-  authors: ''
+  authors: L. Huang, S. Lane, I. Lewis, Z. Liu
   venue: L. Huang, S. Lane, I. Lewis, Z. Liu, Phys. Rev. D 103, 053007 (2021)( Editor's
     Suggestion ), 2012.00774[hep-ph] (2020)
   doi: 10.1103/PhysRevD.103.053007
@@ -1917,7 +2010,7 @@
   title: Heavy Axion Opportunities at the DUNE Near Detector
   year: 2020
   date: '2020-11-01'
-  authors: ''
+  authors: K. Kelly, S. Kumar, Z. Liu
   venue: K. Kelly, S. Kumar, Z. Liu, Phys. Rev. D 103, 095002, 2011.05995[hep-ph]
     (2020)
   doi: 10.1103/PhysRevD.103.095002
@@ -1940,7 +2033,7 @@
   title: WIMPs at High Energy Muon Colliders
   year: 2020
   date: '2020-09-01'
-  authors: ''
+  authors: T. Han, Z. Liu, L.-T. Wang, X. Wang
   venue: T. Han, Z. Liu, L.-T. Wang, X. Wang, Phys. Rev. D 103, 075004 (2021), 2009.11287
     [hep-ph] (2020)
   doi: 10.1103/PhysRevD.103.075004
@@ -1963,7 +2056,7 @@
     at the HL-LHC'
   year: 2020
   date: '2020-09-01'
-  authors: ''
+  authors: MATHUSLA Collaboration
   venue: MATHUSLA Collaboration, 2009.01693 [physics.ins-det] (2020)
   doi: ''
   arxiv: '2009.01693'
@@ -1974,9 +2067,9 @@
   raw_text: 'An Update to the Letter of Intent for MATHUSLA: Search for Long-Lived
     Particles at the HL-LHC, MATHUSLA Collaboration, 2009.01693 [physics.ins-det]
     (2020)'
-  journal: MATHUSLA Collaboration
+  journal: ''
   status: ''
-  venue_display: MATHUSLA Collaboration
+  venue_display: ''
   tags:
   - bsm
   - long-lived-particles
@@ -1986,7 +2079,7 @@
   title: Mechanical Quantum Sensing in the Search for Dark Matter
   year: 2020
   date: '2020-08-01'
-  authors: ''
+  authors: D. Carney et al
   venue: D. Carney et al, Quantum Sci.Technol. 6 (2021) 024002, 2008.06074[physics.ins-det]
     (2020)
   doi: 10.1088/2058-9565/abcfcd
@@ -2008,7 +2101,7 @@
     at the LHC
   year: 2020
   date: '2020-05-01'
-  authors: ''
+  authors: J. Liu, Z. Liu, L.-T. Wang, X.-P. Wang
   venue: J. Liu, Z. Liu, L.-T. Wang, X.-P. Wang, JHEP11(2020)066, 2005.10836 [hep-ph]
     (2020)
   doi: 10.1007/JHEP11(2020)066
@@ -2032,7 +2125,7 @@
     after Run 2'
   year: 2020
   date: '2020-03-01'
-  authors: ''
+  authors: LHC Reinterpretation Forum Collaboration
   venue: LHC Reinterpretation Forum Collaboration, SciPost Phys. 9, 022 (2020)2003.07868
     [hep-ph] (2020)
   doi: 10.21468/SciPostPhys.9.2.022
@@ -2054,7 +2147,7 @@
   title: The High Quality QCD Axion and the LHC
   year: 2019
   date: '2019-11-01'
-  authors: ''
+  authors: A. Hook, S. Kumar, Z. Liu, R. Sundrum
   venue: A. Hook, S. Kumar, Z. Liu, R. Sundrum, Phys.Rev.Lett. 124, 221801 (2020),
     1911.12364 [hep-ph] (2019)
   doi: 10.1103/PhysRevLett.124.221801
@@ -2078,7 +2171,7 @@
     Fermilab
   year: 2019
   date: '2019-11-01'
-  authors: ''
+  authors: ArgoNeuT Collaboration
   venue: ArgoNeuT Collaboration, Phys.Rev.Lett. 124, 131801 (2020), 1911.07996 [hep-ex]
     (2019)
   doi: 10.1103/PhysRevLett.124.131801
@@ -2102,7 +2195,7 @@
   title: Electroweak phase transition with spontaneous Z_2-breaking
   year: 2019
   date: '2019-11-01'
-  authors: ''
+  authors: M. Carena, Z. Liu, Y. Wang
   venue: M. Carena, Z. Liu, Y. Wang, JHEP 08 (2020) 107, 1911.10206 [hep-ph] (2019)
   doi: 10.1007/JHEP08(2020)107
   arxiv: '1911.10206'
@@ -2123,7 +2216,7 @@
   title: 'Higgs boson pair production at colliders: status and perspectives'
   year: 2019
   date: '2019-10-01'
-  authors: ''
+  authors: B. Di Micco et al
   venue: B. Di Micco et al, 1910.00012 [hep-ph] (2019)
   doi: ''
   arxiv: '1910.00012'
@@ -2133,9 +2226,9 @@
   source: Material/ZhenLiu_CV.tex
   raw_text: 'Higgs boson pair production at colliders: status and perspectives, B.
     Di Micco et al, 1910.00012 [hep-ph] (2019)'
-  journal: B. Di Micco et al
+  journal: ''
   status: ''
-  venue_display: B. Di Micco et al
+  venue_display: ''
   tags:
   - higgs
   - bsm
@@ -2144,7 +2237,7 @@
     Future Colliders
   year: 2019
   date: '2019-09-01'
-  authors: ''
+  authors: W. H. Chiu, Z. Liu, L.-T. Wang
   venue: W.H. Chiu, Z. Liu, L.-T. Wang, Phys. Rev. D 101, 035045 (2020), 1909.04549
     [hep-ph] (2019)
   doi: 10.1103/PhysRevD.101.035045
@@ -2167,7 +2260,7 @@
   title: Ultralight Dark Matter Detection with Mechanical Quantum Sensors
   year: 2019
   date: '2019-08-01'
-  authors: ''
+  authors: D. Carney, A. Hook, Z. Liu, J. Taylor
   venue: D. Carney, A. Hook, Z. Liu, J. Taylor, New J.Phys. 23 (2021) 2, 023041, 1908.04797
     [hep-ph] [quant-ph] (2019)
   doi: 10.1088/1367-2630/abd9e7
@@ -2179,10 +2272,9 @@
   raw_text: Ultralight Dark Matter Detection with Mechanical Quantum Sensors, D. Carney,
     A. Hook, Z. Liu, J. Taylor, New J.Phys. 23 (2021) 2, 023041, 1908.04797 [hep-ph]
     [quant-ph] (2019)
-  journal: A. Hook, Z. Liu, J. Taylor, New J.Phys. 23 (2021) 2, 023041, 1908.04797
-    [hep-ph] [quant-ph]
+  journal: New J.Phys. 23 (2021) 2, 023041, 1908.04797 [hep-ph]
   status: ''
-  venue_display: A. Hook, Z. Liu, J. Taylor, New J.Phys. 23 (2021) 2, 023041
+  venue_display: New J.Phys. 23 (2021) 2, 023041
   tags:
   - bsm
   - dark-sector
@@ -2191,7 +2283,7 @@
   title: Seeking for sterile neutrinos with displaced leptons at the LHC
   year: 2019
   date: '2019-04-01'
-  authors: ''
+  authors: J. Liu, Z. Liu, L.-T. Wang, X.-P. Wang
   venue: J. Liu, Z. Liu, L.-T. Wang, X.-P. Wang, JHEP 1907 (2019) 159, 1904.01020
     [hep-ph] (2019)
   doi: 10.1007/JHEP07(2019)159
@@ -2215,7 +2307,7 @@
     Hadron Collider
   year: 2019
   date: '2019-03-01'
-  authors: ''
+  authors: Juliette Alimena et al
   venue: Juliette Alimena et al, J.Phys.G 47 (2020) 9, 090501, 1903.04497 [hep-ph]
     (2019)
   doi: 10.1088/1361-6471/ab4574
@@ -2239,7 +2331,7 @@
   title: Millicharged Particles in Liquid Argon Neutrino Experiments
   year: 2019
   date: '2019-02-01'
-  authors: ''
+  authors: R. Harnik, Z. Liu, O. Palamara
   venue: R. Harnik, Z. Liu, O. Palamara, JHEP07(2019)170, 1902.03246 [hep-ph] (2019)
   doi: 10.1007/JHEP07(2019)170
   arxiv: '1902.03246'
@@ -2256,12 +2348,12 @@
   - bsm
   - dark-sector
   - forward-physics
-  - lhc
+  - beamdump
 - id: pub-l3-030-higgs-physics-at-the-hl-lhc-and-he-lhc
   title: Higgs Physics at the HL-LHC and HE-LHC
   year: 2019
   date: '2019-02-01'
-  authors: ''
+  authors: Physics of the HL-LHC Working Group
   venue: Physics of the HL-LHC Working Group, 1902.00134 [hep-ph] (2019)
   doi: ''
   arxiv: '1902.00134'
@@ -2271,9 +2363,9 @@
   source: Material/ZhenLiu_CV.tex
   raw_text: Higgs Physics at the HL-LHC and HE-LHC, Physics of the HL-LHC Working
     Group, 1902.00134 [hep-ph] (2019)
-  journal: Physics of the HL-LHC Working Group
+  journal: ''
   status: ''
-  venue_display: Physics of the HL-LHC Working Group
+  venue_display: ''
   tags:
   - higgs
   - bsm
@@ -2282,7 +2374,7 @@
   title: 'MATHUSLA: A Detector Proposal to Explore the Lifetime Frontier at the HL-LHC'
   year: 2019
   date: '2019-01-01'
-  authors: ''
+  authors: Physics of the HL-LHC Working Group
   venue: Physics of the HL-LHC Working Group, 1901.04040 [hep-ph] (2019)
   doi: ''
   arxiv: '1901.04040'
@@ -2292,9 +2384,9 @@
   source: Material/ZhenLiu_CV.tex
   raw_text: 'MATHUSLA: A Detector Proposal to Explore the Lifetime Frontier at the
     HL-LHC, Physics of the HL-LHC Working Group, 1901.04040 [hep-ph] (2019)'
-  journal: Physics of the HL-LHC Working Group
+  journal: ''
   status: ''
-  venue_display: Physics of the HL-LHC Working Group
+  venue_display: ''
   tags:
   - bsm
   - long-lived-particles
@@ -2304,7 +2396,7 @@
   title: The CLIC Potential for New Physics
   year: 2018
   date: '2018-12-01'
-  authors: ''
+  authors: J. de Blas et al
   venue: J. de Blas et al., CERN Yellow Rep. Monogr. Vol. 3 (2018), 1812.02093 [hep-ph]
     (2018)
   doi: 10.23731/CYRM-2018-003
@@ -2325,7 +2417,7 @@
   title: Beyond the Standard Model Physics at the HL-LHC and HE-LHC
   year: 2018
   date: '2018-12-01'
-  authors: ''
+  authors: X. Cid Vidal et al
   venue: X. Cid Vidal et al., 1812.07831 [hep-ph] (2018)
   doi: ''
   arxiv: '1812.07831'
@@ -2335,9 +2427,9 @@
   source: Material/ZhenLiu_CV.tex
   raw_text: Beyond the Standard Model Physics at the HL-LHC and HE-LHC, X. Cid Vidal
     et al., 1812.07831 [hep-ph] (2018)
-  journal: X. Cid Vidal et al
+  journal: ''
   status: ''
-  venue_display: X. Cid Vidal et al
+  venue_display: ''
   tags:
   - standard-model
   - bsm
@@ -2346,7 +2438,7 @@
   title: Heavy Higgs as a Portal to the Supersymmetric Electroweak Sector
   year: 2018
   date: '2018-11-01'
-  authors: ''
+  authors: S. Gori, Z. Liu, B. Shakya
   venue: S. Gori, Z. Liu, B. Shakya, JHEP 04 (2019) 049, 1811.11918 [hep-ph] (2018)
   doi: ''
   arxiv: '1811.11918'
@@ -2368,7 +2460,7 @@
   title: 'CEPC Conceptual Design Report: Volume 2 - Physics & Detector'
   year: 2018
   date: '2018-11-01'
-  authors: ''
+  authors: M. Ahmad et al
   venue: M. Ahmad et al., 1811.10545 [hep-ph] (2018)
   doi: ''
   arxiv: '1811.10545'
@@ -2378,17 +2470,39 @@
   source: Material/ZhenLiu_CV.tex
   raw_text: 'CEPC Conceptual Design Report: Volume 2 - Physics & Detector, M. Ahmad
     et al., 1811.10545 [hep-ph] (2018)'
-  journal: M. Ahmad et al
+  journal: ''
   status: ''
-  venue_display: M. Ahmad et al
+  venue_display: ''
   tags:
   - bsm
   - cepc-fcc
+- id: pub-l3-041-a-letter-of-intent-for-mathusla-a-dedicated-displaced-vertex-detector-above-atlas-or-cms
+  title: 'A Letter of Intent for MATHUSLA: a dedicated displaced vertex detector above
+    ATLAS or CMS'
+  year: 2018
+  date: '2018-11-01'
+  authors: C. Alpigiani et al
+  venue: C. Alpigiani et al., 1811.00927 [physics.ins-det] (2018)
+  doi: ''
+  arxiv: '1811.00927'
+  journal_url: ''
+  section: other_publications_contributor
+  featured: false
+  source: Material/ZhenLiu_CV.tex
+  raw_text: 'A Letter of Intent for MATHUSLA: a dedicated displaced vertex detector
+    above ATLAS or CMS, C. Alpigiani et al., 1811.00927 [physics.ins-det] (2018)'
+  journal: ''
+  status: ''
+  venue_display: ''
+  tags:
+  - long-lived-particles
+  - lhc
+  - bsm
 - id: pub-l1-056-precision-higgs-physics-at-cepc
   title: Precision Higgs Physics at CEPC
   year: 2018
   date: '2018-10-01'
-  authors: ''
+  authors: F. An et al
   venue: F. An et al, Chin.Phys. C43 (2019) no.4, 043002 (Most Influential Paper Award
     of Chinese Physics Society) , 1810.09037 [hep-ph] (2018)
   doi: 10.1088/1674-1137/43/4/043002/meta
@@ -2413,7 +2527,7 @@
   title: New physics implication of Higgs precision measurements
   year: 2018
   date: '2018-08-01'
-  authors: ''
+  authors: C. Ning et al
   venue: C. Ning et al, Int.J.Mod.Phys. A34 (2019) no.13n14, 1940012, 1808.10177 [hep-ph]
     (2018)
   doi: 10.1142/S0217751X19400128
@@ -2434,7 +2548,7 @@
   title: 'Long-Lived Particles at the Energy Frontier: The MATHUSLA Physics Case'
   year: 2018
   date: '2018-06-01'
-  authors: ''
+  authors: D. Curtin et al
   venue: D. Curtin et al, Rept.Prog.Phys. 82 (2019) no.11, 116201, 1806.07396 [hep-ph]
     (2018)
   doi: 10.1088/1361-6633/ab28d6
@@ -2459,7 +2573,7 @@
   title: 'Long-lived particles at the LHC: catching them in time'
   year: 2018
   date: '2018-05-01'
-  authors: ''
+  authors: J. Liu, Z. Liu, L.-T. Wang
   venue: J. Liu, Z. Liu, L.-T. Wang, Phys.Rev.Lett.122.131801, arXiv:1805.05957 [hep-ph]
     (2018)
   doi: 10.1103/PhysRevLett.122.131801
@@ -2481,7 +2595,7 @@
   title: 'Future Circular Collider : Vol. 4 The High-Energy LHC (HE-LHC)'
   year: 2018
   date: '2018-01-01'
-  authors: ''
+  authors: FCC Collaboration
   venue: FCC Collaboration, Eur.Phys.J.ST 228 (2019) no.5, 1109-1382 [hep-ph] (2018)
   doi: 10.1140/epjst/e2019-900088-6
   arxiv: ''
@@ -2491,9 +2605,9 @@
   source: Material/ZhenLiu_CV.tex
   raw_text: 'Future Circular Collider : Vol. 4 The High-Energy LHC (HE-LHC) , FCC
     Collaboration, Eur.Phys.J.ST 228 (2019) no.5, 1109-1382 [hep-ph] (2018)'
-  journal: Eur.Phys.J.ST 228 (2019) no.5, 1109-1382 [hep-ph]
+  journal: Eur.Phys.J.ST 228 (2019) no.5, 1109-1382
   status: ''
-  venue_display: Eur.Phys.J.ST 228 (2019) no.5, 1109-1382 [hep-ph]
+  venue_display: Eur.Phys.J.ST 228 (2019) no.5, 1109-1382
   tags:
   - higgs
   - bsm
@@ -2503,7 +2617,7 @@
   title: 'Future Circular Collider : Vol. 3 The Hadron Collider (FCC-hh)'
   year: 2018
   date: '2018-01-01'
-  authors: ''
+  authors: FCC Collaboration
   venue: FCC Collaboration, Eur.Phys.J.ST 228 (2019) no.4, 755-1107 [hep-ph] (2018)
   doi: 10.1140/epjst/e2019-900087-0
   arxiv: ''
@@ -2513,9 +2627,9 @@
   source: Material/ZhenLiu_CV.tex
   raw_text: 'Future Circular Collider : Vol. 3 The Hadron Collider (FCC-hh) , FCC
     Collaboration, Eur.Phys.J.ST 228 (2019) no.4, 755-1107 [hep-ph] (2018)'
-  journal: Eur.Phys.J.ST 228 (2019) no.4, 755-1107 [hep-ph]
+  journal: Eur.Phys.J.ST 228 (2019) no.4, 755-1107
   status: ''
-  venue_display: Eur.Phys.J.ST 228 (2019) no.4, 755-1107 [hep-ph]
+  venue_display: Eur.Phys.J.ST 228 (2019) no.4, 755-1107
   tags:
   - higgs
   - bsm
@@ -2525,7 +2639,7 @@
   title: 'Future Circular Collider : Vol. 2 The Lepton Collider (FCC-ee)'
   year: 2018
   date: '2018-01-01'
-  authors: ''
+  authors: FCC Collaboration
   venue: FCC Collaboration, Eur.Phys.J.ST 228 (2019) no.2, 261-623 [hep-ph] (2018)
   doi: 10.1140/epjst/e2019-900045-4
   arxiv: ''
@@ -2535,9 +2649,9 @@
   source: Material/ZhenLiu_CV.tex
   raw_text: 'Future Circular Collider : Vol. 2 The Lepton Collider (FCC-ee) , FCC
     Collaboration, Eur.Phys.J.ST 228 (2019) no.2, 261-623 [hep-ph] (2018)'
-  journal: Eur.Phys.J.ST 228 (2019) no.2, 261-623 [hep-ph]
+  journal: Eur.Phys.J.ST 228 (2019) no.2, 261-623
   status: ''
-  venue_display: Eur.Phys.J.ST 228 (2019) no.2, 261-623 [hep-ph]
+  venue_display: Eur.Phys.J.ST 228 (2019) no.2, 261-623
   tags:
   - higgs
   - bsm
@@ -2546,7 +2660,7 @@
   title: 'Future Circular Collider : Vol. 1 Physics opportunities'
   year: 2018
   date: '2018-01-01'
-  authors: ''
+  authors: FCC Collaboration
   venue: FCC Collaboration, Eur.Phys.J. C79 (2019) no.6, 474 [hep-ph] (2018)
   doi: 10.1140/epjc/s10052-019-6904-3
   arxiv: ''
@@ -2556,9 +2670,9 @@
   source: Material/ZhenLiu_CV.tex
   raw_text: 'Future Circular Collider : Vol. 1 Physics opportunities , FCC Collaboration,
     Eur.Phys.J. C79 (2019) no.6, 474 [hep-ph] (2018)'
-  journal: Eur.Phys.J. C79 (2019) no.6, 474 [hep-ph]
+  journal: Eur.Phys.J. C79 (2019) no.6, 474
   status: ''
-  venue_display: Eur.Phys.J. C79 (2019) no.6, 474 [hep-ph]
+  venue_display: Eur.Phys.J. C79 (2019) no.6, 474
   tags:
   - higgs
   - bsm
@@ -2567,7 +2681,8 @@
   title: A global view on the Higgs self-coupling at lepton colliders
   year: 2017
   date: '2017-11-01'
-  authors: ''
+  authors: S. Di Vita, G. Durieux, C. Grojean, J. Gu, Z. Liu, G. Panico, M. Riembau,
+    T. Vantalon
   venue: S. Di Vita, G. Durieux, C. Grojean, J. Gu, Z. Liu, G. Panico, M. Riembau,
     T. Vantalon, JHEP02 (2018) 178, arXiv:1711.03978 [hep-ph] (2017)
   doi: ''
@@ -2589,12 +2704,12 @@
 - id: pub-l1-059-probing-electroweak-phase-transition-via-enhanced-di-higgs-production
   title: Probing Electroweak Phase Transition via Enhanced Di-Higgs Production
   year: 2018
-  date: '2017-09-01'
-  authors: ''
+  date: '2018-01-01'
+  authors: M. Carena, Z. Liu, M. Riembau
   venue: M. Carena, Z. Liu, M. Riembau, Phys. Rev. D 97, 095032 (2018), arXiv:1801.00794
     [hep-ph] (2018)
   doi: 10.1103/PhysRevD.97.095032
-  arxiv: '1709.09605'
+  arxiv: '1801.00794'
   journal_url: https://journals.aps.org/prd/abstract/10.1103/PhysRevD.97.095032
   section: refereed_journals
   featured: false
@@ -2606,6 +2721,7 @@
   status: ''
   venue_display: Phys. Rev. D 97, 095032
   tags:
+  - higgs
   - bsm
   - phase-transition
   - lhc
@@ -2613,25 +2729,26 @@
   title: Would a Deeply Bound bbar b b bar b Tetraquark Meson be Observed at the LHC?
   year: 2017
   date: '2017-09-01'
-  authors: ''
+  authors: E. Eichten, Z. Liu
   venue: E. Eichten, Z. Liu, arXiv:1709.09605 [hep-ph] (2017)
   doi: ''
   arxiv: '1709.09605'
   journal_url: ''
   section: refereed_journals
   featured: false
-  journal: Z. Liu
+  journal: ''
   status: ''
-  venue_display: Z. Liu
+  venue_display: ''
   tags:
-  - bsm
-  - phase-transition
+  - standard-model
   - lhc
+  raw_text: Would a Deeply Bound bbar b b bar b Tetraquark Meson be Observed at the
+    LHC?, E. Eichten, Z. Liu, arXiv:1709.09605 [hep-ph] (2017)
 - id: pub-l1-062-learning-from-higgs-physics-at-future-higgs-factories
   title: Learning from Higgs Physics at Future Higgs Factories
   year: 2017
   date: '2017-09-01'
-  authors: ''
+  authors: J. Gu, H. Li, Z. Liu, S. Su, W. Su
   venue: J. Gu, H. Li, Z. Liu, S. Su, W. Su, JHEP 1712 (2017) 153, arXiv:1709.06103
     [hep-ph] (2017)
   doi: ''
@@ -2655,7 +2772,7 @@
     Total Width
   year: 2017
   date: '2017-04-01'
-  authors: ''
+  authors: J. Campbell, M. Carena, R. Harnik, Z. Liu
   venue: J. Campbell, M. Carena, R. Harnik, Z. Liu, Phys.Rev.Lett.119.181801, arXiv:1704.08259
     [hep-ph] (2017)
   doi: 10.1103/PhysRevLett.119.181801
@@ -2679,7 +2796,7 @@
   title: Exotic decays of the 125 GeV Higgs boson at future e^+e^- colliders
   year: 2016
   date: '2016-12-01'
-  authors: ''
+  authors: Z. Liu, L.-T. Wang, H. Zhang
   venue: Z. Liu, L.-T. Wang, H. Zhang, Chin.Phys. C41 (2017) no.6, 063102, arXiv:1612.09284
     [hep-ph] (2016)
   doi: 10.1088/1674-1137/41/6/063102
@@ -2698,12 +2815,36 @@
   - higgs
   - bsm
   - cepc-fcc
+- id: pub-l3-042-handbook-of-lhc-higgs-cross-sections-4-deciphering-the-nature-of-the-higgs-sector
+  title: 'Handbook of LHC Higgs Cross Sections: 4. Deciphering the Nature of the Higgs
+    Sector'
+  year: 2016
+  date: '2016-10-01'
+  authors: LHC Higgs Cross Section Working Group
+  venue: LHC Higgs Cross Section Working Group, CERN Yellow Rep. Monogr. 2 (2017),
+    1610.07922 [hep-ph] (2016)
+  doi: 10.23731/CYRM-2017-002
+  arxiv: '1610.07922'
+  journal_url: ''
+  section: other_publications_contributor
+  featured: false
+  source: Material/ZhenLiu_CV.tex
+  raw_text: 'Handbook of LHC Higgs Cross Sections: 4. Deciphering the Nature of the
+    Higgs Sector, LHC Higgs Cross Section Working Group, CERN Yellow Rep. Monogr.
+    2 (2017), 1610.07922 [hep-ph] (2016)'
+  journal: CERN Yellow Rep. Monogr. 2
+  status: ''
+  venue_display: CERN Yellow Rep. Monogr. 2
+  tags:
+  - higgs
+  - lhc
+  - standard-model
 - id: pub-l1-065-challenges-and-opportunities-for-heavy-scalar-searches-in-the-ttbar-channel-at-the-lhc
   title: Challenges and opportunities for heavy scalar searches in the ttbar channel
     at the LHC
   year: 2016
   date: '2016-08-01'
-  authors: ''
+  authors: M. Carena, Z. Liu
   venue: M. Carena, Z. Liu, JHEP11(2016)159, arXiv:1608.07282 [hep-ph] (2016)
   doi: 10.1007/JHEP11(2016)159
   arxiv: '1608.07282'
@@ -2724,7 +2865,7 @@
   title: ISR effects for resonant Higgs production at future lepton colliders
   year: 2016
   date: '2016-07-01'
-  authors: ''
+  authors: M. Greco, T. Han, Z. Liu
   venue: M. Greco, T. Han, Z. Liu, Phys.Lett. B763 (2016) 409-415, arXiv:1607.03210
     [hep-ph] (2016)
   doi: 10.1016/j.physletb.2016.10.078
@@ -2736,9 +2877,9 @@
   raw_text: ISR effects for resonant Higgs production at future lepton colliders,
     M. Greco, T. Han, Z. Liu, Phys.Lett. B763 (2016) 409-415, arXiv:1607.03210 [hep-ph]
     (2016)
-  journal: T. Han, Z. Liu, Phys.Lett. B763 (2016) 409-415
+  journal: Phys.Lett. B763 (2016) 409-415
   status: ''
-  venue_display: T. Han, Z. Liu, Phys.Lett. B763 (2016) 409-415
+  venue_display: Phys.Lett. B763 (2016) 409-415
   tags:
   - higgs
   - bsm
@@ -2747,7 +2888,7 @@
   title: Probing the Higgs with angular observables at future e^+e^- colliders
   year: 2016
   date: '2016-01-01'
-  authors: ''
+  authors: Z. Liu
   venue: Z. Liu, Int. J. Mod. Phys. A, 31, 1644005 (2016)
   doi: 10.1142/S0217751X1644005X
   arxiv: ''
@@ -2769,7 +2910,7 @@
     group flow
   year: 2015
   date: '2015-12-01'
-  authors: ''
+  authors: Z. Liu, J. Gu
   venue: Z. Liu, J. Gu, PhysRevD.93.075006, arXiv:1512.07624 [hep-ph] (2015)
   doi: 10.1103/PhysRevD.93.075006
   arxiv: '1512.07624'
@@ -2792,7 +2933,7 @@
     e^+e^- Colliders'
   year: 2015
   date: '2015-12-01'
-  authors: ''
+  authors: N. Craig, J. Gu, Z. Liu, K. Wang
   venue: N. Craig, J. Gu, Z. Liu, K. Wang, JHEP 1603 (2016) 050, arXiv:1512.06877
     [hep-ph] (2015)
   doi: ''
@@ -2815,7 +2956,7 @@
   title: Heavy Higgs bosons and the 2 TeV W^ boson
   year: 2015
   date: '2015-07-01'
-  authors: ''
+  authors: B. Dobrescu, Z. Liu
   venue: B. Dobrescu, Z. Liu, JHEP 10 (2015) 118, arXiv:1507.01923 [hep-ph] (2015)
   doi: ''
   arxiv: '1507.01923'
@@ -2837,7 +2978,7 @@
   title: 'A W^ boson near 2 TeV: predictions for Run 2 of the LHC'
   year: 2015
   date: '2015-06-01'
-  authors: ''
+  authors: B. Dobrescu, Z. Liu
   venue: B. Dobrescu, Z. Liu, Phys.Rev.Lett. 115, 211802, arXiv:1506.06736 [hep-ph]
     (2015)
   doi: 10.1103/PhysRevLett.115.211802
@@ -2859,7 +3000,7 @@
   title: Improving Higgs coupling measurements through ZZ Fusion at the ILC
   year: 2015
   date: '2015-04-01'
-  authors: ''
+  authors: T. Han, Z. Liu, Z. Qian, J. Sayre
   venue: T. Han, Z. Liu, Z. Qian, J. Sayre, Phys. Rev. D 91, 113007, arXiv:1504.01399
     [hep-ph] (2015)
   doi: 10.1103/PhysRevD.91.113007
@@ -2883,7 +3024,7 @@
     1
   year: 2015
   date: '2015-03-01'
-  authors: ''
+  authors: Z. Liu, B. Tweedie
   venue: Z. Liu, B. Tweedie,JHEP 06 (2015) 042, arXiv:1503.05923 [hep-ph] (2015)
   doi: ''
   arxiv: '1503.05923'
@@ -2906,7 +3047,7 @@
   title: 'CEPC-SppC Preliminary Conceptual Design Report Volume I: Physics and Detector'
   year: 2015
   date: '2015-01-01'
-  authors: ''
+  authors: M. Ahmad et al
   venue: M. Ahmad et al., [hep-ph] (2015)
   doi: ''
   arxiv: ''
@@ -2916,9 +3057,9 @@
   source: Material/ZhenLiu_CV.tex
   raw_text: 'CEPC-SppC Preliminary Conceptual Design Report Volume I: Physics and
     Detector , M. Ahmad et al., (link) [hep-ph] (2015)'
-  journal: '[hep-ph]'
+  journal: ''
   status: ''
-  venue_display: '[hep-ph]'
+  venue_display: ''
   tags:
   - higgs
   - bsm
@@ -2927,7 +3068,7 @@
   title: Beyond Standard Model Physics at Current and Future Colliders
   year: 2015
   date: '2015-01-01'
-  authors: ''
+  authors: Z. Liu
   venue: Z. Liu, thesis [hep-ph] (2015)
   doi: ''
   arxiv: ''
@@ -2937,9 +3078,9 @@
   source: Material/ZhenLiu_CV.tex
   raw_text: Beyond Standard Model Physics at Current and Future Colliders , Z. Liu,
     thesis [hep-ph] (2015)
-  journal: thesis [hep-ph]
+  journal: thesis
   status: ''
-  venue_display: thesis [hep-ph]
+  venue_display: thesis
   tags:
   - bsm
   - lhc
@@ -2948,7 +3089,7 @@
   title: Radiative Return for Heavy Higgs Boson at a Muon Collider
   year: 2014
   date: '2014-08-01'
-  authors: ''
+  authors: N. Chakrabarty, T. Han, Z. Liu, B. Mukhopadhyaya
   venue: N. Chakrabarty, T. Han, Z. Liu, B. Mukhopadhyaya, Phys.Rev. D91, 015008,
     arXiv:1408.5912 [hep-ph] (2014)
   doi: 10.1103/PhysRevD.91.015008
@@ -2971,7 +3112,7 @@
   title: 'Light Neutralino Dark Matter: Direct/Indirect Detection and Collider Searches'
   year: 2014
   date: '2014-06-01'
-  authors: ''
+  authors: T. Han, Z. Liu, S. Su
   venue: T. Han, Z. Liu, S. Su, JHEP 08 (2014) 093, arXiv:1406.1181 [hep-ph] (2014)
   doi: ''
   arxiv: '1406.1181'
@@ -2993,7 +3134,7 @@
   title: Exotic Decays of the 125 GeV Higgs Boson
   year: 2013
   date: '2013-12-01'
-  authors: ''
+  authors: D. Curtin et al
   venue: D. Curtin et al., Phys. Rev. D90 (2014) 075004 ( Editors suggestion ), arXiv:1312.4992
     [hep-ph] (2013)
   doi: 10.1103/PhysRevD.90.075004
@@ -3015,7 +3156,7 @@
   title: Potential Precision on Higgs Couplings and Total Width at the ILC
   year: 2013
   date: '2013-11-01'
-  authors: ''
+  authors: T. Han, Z. Liu, J. Sayre
   venue: T. Han, Z. Liu, J. Sayre, Phys. Rev. D 89 113006, arXiv:1311.7155 [hep-ph]
     (2013)
   doi: 10.1103/PhysRevD.89.113006
@@ -3038,7 +3179,7 @@
     Study
   year: 2013
   date: '2013-11-01'
-  authors: ''
+  authors: Y. Gershtein et al
   venue: Y. Gershtein et al., arXiv:1311.0299 [hep-ph] (2013)
   doi: ''
   arxiv: '1311.0299'
@@ -3048,9 +3189,9 @@
   source: Material/ZhenLiu_CV.tex
   raw_text: New Particles Working Group Report of the Snowmass 2013 Community Summer
     Study , Y. Gershtein et al., arXiv:1311.0299 [hep-ph] (2013)
-  journal: Y. Gershtein et al
+  journal: ''
   status: ''
-  venue_display: Y. Gershtein et al
+  venue_display: ''
   tags:
   - bsm
   - cepc-fcc
@@ -3058,7 +3199,7 @@
   title: Higgs Working Group Report of the Snowmass 2013 Community Planning Study
   year: 2013
   date: '2013-10-01'
-  authors: ''
+  authors: S. Dawson et al
   venue: S. Dawson et al., arXiv:1310.8361 [hep-ph] (2013)
   doi: ''
   arxiv: '1310.8361'
@@ -3068,9 +3209,9 @@
   source: Material/ZhenLiu_CV.tex
   raw_text: Higgs Working Group Report of the Snowmass 2013 Community Planning Study
     , S. Dawson et al., arXiv:1310.8361 [hep-ph] (2013)
-  journal: S. Dawson et al
+  journal: ''
   status: ''
-  venue_display: S. Dawson et al
+  venue_display: ''
   tags:
   - higgs
   - bsm
@@ -3079,7 +3220,7 @@
   title: Muon Collider Higgs Factory for Snowmass 2013
   year: 2013
   date: '2013-08-01'
-  authors: ''
+  authors: Y. Alexahin et al
   venue: Y. Alexahin et al., arXiv:1308.2143 [hep-ph] (2013)
   doi: ''
   arxiv: '1308.2143'
@@ -3089,9 +3230,9 @@
   source: Material/ZhenLiu_CV.tex
   raw_text: Muon Collider Higgs Factory for Snowmass 2013 , Y. Alexahin et al., arXiv:1308.2143
     [hep-ph] (2013)
-  journal: Y. Alexahin et al
+  journal: ''
   status: ''
-  venue_display: Y. Alexahin et al
+  venue_display: ''
   tags:
   - higgs
   - bsm
@@ -3101,7 +3242,7 @@
   title: Diagnosis of a New Neutral Gauge Boson at the LHC and ILC for Snowmass 2013
   year: 2013
   date: '2013-08-01'
-  authors: ''
+  authors: T. Han, P. Langacker, Z. Liu and L.-T. Wang
   venue: T. Han, P. Langacker, Z. Liu and L.-T. Wang, 1308.2738 [hep-ph] (2013)
   doi: ''
   arxiv: '1308.2738'
@@ -3111,9 +3252,9 @@
   source: Material/ZhenLiu_CV.tex
   raw_text: Diagnosis of a New Neutral Gauge Boson at the LHC and ILC for Snowmass
     2013 , T. Han, P. Langacker, Z. Liu and L.-T. Wang, 1308.2738 [hep-ph] (2013)
-  journal: P. Langacker, Z. Liu and L.-T. Wang
+  journal: ''
   status: ''
-  venue_display: P. Langacker, Z. Liu and L.-T. Wang
+  venue_display: ''
   tags:
   - bsm
   - lhc
@@ -3122,7 +3263,7 @@
   title: The Case for a Muon Collider Higgs Factory
   year: 2013
   date: '2013-07-01'
-  authors: ''
+  authors: Y. Alexahin et al
   venue: Y. Alexahin et al., arXiv:1307.6129 [hep-ph] (2013)
   doi: ''
   arxiv: '1307.6129'
@@ -3132,9 +3273,9 @@
   source: Material/ZhenLiu_CV.tex
   raw_text: The Case for a Muon Collider Higgs Factory , Y. Alexahin et al., arXiv:1307.6129
     [hep-ph] (2013)
-  journal: Y. Alexahin et al
+  journal: ''
   status: ''
-  venue_display: Y. Alexahin et al
+  venue_display: ''
   tags:
   - higgs
   - bsm
@@ -3143,7 +3284,7 @@
   title: Low-Mass Higgs Bosons in the NMSSM and Their LHC Implications
   year: 2013
   date: '2013-03-01'
-  authors: ''
+  authors: N. Christensen, T. Han, Z. Liu, S. Su
   venue: N. Christensen, T. Han, Z. Liu, S. Su, JHEP 1308 (2013) 019, arXiv:1303.2113
     [hep-ph] (2013)
   doi: ''
@@ -3167,7 +3308,7 @@
   title: Dark Matter and Higgs Bosons in the MSSM
   year: 2013
   date: '2013-03-01'
-  authors: ''
+  authors: T. Han, Z. Liu, A. Natarajan
   venue: T. Han, Z. Liu, A. Natarajan, JHEP 1311 (2013) 008, arXiv:1303.3040 [hep-ph]
     (2013)
   doi: ''
@@ -3191,7 +3332,7 @@
     at a muon collider
   year: 2012
   date: '2012-10-01'
-  authors: ''
+  authors: T. Han and Z. Liu
   venue: T. Han and Z. Liu, Phys.Rev. D87 (2013) 033007, arXiv:1210.7803 [hep-ph]
     (2012)
   doi: 10.1103/PhysRevD.87.033007
@@ -3215,7 +3356,7 @@
   title: Simplified Models for LHC New Physics Searches
   year: 2011
   date: '2011-05-01'
-  authors: ''
+  authors: Daniele Alves et al
   venue: Daniele Alves et al., J.Phys. G39 (2012) 105005, arXiv:1105.2838 [hep-ph]
     (2011)
   doi: ''
@@ -3236,7 +3377,7 @@
   title: 'Colored Resonant Signals at the LHC: Largest Rate and Simplest Topology'
   year: 2010
   date: '2010-10-01'
-  authors: ''
+  authors: T. Han, I. Lewis, Z. Liu
   venue: T. Han, I. Lewis, Z. Liu, JHEP 1012 (2010) 085, arXiv:1010.4309 [hep-ph]
     (2010)
   doi: ''

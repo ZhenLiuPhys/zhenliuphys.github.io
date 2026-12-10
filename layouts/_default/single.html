@@ -1,8 +1,5 @@
 {{ define "main" }}
 <article class="container single">
-  {{ if not .IsHome }}
-    <p class="section-eyebrow">{{ .Section | default "Page" | title }}</p>
-  {{ end }}
   {{ if .Date }}<p class="small">{{ .Date.Format "Jan 02, 2006" }}</p>{{ end }}
   <h1>{{ .Title }}</h1>
   <div class="content">{{ .Content }}</div>

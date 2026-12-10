@@ -2,7 +2,9 @@
 {{ $title := replaceRE "(?i)^\\(scheduled\\)\\s*" "" $talk.title }}
 {{ $title = replaceRE "\\s*\\(link\\)\\s*" "" $title | strings.TrimSpace }}
 {{ $title = partial "strip-invited.html" $title }}
+{{ $title = replaceRE `\b([A-Za-z])\^(\s|$)` "$1′$2" $title }}
 {{ $venue := partial "strip-invited.html" ($talk.venue | default "") }}
+{{ $venue = replaceRE `^[Tt]he\s+` "" $venue }}
 {{ $host := partial "strip-invited.html" ($talk.host | default "") }}
 {{ $location := $talk.location | default "" }}
 {{ $dateLabel := $talk.date_display | default $talk.year }}

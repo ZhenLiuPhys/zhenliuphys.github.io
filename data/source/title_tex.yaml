@@ -1,0 +1,13 @@
+# Publication titles with inline TeX math ($...$), rendered at build time.
+# The CV importer strips math from titles, so these overrides live here.
+# Keys: arXiv ID, or DOI for papers without one.
+'2604.13156': '$Z$ Boson Radiative Decay $Z\to\mu^+\mu^-\gamma$ at the LHC'
+'1911.10206': 'Electroweak phase transition with spontaneous $Z_2$-breaking'
+'1709.09605': 'Would a Deeply Bound $b\bar b b\bar b$ Tetraquark Meson be Observed at the LHC?'
+'1704.08259': 'Interference in the $gg\to h\to\gamma\gamma$ On-Shell Rate and the Higgs Boson Total Width'
+'1612.09284': 'Exotic decays of the 125 GeV Higgs boson at future $e^+e^-$ colliders'
+'1608.07282': 'Challenges and opportunities for heavy scalar searches in the $t\bar t$ channel'
+'1512.06877': 'Beyond Higgs Couplings: Probing the Higgs with Angular Observables at Future $e^+e^-$ Colliders'
+'1507.01923': 'Heavy Higgs bosons and the 2 TeV $W''$ boson'
+'1506.06736': 'A $W''$ boson near 2 TeV: predictions for Run 2 of the LHC'
+'10.1142/S0217751X1644005X': 'Probing the Higgs with angular observables at future $e^+e^-$ colliders'

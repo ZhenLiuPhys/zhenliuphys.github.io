@@ -1,14 +1,10 @@
-{{ $eyebrow := .eyebrow }}
 {{ $title := .title }}
 {{ $href := .href }}
 {{ $refreshId := .refreshId }}
 {{ $refreshLabel := .refreshLabel | default "Refresh" }}
 {{ $refreshAria := .refreshAriaLabel | default $refreshLabel }}
 <header class="card-header">
-  <div>
-    {{ with $eyebrow }}<p class="section-eyebrow">{{ . }}</p>{{ end }}
-    <h2>{{ $title }}</h2>
-  </div>
+  <h2>{{ $title }}</h2>
   {{ if or $href $refreshId }}
     <div class="card-header-actions">
       {{ with $refreshId }}

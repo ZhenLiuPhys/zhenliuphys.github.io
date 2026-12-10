@@ -4,7 +4,7 @@
 <p class="subtitle">{{ $p.title }} · University of Minnesota</p>
 <p class="hero-text">
   {{ if $short }}
-    {{ $p.hero_lead }}
+    {{ $p.hero_lead | safeHTML }}
   {{ else }}
     {{ $p.research_summary }}
   {{ end }}

@@ -1,0 +1,9 @@
+{{- /* Explicit empty venue_display means "show no venue" (arXiv-only). Do not fall back to raw venue. */ -}}
+{{- $v := "" -}}
+{{- if isset . "venue_display" -}}
+  {{- $v = .venue_display | default "" -}}
+{{- else -}}
+  {{- $v = .venue | default "" -}}
+{{- end -}}
+{{- $v = replaceRE `(?i)\s*\(\s*editors?'?s?\s+suggestion\s*\)` " (Editor's Suggestion)" $v -}}
+{{- return $v -}}

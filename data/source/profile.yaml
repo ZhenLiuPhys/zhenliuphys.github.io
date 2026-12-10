@@ -5,16 +5,17 @@ email:
   - "zliuphys_umn_dot_edu"
 office_phone: "(612) 624-9079"
 address: "116 Church Street S.E., Minneapolis, MN 55455"
-hero_lead: >
-  I am an Associate Professor of Physics at the University of Minnesota specializing
-  in theoretical high-energy particle physics. My research focuses on collider
-  phenomenology at the LHC and future facilities including CEPC, FCC, and muon
-  colliders, together with scattering amplitudes and dark-sector physics. My current
-  research is actively exploring and integrating AI/ML to deepen our fundamental
-  physics research, in particular with jets in colliders and scattering amplitudes.
-  By bridging high energy theory with present and future experiments, including
-  quantum-sensing platforms, my group aims to reveal new paradigms in particle
-  physics across scales.
+hero_lead: >-
+  I am an Associate Professor of Physics at the
+  <a href="https://cse.umn.edu/physics">University of Minnesota</a>, where I joined
+  the faculty in 2020, and a 2024 Sloan Research Fellow. Before that I was a postdoc
+  at the Maryland Center for Fundamental Physics (2018–2020) and a research associate
+  in the <a href="https://theory.fnal.gov/">Fermilab theory group</a> (2015–2018),
+  after a PhD at the
+  <a href="https://www.physicsandastronomy.pitt.edu/">University of Pittsburgh</a>.
+  My group works on collider phenomenology at the LHC and future machines (CEPC, FCC,
+  and a muon collider), on scattering amplitudes, and on dark sectors that quantum
+  sensors can reach. Lately we are bringing machine learning to jets and amplitudes.
 hero_chips:
   - "Theoretical Particle Physics"
   - "Collider Phenomenology"

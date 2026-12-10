@@ -1,6 +1,5 @@
 {{ define "main" }}
 <section class="container section-header">
-  <p class="section-eyebrow">Service</p>
   <h1>{{ .Title }}</h1>
   {{ with .Content }}<div class="section-intro">{{ . }}</div>{{ end }}
 </section>
@@ -23,45 +22,45 @@
 
 {{ if $s.workshops }}
 <section class="container page-panel" id="service-workshops">
-  {{ partial "service-tile.html" (dict "eyebrow" "Organization" "title" "Program and Workshop Organizations" "items" $s.workshops) }}
+  {{ partial "service-tile.html" (dict "title" "Program and Workshop Organizations" "items" $s.workshops) }}
 </section>
 {{ end }}
 
 {{ if $s.conference_sessions }}
 <section class="container page-panel" id="service-conference-sessions">
-  {{ partial "service-tile.html" (dict "eyebrow" "Conferences" "title" "Conference and Workshop Session Organizations" "items" $s.conference_sessions) }}
+  {{ partial "service-tile.html" (dict "title" "Conference and Workshop Session Organizations" "items" $s.conference_sessions) }}
 </section>
 {{ end }}
 
 {{ if $s.committee_membership }}
 <section class="container page-panel" id="service-membership">
-  {{ partial "service-tile.html" (dict "eyebrow" "Membership" "title" "Committee and Membership" "items" $s.committee_membership) }}
+  {{ partial "service-tile.html" (dict "title" "Committee and Membership" "items" $s.committee_membership) }}
 </section>
 {{ end }}
 
 {{ if $s.university_service }}
 <section class="container page-panel" id="service-umn">
-  {{ partial "service-tile.html" (dict "eyebrow" "UMN" "title" "Departmental and University Service" "items" $s.university_service) }}
+  {{ partial "service-tile.html" (dict "title" "Departmental and University Service" "items" $s.university_service) }}
 </section>
 {{ end }}
 
 <section class="container page-panel service-split">
   <div class="service-split-col service-split-col--referee">
     {{ if $s.referee_journals }}
-      {{ partial "service-tile.html" (dict "id" "service-referee-journals" "eyebrow" "Referee" "title" "Journals Refereed (Full List)" "items" $s.referee_journals) }}
+      {{ partial "service-tile.html" (dict "id" "service-referee-journals" "title" "Journals Refereed (Full List)" "items" $s.referee_journals) }}
     {{ end }}
   </div>
   <div class="service-split-col service-split-col--stack">
     {{ if $s.editorial_referee }}
-      {{ partial "service-tile.html" (dict "id" "service-editorial" "eyebrow" "Editorial" "title" "Journal Editorial Service" "items" $s.editorial_referee) }}
+      {{ partial "service-tile.html" (dict "id" "service-editorial" "title" "Journal Editorial Service" "items" $s.editorial_referee) }}
     {{ end }}
     {{ if $s.grant_review }}
-      {{ partial "service-tile.html" (dict "id" "service-grants" "eyebrow" "Grant Review" "title" "Grant and Proposal Review" "items" $s.grant_review) }}
+      {{ partial "service-tile.html" (dict "id" "service-grants" "title" "Grant and Proposal Review" "items" $s.grant_review) }}
     {{ end }}
     {{ if $s.referee_services }}
-      {{ partial "service-tile.html" (dict "id" "service-other-reviews" "eyebrow" "Other Reviews" "title" "Other Referee Services" "items" $s.referee_services) }}
+      {{ partial "service-tile.html" (dict "id" "service-other-reviews" "title" "Other Referee Services" "items" $s.referee_services) }}
     {{ end }}
-    {{ partial "service-tile.html" (dict "id" "outreach-history" "eyebrow" "Outreach" "title" "Public Outreach" "items" (slice
+    {{ partial "service-tile.html" (dict "id" "outreach-history" "title" "Public Outreach" "items" (slice
       "Guide, Muon g-2 experiment outreach (Saturday Morning Physics), Fermilab (2016-2017)"
       "Guide, Grid Computing Center outreach, Fermilab (2016)"
       "Guide, Magic of Light outreach, University of Pittsburgh (2014)"

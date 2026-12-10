@@ -10,9 +10,9 @@
 
 <section class="container pub-page-header">
   <div class="pub-page-header-copy">
-    <p class="section-eyebrow">Publications</p>
     <h1>{{ .Title }}</h1>
     {{ with .Content }}<div class="section-intro">{{ . }}</div>{{ end }}
+    {{ partial "pub-year-strip.html" . }}
   </div>
   <aside class="pub-page-header-filters">
     <p class="pub-filter-label" id="pub-topic-filter-label">Filter by topic</p>

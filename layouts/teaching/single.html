@@ -10,14 +10,13 @@
 {{ end }}
 
 <section class="container section-header">
-  <p class="section-eyebrow">Teaching</p>
   <h1>{{ .Title }}</h1>
   {{ with .Content }}<div class="section-intro">{{ . }}</div>{{ end }}
 </section>
 
 <section class="container page-panel">
   <article class="section-block">
-    {{ partial "card-header.html" (dict "eyebrow" "University of Minnesota" "title" "Courses taught") }}
+    {{ partial "card-header.html" (dict "title" "Courses taught") }}
     {{ if gt (len $courses) 0 }}
       <div class="teaching-course-list">
         {{ range $courses }}
@@ -67,7 +66,7 @@
 
 <section class="container page-panel" id="teaching-lectures">
   <article class="section-block">
-    {{ partial "card-header.html" (dict "eyebrow" "Lectures" "title" "Summer and Winter School Lectures") }}
+    {{ partial "card-header.html" (dict "title" "Summer and Winter School Lectures") }}
     {{ if gt (len $lectureTalks) 0 }}
       {{ partial "talk-list-by-year.html" (dict "talks" $lectureTalks "grouped" false) }}
     {{ else }}

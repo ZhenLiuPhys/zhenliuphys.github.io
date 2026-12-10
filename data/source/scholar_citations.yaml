@@ -1,0 +1,25 @@
+# Public Google Scholar profile graph for Zhen Liu.
+# https://scholar.google.com/citations?user=9YgJgqAAAAAJ&hl=en
+# annual: citations received in that calendar year, read from the public profile graph.
+# The graph begins in 2011. Its bars sum to 23038; the profile total is 23235.
+source: google-scholar
+profile: https://scholar.google.com/citations?user=9YgJgqAAAAAJ&hl=en
+fetched: 2026-12-08
+total: 23235
+annual:
+  2011: 58
+  2012: 118
+  2013: 202
+  2014: 235
+  2015: 415
+  2016: 597
+  2017: 680
+  2018: 1031
+  2019: 1301
+  2020: 1715
+  2021: 1835
+  2022: 2542
+  2023: 2324
+  2024: 2747
+  2025: 3483
+  2026: 3755

@@ -1,0 +1,4 @@
+<article class="feed-item">
+  <time datetime="{{ .date }}">{{ partial "feed-date.html" (dict "date" .date) }}</time>
+  <p>{{ partial "news-text.html" . }}</p>
+</article>

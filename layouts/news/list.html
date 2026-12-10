@@ -1,6 +1,5 @@
 {{ define "main" }}
 <section class="container section-header">
-  <p class="section-eyebrow">News</p>
   <h1>{{ .Title }}</h1>
   {{ with .Content }}<div class="section-intro">{{ . }}</div>{{ end }}
 </section>
@@ -9,10 +8,7 @@
   <article class="section-block">
     <div class="feed-list">
       {{ range partial "news-sorted.html" (dict "items" (where hugo.Data.news "pinned" true)) }}
-        <article class="feed-item">
-          <time datetime="{{ .date }}">{{ partial "feed-date.html" (dict "date" .date) }}</time>
-          <p>{{ .text | safeHTML }}{{ with .url }} <a href="{{ partial "rel-internal.html" (dict "href" .) }}">→</a>{{ end }}</p>
-        </article>
+        {{ partial "news-item.html" . }}
       {{ else }}
         <p class="small">No announcements yet. Add items to <code>data/news.yaml</code>.</p>
       {{ end }}
@@ -27,10 +23,7 @@
     {{ partial "card-header.html" (dict "title" "Archive") }}
     <div class="feed-list">
       {{ range partial "news-sorted.html" (dict "items" $other) }}
-        <article class="feed-item">
-          <time datetime="{{ .date }}">{{ partial "feed-date.html" (dict "date" .date) }}</time>
-          <p>{{ .text | safeHTML }}{{ with .url }} <a href="{{ partial "rel-internal.html" (dict "href" .) }}">→</a>{{ end }}</p>
-        </article>
+        {{ partial "news-item.html" . }}
       {{ end }}
     </div>
   </article>

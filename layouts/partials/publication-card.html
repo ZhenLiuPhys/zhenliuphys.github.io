@@ -1,7 +1,7 @@
 {{ $pub := .pub }}
 {{ $selected := .selected | default (dict) }}
 {{ $title := replaceRE "\\s*\\(link\\)\\s*" "" $pub.title }}
-{{ $venueLine := $pub.venue_display | default $pub.venue }}
+{{ $venueLine := partial "pub-venue-line.html" $pub }}
 {{ $journalHref := "" }}
 {{ with $pub.doi }}
   {{ $journalHref = printf "https://doi.org/%s" . }}
@@ -11,7 +11,10 @@
   {{ end }}
 {{ end }}
 <article class="pub-card">
-  <h3 class="pub-card-title">{{ partial "format-publication-title.html" $title }}</h3>
+  <h3 class="pub-card-title">{{ partial "format-publication-title.html" (dict "title" $title "arxiv" $pub.arxiv "doi" $pub.doi) }}</h3>
+  {{ with $pub.authors }}
+    <p class="pub-card-authors">{{ . }}</p>
+  {{ end }}
   <p class="pub-card-venue">
     {{ with $pub.year }}<span class="pub-card-year">{{ . }}</span>{{ end }}
     {{ with $venueLine }}

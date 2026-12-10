@@ -133,8 +133,7 @@
   - cepc-fcc
 '1709.09605':
   tags:
-  - bsm
-  - phase-transition
+  - standard-model
   - lhc
 '1711.03978':
   tags:
@@ -197,7 +196,7 @@
   - bsm
   - dark-sector
   - forward-physics
-  - lhc
+  - beamdump
 '1903.04497':
   tags:
   - standard-model
@@ -692,6 +691,44 @@
   tags:
   - standard-model
   - muon-collider
+'2612.06401':
+  tags:
+  - bsm
+  - dark-sector
+'2610.28505':
+  tags:
+  - ai-ml
+  - bsm
+'2505.00272':
+  tags:
+  - cepc-fcc
+  - higgs
+  - bsm
+'2504.01999':
+  tags:
+  - long-lived-particles
+  - lhc
+  - bsm
+'2209.08078':
+  tags:
+  - bsm
+  - eft
+'1811.00927':
+  tags:
+  - long-lived-particles
+  - lhc
+  - bsm
+'1801.00794':
+  tags:
+  - higgs
+  - bsm
+  - phase-transition
+  - lhc
+'1610.07922':
+  tags:
+  - higgs
+  - lhc
+  - standard-model
 by_id:
   pub-l2-003-a-cool-route-to-the-higgs-boson-and-beyond-the-cool-copper-collider:
     tags:

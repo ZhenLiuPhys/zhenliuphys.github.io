@@ -13,7 +13,7 @@
     {{ $venueLine := "" }}
     {{ $journalHref := "" }}
     {{ if $pub }}
-      {{ $venueLine = $pub.venue_display | default $pub.venue }}
+      {{ $venueLine = partial "pub-venue-line.html" $pub }}
       {{ with $pub.doi }}
         {{ $journalHref = printf "https://doi.org/%s" . }}
       {{ else }}
@@ -47,9 +47,9 @@
         <div class="feed-item-title-row">
           <p class="feed-item-title">
             {{ with $entry.arxiv }}
-              <a href="https://arxiv.org/abs/{{ . }}" target="_blank" rel="noopener">{{ partial "format-publication-title.html" $title }}</a>
+              <a href="https://arxiv.org/abs/{{ . }}" target="_blank" rel="noopener">{{ partial "format-publication-title.html" (dict "title" $title "arxiv" $entry.arxiv) }}</a>
             {{ else }}
-              {{ partial "format-publication-title.html" $title }}
+              {{ partial "format-publication-title.html" (dict "title" $title "arxiv" $entry.arxiv) }}
             {{ end }}
           </p>
           <button type="button" class="pub-figure-toggle" data-pub-figure-toggle aria-expanded="false" aria-controls="{{ $figId }}">Show figure</button>
@@ -73,9 +73,9 @@
         {{ else }}
         <p class="feed-item-title">
           {{ with $entry.arxiv }}
-            <a href="https://arxiv.org/abs/{{ . }}" target="_blank" rel="noopener">{{ partial "format-publication-title.html" $title }}</a>
+            <a href="https://arxiv.org/abs/{{ . }}" target="_blank" rel="noopener">{{ partial "format-publication-title.html" (dict "title" $title "arxiv" $entry.arxiv) }}</a>
           {{ else }}
-            {{ partial "format-publication-title.html" $title }}
+            {{ partial "format-publication-title.html" (dict "title" $title "arxiv" $entry.arxiv) }}
           {{ end }}
         </p>
         {{ end }}

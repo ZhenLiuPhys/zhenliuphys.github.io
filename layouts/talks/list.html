@@ -10,7 +10,6 @@
 {{ end }}
 
 <section class="container section-header">
-  <p class="section-eyebrow">Talks</p>
   <h1>{{ .Title }}</h1>
   {{ with .Content }}<div class="section-intro">{{ . }}</div>{{ end }}
   <p class="section-intro"><a href="#talks-selected">Jump to selected talks</a> · <a href="#talks-full-list">Full talk list</a> ({{ len $allTalks }} entries from CV import).</p>
@@ -35,8 +34,8 @@
     <button type="button" class="talk-filter-btn is-active" data-talk-filter-btn data-talk-filter-value="all" aria-selected="true">All</button>
     <button type="button" class="talk-filter-btn" data-talk-filter-btn data-talk-filter-value="seminar" aria-selected="false">Seminars</button>
     <button type="button" class="talk-filter-btn" data-talk-filter-btn data-talk-filter-value="plenary" aria-selected="false">Plenary talks</button>
-    <button type="button" class="talk-filter-btn" data-talk-filter-btn data-talk-filter-value="workshop" aria-selected="false">Workshop talks</button>
-    <button type="button" class="talk-filter-btn" data-talk-filter-btn data-talk-filter-value="scheduled" aria-selected="false">Scheduled talks</button>
+    <button type="button" class="talk-filter-btn" data-talk-filter-btn data-talk-filter-value="workshop" aria-selected="false">Workshop</button>
+    <button type="button" class="talk-filter-btn" data-talk-filter-btn data-talk-filter-value="scheduled" aria-selected="false">Scheduled</button>
     <button type="button" class="talk-filter-btn" data-talk-filter-btn data-talk-filter-value="lecture" aria-selected="false">Lectures</button>
     <button type="button" class="talk-filter-btn" data-talk-filter-btn data-talk-filter-value="colloquium" aria-selected="false">Colloquium</button>
   </div>
@@ -64,7 +63,7 @@
     {{ end }}
     {{ $selectedResolved = sort $selectedResolved "sortDate" "desc" }}
     <article class="section-block talk-selected-block" id="talks-selected">
-      {{ partial "card-header.html" (dict "eyebrow" "Featured" "title" "Selected talks") }}
+      {{ partial "card-header.html" (dict "title" "Selected talks") }}
       <p class="small">A curated sample spanning distinct research topics—from collider phenomenology and dark-sector physics to formal methods and emerging applications. Included in category filters below.</p>
       <div class="talk-list">
         {{ range $selectedResolved }}
@@ -97,7 +96,7 @@
     {{ end }}
 
     <article class="section-block talk-list-main" id="talks-full-list">
-      {{ partial "card-header.html" (dict "eyebrow" "Bibliography" "title" "Full talk list") }}
+      {{ partial "card-header.html" (dict "title" "Full talk list") }}
       <p class="small">All talks ({{ len $allTalks }} entries): seminars, colloquia, conference talks, and school lectures from CV import.</p>
       {{ partial "talk-list-by-year.html" (dict "talks" $allTalks "selectedIds" $selectedTalkIds) }}
     </article>

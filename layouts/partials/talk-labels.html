@@ -5,14 +5,14 @@
 {{ else if eq $category "seminar" }}
   {{ $labels = $labels | append "Seminars" }}
 {{ else if eq $category "workshop" }}
-  {{ $labels = $labels | append "Workshop talks" }}
+  {{ $labels = $labels | append "Workshop" }}
 {{ else if eq $category "lecture" }}
   {{ $labels = $labels | append "Lectures" }}
 {{ else if eq $category "colloquium" }}
   {{ $labels = $labels | append "Colloquium" }}
 {{ end }}
 {{ if .scheduled }}
-  {{ $labels = $labels | append "Scheduled talks" }}
+  {{ $labels = $labels | append "Scheduled" }}
 {{ end }}
 {{ if .selected }}
   {{ $labels = $labels | append "Selected talk" }}

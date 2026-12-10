@@ -40,6 +40,13 @@ h1, h2, h3, h4 {
   letter-spacing: -0.025em;
 }
 
+math {
+  font-family: "STIX Two Math", "Cambria Math", "Latin Modern Math", math, serif;
+  font-size: 1.05em;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+
 a {
   color: var(--accent);
   text-decoration: none;
@@ -232,19 +239,9 @@ summary:focus-visible {
 
 .page { padding: 0 0 3.5rem; }
 
-.section-eyebrow {
-  margin: 0 0 0.3rem;
-  font-family: var(--font-heading);
-  font-size: 0.7rem;
-  font-weight: 700;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: var(--muted);
-}
-
 .card-header {
   display: flex;
-  align-items: flex-end;
+  align-items: center;
   justify-content: space-between;
   gap: 1rem;
   margin-bottom: 1rem;
@@ -313,6 +310,9 @@ summary:focus-visible {
     linear-gradient(180deg, var(--bg-elevated) 0%, transparent 100%);
   border-bottom: 1px solid var(--border);
   margin-bottom: 0.5rem;
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
 }
 
 .hero-landing-inner {
@@ -363,8 +363,7 @@ summary:focus-visible {
   gap: 0.4rem;
 }
 
-.hero-cta .btn,
-.hero-section-links .btn {
+.hero-cta .btn {
   font-size: 0.76rem;
   padding: 0.45rem 0.86rem;
 }
@@ -397,13 +396,6 @@ summary:focus-visible {
   user-select: none;
 }
 
-.hero-section-links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.4rem;
-  margin: 0;
-}
-
 .btn {
   display: inline-flex;
   align-items: center;
@@ -414,10 +406,10 @@ summary:focus-visible {
   border-radius: 999px;
   text-decoration: none;
   border: 1px solid transparent;
-  transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
+  transition: box-shadow 0.15s ease, background 0.15s ease;
 }
 
-.btn:hover { transform: translateY(-1px); text-decoration: none; }
+.btn:hover { text-decoration: none; }
 
 .btn-primary {
   background: var(--accent);
@@ -474,10 +466,8 @@ summary:focus-visible {
 .chip-row-label {
   width: 100%;
   font-family: var(--font-heading);
-  font-size: 0.72rem;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  font-size: 0.82rem;
+  font-weight: 600;
   color: var(--muted);
   margin-bottom: 0.1rem;
 }
@@ -500,6 +490,7 @@ summary:focus-visible {
 
 .hero-portrait img {
   width: 100%;
+  height: auto;
   aspect-ratio: 4 / 5;
   object-fit: cover;
   object-position: 58% top;
@@ -518,6 +509,23 @@ summary:focus-visible {
 
 .hero-aside {
   align-self: start;
+  position: relative;
+}
+
+.hero-landing--band .hero-aside::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 860px;
+  height: 860px;
+  transform: translate(-50%, -50%);
+  background: url("/images/hero-event.svg") center / contain no-repeat;
+  -webkit-mask-image: radial-gradient(circle at center, #000 30%, transparent 68%);
+  mask-image: radial-gradient(circle at center, #000 30%, transparent 68%);
+  opacity: 0.2;
+  z-index: -1;
+  pointer-events: none;
 }
 
 /* —— Highlight publications —— */
@@ -553,12 +561,11 @@ summary:focus-visible {
   display: flex;
   flex-direction: column;
   gap: 0.35rem;
-  transition: box-shadow 0.2s ease, transform 0.2s ease, border-color 0.2s ease;
+  transition: box-shadow 0.2s ease, border-color 0.2s ease;
 }
 
 .pub-card:hover {
   box-shadow: var(--shadow-hover);
-  transform: translateY(-2px);
   border-color: rgba(19, 41, 75, 0.15);
 }
 
@@ -568,6 +575,13 @@ summary:focus-visible {
   font-weight: 700;
   line-height: 1.35;
   color: var(--fg);
+}
+
+.pub-card-authors {
+  margin: 0.2rem 0 0;
+  font-size: 0.82rem;
+  color: var(--text);
+  line-height: 1.4;
 }
 
 .pub-card-year {
@@ -609,10 +623,8 @@ summary:focus-visible {
 
 .pub-card-tag {
   font-family: var(--font-heading);
-  font-size: 0.68rem;
-  font-weight: 700;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
+  font-size: 0.74rem;
+  font-weight: 600;
   color: var(--muted);
   background: var(--bg);
   border: 1px solid var(--border);
@@ -630,10 +642,8 @@ summary:focus-visible {
 
 .link-badge {
   font-family: var(--font-heading);
-  font-size: 0.72rem;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.04em;
+  font-size: 0.78rem;
+  font-weight: 600;
   padding: 0.22rem 0.55rem;
   border-radius: 6px;
   background: var(--accent-soft);
@@ -870,6 +880,20 @@ details.pub-year-group[hidden] {
   line-height: 1.45;
 }
 
+.feed-item a.feed-sentence {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: rgba(19, 41, 75, 0.2);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+  transition: color 0.15s ease, text-decoration-color 0.15s ease;
+}
+
+.feed-item a.feed-sentence:hover {
+  color: var(--accent);
+  text-decoration-color: currentColor;
+}
+
 .feed-list--pub-showcase .feed-item--pub {
   grid-template-columns: 4.5rem minmax(0, 1fr);
   align-items: start;
@@ -1006,6 +1030,13 @@ details.pub-year-group[hidden] {
   font-size: 0.98rem;
   font-weight: 700;
   line-height: 1.35;
+}
+
+.pub-row-authors {
+  margin: 0 0 0.25rem;
+  font-size: 0.88rem;
+  color: var(--text);
+  line-height: 1.4;
 }
 
 .talk-row-meta {
@@ -1270,13 +1301,34 @@ details.pub-year-group[hidden] {
   max-width: var(--prose-max);
 }
 
+.pub-year-strip {
+  margin: 0.85rem 0 0;
+}
+
+.pub-year-strip svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  font-family: var(--font-heading);
+}
+
+.pub-year-strip figcaption {
+  margin: 0.35rem 0 0;
+  max-width: 40rem;
+  color: var(--muted);
+  font-size: 0.75rem;
+  line-height: 1.4;
+}
+
+.pub-year-strip g.year:hover rect {
+  opacity: 0.72;
+}
+
 .pub-page-header-filters .pub-filter-label {
   margin: 0 0 0.55rem;
   font-family: var(--font-heading);
-  font-size: 0.72rem;
+  font-size: 0.82rem;
   font-weight: 600;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
   color: var(--muted);
 }
 
@@ -1624,10 +1676,8 @@ body.gallery-lightbox-open {
 
 .gallery-chip {
   font-family: var(--font-heading);
-  font-size: 0.68rem;
-  font-weight: 700;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
+  font-size: 0.74rem;
+  font-weight: 600;
   color: var(--muted);
   background: var(--bg);
   border: 1px solid var(--border);
@@ -1700,11 +1750,9 @@ body.gallery-lightbox-open {
 
 .footer-label {
   font-family: var(--font-heading);
-  font-size: 0.72rem;
+  font-size: 0.86rem;
   font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--muted);
+  color: var(--fg);
   margin: 0 0 0.6rem;
 }
 
@@ -1897,22 +1945,19 @@ body.gallery-lightbox-open {
   box-shadow: var(--shadow-sm);
   text-decoration: none;
   color: inherit;
-  transition: box-shadow 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+  transition: box-shadow 0.2s ease, border-color 0.2s ease;
 }
 
 .audience-card:hover {
   box-shadow: var(--shadow-hover);
-  transform: translateY(-2px);
   border-color: rgba(19, 41, 75, 0.2);
   text-decoration: none;
 }
 
 .audience-label {
   font-family: var(--font-heading);
-  font-size: 0.72rem;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  font-size: 0.82rem;
+  font-weight: 600;
   color: var(--accent);
 }
 
@@ -2011,10 +2056,8 @@ body.gallery-lightbox-open {
 .mentoring-subsection-title {
   margin: 0 0 0.55rem;
   font-family: var(--font-heading);
-  font-size: 0.78rem;
-  font-weight: 700;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
+  font-size: 0.86rem;
+  font-weight: 600;
   color: var(--muted);
 }
 
@@ -2062,10 +2105,7 @@ body.gallery-lightbox-open {
 
 .mentoring-core-label {
   font-family: var(--font-heading);
-  font-size: 0.72rem;
-  font-weight: 700;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
+  font-weight: 600;
   color: var(--fg);
 }
 
@@ -2108,14 +2148,13 @@ body.gallery-lightbox-open {
   padding: 0.34rem 0.72rem;
   box-shadow: var(--shadow-sm);
   text-decoration: none;
-  transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+  transition: box-shadow 0.18s ease, border-color 0.18s ease;
 }
 
 .service-jump-btn:hover {
   text-decoration: none;
   border-color: rgba(19, 41, 75, 0.25);
   box-shadow: var(--shadow-hover);
-  transform: translateY(-1px);
 }
 
 .service-tile .card-header {
@@ -2162,10 +2201,8 @@ body.gallery-lightbox-open {
 .theme-paper-label {
   margin: 0.75rem 0 0.35rem !important;
   font-family: var(--font-heading);
-  font-size: 0.72rem;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  font-size: 0.82rem;
+  font-weight: 600;
   color: var(--muted) !important;
 }
 
@@ -2195,8 +2232,6 @@ body.gallery-lightbox-open {
     animation-duration: 0.01ms !important;
     transition-duration: 0.01ms !important;
   }
-  .pub-card:hover,
-  .btn:hover { transform: none; }
 }
 
 /* —— Responsive —— */
@@ -2212,9 +2247,13 @@ body.gallery-lightbox-open {
 
   .hero-aside {
     order: -1;
-    max-width: 300px;
-    margin: 0 auto;
+    max-width: 160px;
+    margin: 0;
     width: 100%;
+  }
+
+  .hero-landing--band .hero-aside::before {
+    display: none;
   }
 
   .hero-portrait {
@@ -2392,10 +2431,8 @@ body.nav-open { overflow: hidden; }
 
 .teaching-term-chip {
   font-family: var(--font-heading);
-  font-size: 0.68rem;
-  font-weight: 700;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
+  font-size: 0.74rem;
+  font-weight: 600;
   color: var(--muted);
   background: var(--bg);
   border: 1px solid var(--border);

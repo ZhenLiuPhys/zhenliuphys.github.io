@@ -25,7 +25,8 @@ fi
 "$PY" scripts/sync_material_media.py
 "$PY" scripts/sync_featured_publications.py
 "$PY" scripts/sync_publication_tags.py
-"$PY" scripts/clean_bibliography_data.py
+"$PY" scripts/clean_bibliography_data.py --skip-talks
 "$PY" scripts/sync_random_gallery_from_folders.py
+"$PY" scripts/build_pub_year_strip.py
 
 echo "Site prep complete (Material images, gallery YAML, featured pubs, bibliography cleanup)."

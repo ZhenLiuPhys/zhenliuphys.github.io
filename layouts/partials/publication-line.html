@@ -1,6 +1,6 @@
 {{ $pub := .pub }}
 {{ $title := replaceRE "\\s*\\(link\\)\\s*" "" $pub.title }}
-{{ $venueLine := $pub.venue_display | default $pub.venue }}
+{{ $venueLine := partial "pub-venue-line.html" $pub }}
 {{ $journalHref := "" }}
 {{ with $pub.doi }}
   {{ $journalHref = printf "https://doi.org/%s" . }}
@@ -27,7 +27,10 @@
 {{ $searchText := printf "%s %s %s %s %s %s %v %s %s %s" $title $pub.venue $pub.venue_display $pub.authors $pub.arxiv $pub.doi $pub.year $pub.status $pub.journal (delimit $tagLabelList " ") }}
 <article class="pub-row" data-search-text="{{ $searchText | lower | htmlEscape }}" data-pub-year="{{ $pub.year }}" data-pub-section="{{ $pub.section }}" data-pub-tags="{{ delimit $tagList " " }}">
   <div class="pub-row-main">
-    <h3 class="pub-row-title">{{ partial "format-publication-title.html" $title }}</h3>
+    <h3 class="pub-row-title">{{ partial "format-publication-title.html" (dict "title" $title "arxiv" $pub.arxiv "doi" $pub.doi) }}</h3>
+    {{ with $pub.authors }}
+      <p class="pub-row-authors">{{ . }}</p>
+    {{ end }}
     <p class="pub-row-meta">
       <span class="row-meta-primary">
         {{ with $pub.year }}<span class="pub-year">{{ . }}</span>{{ end }}

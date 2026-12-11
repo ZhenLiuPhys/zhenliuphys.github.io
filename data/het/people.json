@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-11",
   "people": [
     {
       "slug": "keith-olive",
@@ -461,6 +461,27 @@
       "atMinnesota": true,
       "profile": "https://inspirehep.net/authors/1696923",
       "title": "Postdoctoral Researcher",
+      "current": true,
+      "appointmentStatus": "current",
+      "episodes": [
+        {
+          "role": "Postdoc",
+          "start": 2026,
+          "end": null,
+          "ongoing": true
+        }
+      ]
+    },
+    {
+      "slug": "amey-gaikwad",
+      "name": "Amey Gaikwad",
+      "role": "Postdoc",
+      "period": "2026–present",
+      "start": 2026,
+      "end": null,
+      "atMinnesota": true,
+      "profile": "https://cse.umn.edu/physics/amey-gaikwad",
+      "title": "Simons Postdoctoral Research Fellow",
       "current": true,
       "appointmentStatus": "current",
       "episodes": [

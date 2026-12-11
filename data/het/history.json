@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-11",
   "firstYear": 1985,
   "lastYear": 2026,
   "maxCount": 14,
@@ -1586,7 +1586,7 @@
       "year": 2026,
       "faculty": 6,
       "facultyMax": 8,
-      "postdocs": 2,
+      "postdocs": 3,
       "students": 7,
       "estimatedPostdocs": 0,
       "estimatedStudents": 0,
@@ -1603,7 +1603,8 @@
         ],
         "postdocs": [
           "erwin-tanin",
-          "motoo-suzuki"
+          "motoo-suzuki",
+          "amey-gaikwad"
         ],
         "students": [
           "zong-en-chen",

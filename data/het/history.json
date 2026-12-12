@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "firstYear": 1985,
   "lastYear": 2026,
   "maxCount": 14,
@@ -398,7 +398,7 @@
       "year": 1995,
       "faculty": 8,
       "facultyMax": 10,
-      "postdocs": 6,
+      "postdocs": 5,
       "students": 8,
       "estimatedPostdocs": 0,
       "estimatedStudents": 8,
@@ -416,7 +416,6 @@
           "hiroshi-suura"
         ],
         "postdocs": [
-          "sangyong-jeon",
           "alexander-kovner",
           "heribert-weigert",
           "leszek-roszkowski",
@@ -439,7 +438,7 @@
       "year": 1996,
       "faculty": 8,
       "facultyMax": 10,
-      "postdocs": 4,
+      "postdocs": 3,
       "students": 6,
       "estimatedPostdocs": 0,
       "estimatedStudents": 6,
@@ -458,7 +457,6 @@
         ],
         "postdocs": [
           "junji-hisano",
-          "sangyong-jeon",
           "alexander-kovner",
           "toby-falk"
         ],
@@ -476,7 +474,7 @@
       "year": 1997,
       "faculty": 8,
       "facultyMax": 9,
-      "postdocs": 2,
+      "postdocs": 1,
       "students": 6,
       "estimatedPostdocs": 0,
       "estimatedStudents": 6,
@@ -493,8 +491,7 @@
           "mikhail-voloshin"
         ],
         "postdocs": [
-          "brian-d-fields",
-          "sangyong-jeon"
+          "brian-d-fields"
         ],
         "students": [
           "hassib-amini",

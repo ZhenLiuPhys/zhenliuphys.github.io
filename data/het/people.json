@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "people": [
     {
       "slug": "keith-olive",
@@ -303,14 +303,19 @@
       "profile": "https://phys.washington.edu/people/larry-mclerran",
       "careers": [
         {
-          "label": "Brookhaven appointment",
-          "position": "Senior Scientist, Brookhaven National Laboratory (joined 1999)",
-          "source": "https://www.bnl.gov/newsroom/news.php?a=25243"
+          "label": "Brookhaven appointments",
+          "position": "Senior Scientist and Nuclear Theory Group Leader, Brookhaven National Laboratory (1999–2004); Senior Scientist and Theory Group Leader, RIKEN BNL Research Center (2003–2016)",
+          "asOf": "December 2026"
+        },
+        {
+          "label": "University of Washington appointments",
+          "position": "Director, Institute for Nuclear Theory (2016–2022); Professor of Physics and INT Senior Fellow (2016–2024)",
+          "asOf": "December 2026"
         },
         {
           "label": "Current position",
-          "position": "Professor Emeritus, University of Washington",
-          "source": "https://phys.washington.edu/people/larry-mclerran"
+          "position": "Professor and Senior Fellow Emeritus, University of Washington (2024–present)",
+          "asOf": "December 2026"
         }
       ],
       "current": false,
@@ -323,7 +328,7 @@
           "ongoing": false
         }
       ],
-      "periodNote": "Appointment dates differ between institutional records."
+      "title": "Professor; TPI member (1989–2000), Director (1989–1992), Acting Associate Director (1988–1989)"
     },
     {
       "slug": "arkady-vainshtein",
@@ -1917,38 +1922,6 @@
       ]
     },
     {
-      "slug": "sangyong-jeon",
-      "name": "Sangyong Jeon",
-      "role": "Postdoc",
-      "period": "1995–1998",
-      "start": 1995,
-      "end": 1998,
-      "atMinnesota": false,
-      "profile": "https://inspirehep.net/authors/1004376",
-      "careers": [
-        {
-          "label": "First position after UMN",
-          "position": "Postdoctoral researcher, Lawrence Berkeley National Laboratory",
-          "source": "https://inspirehep.net/authors/1004376"
-        },
-        {
-          "label": "Current position",
-          "position": "Professor and Macdonald Chair, McGill University",
-          "source": "https://www.physics.mcgill.ca/people/faculty-a.html"
-        }
-      ],
-      "current": false,
-      "appointmentStatus": "former",
-      "episodes": [
-        {
-          "role": "Postdoc",
-          "start": 1995,
-          "end": 1998,
-          "ongoing": false
-        }
-      ]
-    },
-    {
       "slug": "alexander-kovner",
       "name": "Alexander Kovner",
       "role": "Postdoc",
@@ -2459,8 +2432,9 @@
         },
         {
           "label": "Current position",
-          "position": "Professor, University of Missouri–St. Louis",
-          "source": "https://www.umsl.edu/mpas/directory/flores-ricardo.html"
+          "position": "Professor Emeritus, University of Missouri–St. Louis",
+          "source": "https://www.umsl.edu/mpas/directory/flores-ricardo.html",
+          "asOf": "December 2026"
         }
       ],
       "current": false,

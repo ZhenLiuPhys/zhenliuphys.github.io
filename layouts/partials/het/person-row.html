@@ -1,5 +1,5 @@
 {{ $p := .person }}
-{{ $photos := dict "Keith Olive" "olive" "Mikhail Shifman" "shifman" "Tony Gherghetta" "gherghetta" "Maxim Pospelov" "pospelov" "Serge Rudaz" "rudaz" "Arkady Vainshtein" "vainshtein" "Thomas F. (Tom) Walsh" "walsh" "Zhen Liu" "liu" }}
+{{ $photos := dict "Keith Olive" "olive" "Mikhail Shifman" "shifman" "Tony Gherghetta" "gherghetta" "Maxim Pospelov" "pospelov" "Serge Rudaz" "rudaz" "Arkady Vainshtein" "vainshtein" "Thomas F. (Tom) Walsh" "walsh" "Zhen Liu" "liu" "Larry McLerran" "mclerran" }}
 {{ $photo := printf "het/images/faculty-%s.jpg" (index $photos $p.name | default "none") }}
 {{ $hasPhoto := fileExists (printf "static/%s" $photo) }}
 <details class="directory-row" id="{{ $p.slug }}" data-name="{{ $p.name }}" data-role="{{ $p.role }}" data-episodes="{{ $p.episodes | jsonify }}" data-start="{{ $p.start }}" data-end="{{ $p.end }}" data-current="{{ $p.current }}" data-status="{{ $p.appointmentStatus }}">

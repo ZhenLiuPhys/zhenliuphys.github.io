@@ -33,7 +33,8 @@
     const row = data.find(r => r.year === Number(nextYear));
     if (!row || !geometry) return;
     year = row.year; slider.value = String(year); yearLabel.textContent = String(year);
-    const faculty = row.year === last ? `${row.faculty} + ${row.facultyMax - row.faculty} emeritus faculty` : row.facultyMax > row.faculty ? `${row.faculty}–${row.facultyMax}` : String(row.faculty);
+    const emeritus = (row.facultyMax ?? row.faculty) - row.faculty;
+    const faculty = `${row.faculty} + ${emeritus} emeritus faculty${row.year !== last && emeritus > 0 ? " (historical split provisional)" : ""}`;
     const text = `Faculty ${faculty} · Postdocs ${row.postdocs} · PhD students ${row.students} · AY ${year}–${String(year + 1).slice(-2)}`;
     if (readout.textContent !== text) readout.textContent = text;
     slider.setAttribute('aria-valuetext', `${year}. ${text}`);

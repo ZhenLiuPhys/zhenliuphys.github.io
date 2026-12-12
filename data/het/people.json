@@ -10,7 +10,7 @@
       "end": null,
       "atMinnesota": true,
       "profile": "https://cse.umn.edu/physics/keith-olive",
-      "title": "Distinguished McKnight University Professor",
+      "title": "Distinguished McKnight University Professor (since 1998) and Gloria Becker Lubkin Chair in Theoretical Physics (since 2020)",
       "current": true,
       "appointmentStatus": "current",
       "episodes": [
@@ -31,7 +31,7 @@
       "end": null,
       "atMinnesota": true,
       "profile": "https://cse.umn.edu/physics/mikhail-shifman",
-      "title": "Regents Professor",
+      "title": "Regents Professor (since 2024) and Ida Cohen Fine Chair in Theoretical Physics (since 2005)",
       "current": true,
       "appointmentStatus": "current",
       "episodes": [
@@ -72,10 +72,16 @@
           "label": "Between UMN appointments",
           "position": "Professor and ARC Federation Fellow, University of Melbourne (2008–2013)",
           "source": "https://cse.umn.edu/college/news/umn-college-science-and-engineering-welcomes-23-new-faculty"
+        },
+        {
+          "label": "Selected fellowships",
+          "position": "APS Fellow (2015), Simons Fellow in Theoretical Physics (2019), and AAAS Fellow (2020)",
+          "source": "https://cse.umn.edu/physics/tony-gherghetta"
         }
       ],
       "current": true,
-      "appointmentStatus": "current"
+      "appointmentStatus": "current",
+      "periodNote": "Joined Minnesota as Assistant Professor in 2002, became Associate Professor in 2006, and returned as Professor in 2013."
     },
     {
       "slug": "maxim-pospelov",
@@ -86,7 +92,7 @@
       "end": null,
       "atMinnesota": true,
       "profile": "https://cse.umn.edu/ftpi/maxim-pospelov",
-      "title": "Professor",
+      "title": "Professor and A.S. Fine Chair in Theoretical Physics (chair announced in 2026)",
       "episodes": [
         {
           "role": "Faculty",
@@ -339,7 +345,7 @@
       "end": 2018,
       "atMinnesota": true,
       "profile": "https://cse.umn.edu/ftpi/arkady-vainshtein",
-      "title": "Professor Emeritus",
+      "title": "Professor Emeritus. Held the Gloria Becker Lubkin Chair in Theoretical Physics from 1990 to 2018.",
       "episodes": [
         {
           "role": "Faculty",
@@ -383,7 +389,8 @@
           "end": 2020,
           "ongoing": false
         }
-      ]
+      ],
+      "title": "Held the Gloria Lubkin Chair in Theoretical Physics."
     },
     {
       "slug": "marco-peloso",

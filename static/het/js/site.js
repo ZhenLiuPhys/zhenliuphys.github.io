@@ -58,7 +58,7 @@ if (legacy) {
     const url = new URL(location.href);
     search.value = url.searchParams.get('q') || '';
     const requestedRole = url.searchParams.get('role') || '';
-    role.value = ['', 'Faculty', 'Postdoc', 'Student', 'Visitor'].includes(requestedRole) ? requestedRole : '';
+    role.value = ['', 'Faculty', 'Postdoc', 'Student', 'Visitor', 'Graduate researcher', 'Undergraduate researcher', 'Master’s student'].includes(requestedRole) ? requestedRole : '';
     period = HETPeriods.rangeFor(url.searchParams.get('decade') || '', historyData.firstYear, historyData.lastYear).value;
     applyFilters(false);
     if (url.searchParams.has('view') || (url.searchParams.get('decade') || '') !== period) {

@@ -2679,7 +2679,7 @@
       "end": null,
       "atMinnesota": true,
       "profile": "https://inspirehep.net/authors/2920608",
-      "title": "Graduate student",
+      "title": "Graduate student; Research with Zhen Liu: Apr 2023-Oct 2023",
       "current": true,
       "appointmentStatus": "current",
       "episodes": [
@@ -4820,6 +4820,380 @@
       ],
       "periodNote": "Graduate entry year estimated no earlier than the documented BS in 1961; PhD 1964.",
       "periodSource": "https://ahro.slac.stanford.edu/resources/slac-history/faculty-and-staff-biographies/stan-brodsky"
+    },
+    {
+      "slug": "abhinaya-sinha",
+      "name": "Abhinaya Sinha",
+      "role": "Graduate researcher",
+      "period": "May 2025–Aug 2025",
+      "start": 2025,
+      "end": 2025,
+      "atMinnesota": false,
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Graduate researcher",
+          "start": 2025,
+          "end": 2025,
+          "ongoing": false
+        }
+      ],
+      "title": "Graduate researcher with Zhen Liu",
+      "periodNote": "Institution during research: University of Minnesota.",
+      "careers": []
+    },
+    {
+      "slug": "haoran-cui",
+      "name": "Haoran Cui",
+      "role": "Graduate researcher",
+      "period": "Feb 2024–Oct 2024",
+      "start": 2024,
+      "end": 2024,
+      "atMinnesota": false,
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Graduate researcher",
+          "start": 2024,
+          "end": 2024,
+          "ongoing": false
+        }
+      ],
+      "title": "Graduate researcher with Zhen Liu",
+      "periodNote": "Institution during research: University of Minnesota.",
+      "careers": []
+    },
+    {
+      "slug": "abay-zhakenuly",
+      "name": "Abay Zhakenuly",
+      "role": "Graduate researcher",
+      "period": "May 2024–Aug 2024",
+      "start": 2024,
+      "end": 2024,
+      "atMinnesota": false,
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Graduate researcher",
+          "start": 2024,
+          "end": 2024,
+          "ongoing": false
+        }
+      ],
+      "title": "Graduate researcher with Zhen Liu",
+      "periodNote": "Institution during research: University of Minnesota.",
+      "careers": []
+    },
+    {
+      "slug": "colin-weber",
+      "name": "Colin Weber",
+      "role": "Graduate researcher",
+      "period": "Apr 2022–Sept 2022",
+      "start": 2022,
+      "end": 2022,
+      "atMinnesota": false,
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Graduate researcher",
+          "start": 2022,
+          "end": 2022,
+          "ongoing": false
+        }
+      ],
+      "title": "Graduate researcher with Zhen Liu",
+      "periodNote": "Institution during research: University of Minnesota.",
+      "careers": []
+    },
+    {
+      "slug": "ibrahim-atilla",
+      "name": "Ibrahim Atilla",
+      "role": "Graduate researcher",
+      "period": "May 2021–Nov 2021",
+      "start": 2021,
+      "end": 2021,
+      "atMinnesota": false,
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Graduate researcher",
+          "start": 2021,
+          "end": 2021,
+          "ongoing": false
+        }
+      ],
+      "title": "Graduate researcher with Zhen Liu",
+      "periodNote": "Institution during research: University of Minnesota.",
+      "careers": []
+    },
+    {
+      "slug": "yaren-aksel",
+      "name": "Yaren Aksel",
+      "role": "Graduate researcher",
+      "period": "May 2021–Sept 2021",
+      "start": 2021,
+      "end": 2021,
+      "atMinnesota": false,
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Graduate researcher",
+          "start": 2021,
+          "end": 2021,
+          "ongoing": false
+        }
+      ],
+      "title": "Graduate researcher with Zhen Liu",
+      "periodNote": "Institution during research: University of Minnesota.",
+      "careers": []
+    },
+    {
+      "slug": "onuray-sancar",
+      "name": "Onuray Sancar",
+      "role": "Graduate researcher",
+      "period": "May 2021–Sept 2021",
+      "start": 2021,
+      "end": 2021,
+      "atMinnesota": false,
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Graduate researcher",
+          "start": 2021,
+          "end": 2021,
+          "ongoing": false
+        }
+      ],
+      "title": "Graduate researcher with Zhen Liu",
+      "periodNote": "Institution during research: University of Minnesota.",
+      "careers": []
+    },
+    {
+      "slug": "saif-ullah-baig",
+      "name": "Saif Ullah Baig",
+      "role": "Graduate researcher",
+      "period": "May 2021–Sept 2021",
+      "start": 2021,
+      "end": 2021,
+      "atMinnesota": false,
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Graduate researcher",
+          "start": 2021,
+          "end": 2021,
+          "ongoing": false
+        }
+      ],
+      "title": "Graduate researcher with Zhen Liu",
+      "periodNote": "Institution during research: University of Minnesota.",
+      "careers": []
+    },
+    {
+      "slug": "nick-mazzoni",
+      "name": "Nick Mazzoni",
+      "role": "Undergraduate researcher",
+      "period": "Jun 2025–Aug 2025",
+      "start": 2025,
+      "end": 2025,
+      "atMinnesota": false,
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Undergraduate researcher",
+          "start": 2025,
+          "end": 2025,
+          "ongoing": false
+        }
+      ],
+      "title": "Undergraduate researcher with Zhen Liu · NSF REU",
+      "periodNote": "Institution during research: UMass Amherst.",
+      "careers": []
+    },
+    {
+      "slug": "edward-morell",
+      "name": "Edward Morell",
+      "role": "Undergraduate researcher",
+      "period": "Jun 2024–Aug 2024",
+      "start": 2024,
+      "end": 2024,
+      "atMinnesota": false,
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Undergraduate researcher",
+          "start": 2024,
+          "end": 2024,
+          "ongoing": false
+        }
+      ],
+      "title": "Undergraduate researcher with Zhen Liu · NSF REU",
+      "periodNote": "Institution during research: Florida International University.",
+      "careers": []
+    },
+    {
+      "slug": "yiheng-jiang",
+      "name": "Yiheng Jiang",
+      "role": "Undergraduate researcher",
+      "period": "May 2024–Sept 2024",
+      "start": 2024,
+      "end": 2024,
+      "atMinnesota": false,
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Undergraduate researcher",
+          "start": 2024,
+          "end": 2024,
+          "ongoing": false
+        }
+      ],
+      "title": "Undergraduate researcher with Zhen Liu",
+      "periodNote": "Institution during research: Zhejiang University.",
+      "careers": []
+    },
+    {
+      "slug": "collin-wade-hernandez",
+      "name": "Collin (Wade) Hernandez",
+      "role": "Undergraduate researcher",
+      "period": "Jun 2023–Aug 2023",
+      "start": 2023,
+      "end": 2023,
+      "atMinnesota": false,
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Undergraduate researcher",
+          "start": 2023,
+          "end": 2023,
+          "ongoing": false
+        }
+      ],
+      "title": "Undergraduate researcher with Zhen Liu · NSF REU",
+      "periodNote": "Institution during research: Appalachian State University.",
+      "careers": []
+    },
+    {
+      "slug": "yifan-fei",
+      "name": "Yifan Fei",
+      "role": "Undergraduate researcher",
+      "period": "Jun 2023–Sept 2023",
+      "start": 2023,
+      "end": 2023,
+      "atMinnesota": false,
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Undergraduate researcher",
+          "start": 2023,
+          "end": 2023,
+          "ongoing": false
+        }
+      ],
+      "title": "Undergraduate researcher with Zhen Liu",
+      "periodNote": "Institution during research: Fudan University.",
+      "careers": []
+    },
+    {
+      "slug": "tong-shen",
+      "name": "Tong Shen",
+      "role": "Undergraduate researcher",
+      "period": "Jun 2023–Sept 2023",
+      "start": 2023,
+      "end": 2023,
+      "atMinnesota": false,
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Undergraduate researcher",
+          "start": 2023,
+          "end": 2023,
+          "ongoing": false
+        }
+      ],
+      "title": "Undergraduate researcher with Zhen Liu",
+      "periodNote": "Institution during research: Fudan University.",
+      "careers": []
+    },
+    {
+      "slug": "tiago-sereno",
+      "name": "Tiago Sereno",
+      "role": "Undergraduate researcher",
+      "period": "May 2022–Aug 2022",
+      "start": 2022,
+      "end": 2022,
+      "atMinnesota": false,
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Undergraduate researcher",
+          "start": 2022,
+          "end": 2022,
+          "ongoing": false
+        }
+      ],
+      "title": "Undergraduate researcher with Zhen Liu · NSF REU",
+      "periodNote": "Institution during research: Binghamton University.",
+      "careers": []
+    },
+    {
+      "slug": "jett-johnson",
+      "name": "Jett Johnson",
+      "role": "Undergraduate researcher",
+      "period": "May 2022–Aug 2022",
+      "start": 2022,
+      "end": 2022,
+      "atMinnesota": false,
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Undergraduate researcher",
+          "start": 2022,
+          "end": 2022,
+          "ongoing": false
+        }
+      ],
+      "title": "Undergraduate researcher with Zhen Liu",
+      "periodNote": "Institution during research: University of Minnesota, Morris.",
+      "careers": []
+    },
+    {
+      "slug": "tong-wu",
+      "name": "Tong Wu",
+      "role": "Undergraduate researcher",
+      "period": "Aug 2021–Jan 2022",
+      "start": 2021,
+      "end": 2022,
+      "atMinnesota": false,
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Undergraduate researcher",
+          "start": 2021,
+          "end": 2022,
+          "ongoing": false
+        }
+      ],
+      "title": "Undergraduate researcher with Zhen Liu",
+      "periodNote": "Institution during research: University of Science and Technology of China.",
+      "careers": []
     }
   ]
 }

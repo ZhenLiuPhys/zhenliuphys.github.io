@@ -1548,7 +1548,7 @@
       "faculty": 6,
       "facultyMax": 8,
       "postdocs": 4,
-      "students": 7,
+      "students": 8,
       "estimatedPostdocs": 0,
       "estimatedStudents": 0,
       "members": {
@@ -1575,7 +1575,8 @@
           "stephen-henrich",
           "arpon-paul",
           "ishmam-mahbub",
-          "peiran-li"
+          "peiran-li",
+          "yuxin-liu"
         ]
       }
     },
@@ -1621,7 +1622,7 @@
     "Postdocs and PhD students use academic years beginning in the year shown and ending the following June. Closed appointments count entry ≤ year < departure; incoming and outgoing summer cohorts do not overlap.",
     "Where only one endpoint is recorded, the chart estimates three years for a postdoc and six years for PhD study, subject to documented exceptions. Estimated dates are not confirmed appointment or enrollment dates.",
     "The chart begins in 1985 because earlier records are incomplete; earlier members remain in the roster. Coverage is still incomplete, especially before 2005. Missing records and approximate dates can change the annual counts. The 2026–27 trainee cohort is in progress.",
-    "Postdocs include postdoctoral fellows, including N3AS fellows, during their Minnesota appointments. Visitors remain in the directory but are not included in the postdoc or UMN PhD-student curves. Former faculty count during their UMN service, including colleagues who later became emeriti or died.",
+    "Postdocs include postdoctoral fellows, including N3AS fellows, during their Minnesota appointments. The PhD student series includes long-term visiting PhD students during their documented research stays. Yuxin Liu’s March 2025–February 2026 visit counts once in 2025–26. The directory records each visitor’s role and dates where known. Former faculty count during their UMN service, including colleagues who later became emeriti or died.",
     "Annual staffing counts differ from the number of unique people in a selected period. Faculty calendar-year and trainee academic-year values are not added into one total.",
     "Overview shows the complete roster, including earlier members and entries with unknown dates. Selecting a period narrows the chart and roster to recorded or explicitly estimated intervals overlapping that selection."
   ]

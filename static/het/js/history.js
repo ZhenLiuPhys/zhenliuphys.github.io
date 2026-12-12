@@ -13,6 +13,7 @@
   const readout = document.getElementById('year-readout');
   const memberLists = Object.fromEntries(['faculty','postdocs','students'].map(key => [key,document.getElementById(`${key}-year-names`)]));
   const personLabels = new Map([...document.querySelectorAll('.directory-row')].map(row => [row.id,row.querySelector('.person-name').textContent.trim()]));
+  const visitingStudents = new Set([...document.querySelectorAll('.directory-row[data-role="Visitor"]')].map(row => row.id));
   let memberYear;
   const namespace = 'http://www.w3.org/2000/svg';
   const series = [{key:'faculty', role:'Faculty', label:'Faculty'}, {key:'postdocs', role:'Postdoc', label:'Postdocs'}, {key:'students', role:'Student', label:'PhD students'}];
@@ -46,7 +47,7 @@
         entries.forEach((slug, index) => {
           if (index) list.append(document.createTextNode(', '));
           const link = document.createElement('a');
-          link.href = '#' + encodeURIComponent(slug); link.textContent = personLabels.get(slug);
+          link.href = '#' + encodeURIComponent(slug); link.textContent = personLabels.get(slug) + (key === 'students' && visitingStudents.has(slug) ? ' (visitor)' : '');
           list.append(link);
         });
         if (!entries.length) list.textContent = 'None recorded';
@@ -69,7 +70,7 @@
     geometry = {x,y,top,bottom};
     const svg = node('svg', {viewBox:`0 0 ${width} ${height}`, width, height, role:'img', 'aria-labelledby':'history-svg-title history-svg-description'});
     svg.append(node('title', {id:'history-svg-title'}, `Recorded group composition, ${selected.label}`));
-    svg.append(node('desc', {id:'history-svg-description'}, `Vertical scale is 0 to ${maximum} people and adjusts to the selected period. Faculty are the thick solid line with circles, postdocs are dashed with squares, and PhD students are dash-dot with triangles. The current-year pale-blue addition represents emeritus faculty. Historical shaded additions remain provisional where service and retirement dates are unresolved. The faculty name list includes everyone represented by the solid line and shaded extension. Exact annual values are in the data table below.`));
+    svg.append(node('desc', {id:'history-svg-description'}, `Vertical scale is 0 to ${maximum} people and adjusts to the selected period. Faculty are the thick solid line with circles, postdocs are dashed with squares, and PhD students, including long-term visiting PhD students, are dash-dot with triangles. The current-year pale-blue addition represents emeritus faculty. Historical shaded additions remain provisional where service and retirement dates are unresolved. The faculty name list includes everyone represented by the solid line and shaded extension. Exact annual values are in the data table below.`));
     if (selected.start < 2005) {
       svg.append(node('rect', {x:left, y:top, width:x(Math.min(2005,selected.end+1))-left, height:bottom-top, class:'chart-early'}));
       svg.append(node('text', {x:left+8, y:18, class:'chart-early-label'}, width < 500 ? 'Early records incomplete' : 'Records before 2005 are incomplete'));
@@ -112,7 +113,7 @@
     inspect(Math.max(selected.start,Math.min(year,selected.end)));
   }
   function update(detail) {
-    selected=HETPeriods.rangeFor(detail.period || '',first,last); role=detail.role || '';
+    selected=HETPeriods.rangeFor(detail.period || '',first,last); role=series.some(item => item.role === detail.role) ? detail.role : '';
     data=all.filter(row=>row.year>=selected.start&&row.year<=selected.end);
     document.getElementById('chart-period').textContent=selected.label;
     const undated=selected.value==='undated';

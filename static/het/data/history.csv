@@ -1,4 +1,4 @@
-Calendar year / academic-year start,Faculty (solid line),Faculty including shaded extension,Postdocs (including fellows),PhD students,Postdocs with estimated dates,Students with estimated dates
+Calendar year / academic-year start,Faculty (solid line),Faculty including shaded extension,Postdocs (including fellows),PhD students (including long-term visiting PhD students),Postdocs with estimated dates,Students with estimated dates
 1985,6,7,2,5,0,5
 1986,6,7,4,5,0,5
 1987,6,7,3,9,0,8
@@ -39,5 +39,5 @@ Calendar year / academic-year start,Faculty (solid line),Faculty including shade
 2022,6,8,7,9,0,2
 2023,6,8,8,8,0,1
 2024,6,8,5,8,0,0
-2025,6,8,4,7,0,0
+2025,6,8,4,8,0,0
 2026,6,8,3,7,0,0

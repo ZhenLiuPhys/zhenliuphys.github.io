@@ -3,8 +3,8 @@
    page that uses _default/baseof.html; the UMN-HET pages have their own)
    1. One type system: Source Serif 4 for display, Source Sans 3 for
       everything else (both from Google Fonts, see baseof.html).
-   2. One bold element: the hero event display, with a highlighted
-      diphoton signal, sitting in the gap between text and portrait.
+   2. One bold element: the hero resonance drawing, sitting in the gap
+      between text and portrait.
    3. Everything else quieter: no SaaS cards, pills or drop shadows on
       the home page; hairline rules like the research lists.
    ------------------------------------------------------------------ */
@@ -75,20 +75,27 @@ h1, h2, h3, h4 {
   border: 1px solid rgb(19 42 58 / .12);
 }
 
-/* The event display: vertex sits in the gap left of the portrait, tracks
-   fade out before they reach the text column. */
+/* The resonance drawing (static/images/hero-resonance.svg, drawn by
+   scripts/make_hero_resonance.py) is 1140 x 600 at the 1440 px layout, with its
+   focus in the gap left of the portrait. It fades out before the text column
+   and is hidden where that gap gets too narrow. */
 .portrait-event {
-  left: 0;
-  width: min(66vw, 60rem);
-  opacity: .95;
+  top: 50%;
+  left: max(-520px, -36.1vw);
+  width: min(1140px, 79.17vw);
+  transform: translateY(-50%);
+  opacity: 1;
   -webkit-mask-image:
-    radial-gradient(circle closest-side, #000 52%, transparent 100%),
-    linear-gradient(90deg, transparent 24%, #000 47%);
+    linear-gradient(90deg, transparent 25%, #000 39%),
+    linear-gradient(180deg, transparent 0, #000 7%, #000 93%, transparent 100%);
   -webkit-mask-composite: source-in;
   mask-image:
-    radial-gradient(circle closest-side, #000 52%, transparent 100%),
-    linear-gradient(90deg, transparent 24%, #000 47%);
+    linear-gradient(90deg, transparent 25%, #000 39%),
+    linear-gradient(180deg, transparent 0, #000 7%, #000 93%, transparent 100%);
   mask-composite: intersect;
+}
+@media (max-width: 1180px) {
+  .portrait-event { display: none; }
 }
 
 /* ---------- Research explorer: figures + areas in one band ---------- */

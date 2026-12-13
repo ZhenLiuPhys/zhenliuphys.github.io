@@ -1,5 +1,9 @@
+# Figures for "Research at a glance" on the home page.
+# area/topic: ids from data/source/research_topics.yaml; selecting a figure opens that topic.
 works:
 - title: Higgs Interference and Width
+  area: higgs
+  topic: higgs-width
   authors: J. Campbell, M. Carena, R. Harnik and Z. Liu
   image: images/homepage/higgs-dark.svg
   full: images/plots/1704.08259.png
@@ -10,17 +14,9 @@ works:
   source: Diphoton interference, Fig. 1
   url: https://arxiv.org/abs/1704.08259
   tone: paper
-- title: Timing Long-Lived Particles
-  authors: Jia Liu, Zhen Liu and Lian-Tao Wang
-  image: images/homepage/timing.svg
-  full: images/plots/1805.05957.png
-  alt: A prompt reference jet and delayed decay products travel from a collision to a timing layer.
-  caption: Prompt radiation timestamps the collision. Jets from a long-lived particle can reach the timing
-    layer later, giving an experimental handle on the particle’s flight before it decayed.
-  source: 'Long-lived particles at the LHC: catching them in time'
-  url: https://arxiv.org/abs/1805.05957
-  tone: paper
 - title: Interpreting Jets
+  area: higgs
+  topic: ml-jets
   authors: P. Li, Z. Liu, S. Pan, N. Strobbe and Q. Wang
   image: images/homepage/jet-variance-dark.svg
   full: images/plots/2611.35092.png
@@ -33,7 +29,21 @@ works:
   source: An Emergent Variance Scale in Learned Representations of QCD Jets, Fig. 3
   url: https://arxiv.org/abs/2611.35092
   tone: paper
+- title: Timing Long-Lived Particles
+  area: colliders
+  topic: long-lived
+  authors: Jia Liu, Zhen Liu and Lian-Tao Wang
+  image: images/homepage/timing.svg
+  full: images/plots/1805.05957.png
+  alt: A prompt reference jet and delayed decay products travel from a collision to a timing layer.
+  caption: Prompt radiation timestamps the collision. Jets from a long-lived particle can reach the timing
+    layer later, giving an experimental handle on the particle’s flight before it decayed.
+  source: 'Long-lived particles at the LHC: catching them in time'
+  url: https://arxiv.org/abs/1805.05957
+  tone: paper
 - title: Muon Collider Neutrinos
+  area: colliders
+  topic: muon-colliders
   authors: >-
     Detector schematic adapted from L. Bojorquez-Lopez, M. Hostert, C. A. Argüelles and Z. Liu.
     Spacetime diagram adapted from I. Corral Lorences, Z. Liu, G. Panico and A. Wulzer.
@@ -56,6 +66,8 @@ works:
       url: https://creativecommons.org/licenses/by/4.0/
   tone: ink
 - title: Dark SRF (SQMS)
+  area: dark
+  topic: dark-srf
   treatment: field
   authors: Zhen Liu, CETUP* 2024
   image: images/homepage/cavity.webp
@@ -69,6 +81,8 @@ works:
   crediturl: https://indico.sanfordlab.org/event/69/contributions/1429/attachments/872/2164/5_DarkJourney_ZhenLiu_45min_07022024.pdf#page=37
   tone: ink
 - title: Reconstructing scattering amplitudes
+  area: amplitudes
+  topic: on-shell-recursion
   authors: Zong-En Chen, Zhen Liu and Ishmam Mahbub
   image: images/homepage/amplitudes-dark.svg
   full: images/homepage/amplitudes-full.png

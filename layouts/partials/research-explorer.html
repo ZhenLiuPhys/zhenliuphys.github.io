@@ -1,0 +1,71 @@
+{{/* Home page "Research at a glance": figures on the left, four research areas
+     on the right (one open at a time, all closed on load). Data:
+     data/source/research_topics.yaml, data/source/homepage_figures.yaml,
+     profile.research_thread. Behaviour: static/js/explorer.js. */}}
+{{ $areas := hugo.Data.source.research_topics }}
+{{ $papers := dict }}
+{{ range hugo.Data.publications }}
+  {{ if .arxiv }}{{ $papers = merge $papers (dict .arxiv .) }}{{ end }}
+{{ end }}
+<section class="research-explorer" aria-labelledby="research-title">
+  <div class="container">
+    <header class="explorer-head">
+      <h2 id="research-title">Research at a glance</h2>
+      {{ with hugo.Data.source.profile.research_thread }}<p>{{ . }}</p>{{ end }}
+    </header>
+    <div class="explorer-grid">
+      <div class="explorer-figures">
+        {{ range hugo.Data.source.homepage_figures.works }}
+          {{ partial "research-figure-tile.html" . }}
+        {{ end }}
+      </div>
+      <div class="explorer-areas">
+        {{ range $areas }}
+          {{ $n := len .topics }}
+          <details class="area" id="area-{{ .id }}" data-area="{{ .id }}" name="research-area">
+            <summary><span class="area-name">{{ .title }}</span><span class="area-count">{{ $n }} topic{{ if ne $n 1 }}s{{ end }}</span><span class="area-intro">{{ .intro }}</span></summary>
+            <div class="area-body">
+              <ul class="topic-list">
+                {{ range .topics }}
+                  <li>
+                    <details id="topic-{{ .id }}">
+                      <summary><span class="topic-name">{{ .title }}</span></summary>
+                      <div class="topic-reading">
+                        <p>{{ .note }}</p>
+                        <ul class="topic-papers" aria-label="Papers on {{ .title }}">
+                          {{ range .papers }}
+                            {{ $id := . }}
+                            {{ with index $papers $id }}
+                              <li><a href="https://arxiv.org/abs/{{ $id }}">{{ partial "format-publication-title.html" . }}</a> <span>({{ .year }})</span></li>
+                            {{ else }}
+                              <li><a href="https://arxiv.org/abs/{{ $id }}">arXiv:{{ $id }}</a></li>
+                            {{ end }}
+                          {{ end }}
+                          {{ range .related }}
+                            <li><a href="{{ .url }}">{{ .title }}</a></li>
+                          {{ end }}
+                        </ul>
+                      </div>
+                    </details>
+                  </li>
+                {{ end }}
+              </ul>
+            </div>
+          </details>
+        {{ end }}
+      </div>
+    </div>
+  </div>
+</section>
+<dialog id="research-figure-dialog" aria-labelledby="research-figure-title">
+  <div class="figure-dialog-head">
+    <h2 id="research-figure-title"></h2>
+    <button type="button" data-close-figure aria-label="Close figure" autofocus>Close</button>
+  </div>
+  <div class="figure-dialog-art"><img id="research-figure-full" alt=""></div>
+  <div class="figure-dialog-copy">
+    <p data-figure-caption></p>
+    <p data-figure-authors></p>
+    <p class="figure-dialog-sources"><span data-figure-source></span><a data-figure-paper hidden></a><a data-figure-credit hidden></a><span class="figure-extra-sources"></span><a data-original-image target="_blank" rel="noopener">Full-size image</a></p>
+  </div>
+</dialog>

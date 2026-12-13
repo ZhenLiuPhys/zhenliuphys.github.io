@@ -15,6 +15,9 @@ hero_research: >-
   particles at colliders are the foundation of my work. My group also studies
   how quantum sensors can detect dark matter and how scattering amplitudes can
   be built from simpler interactions.
+research_thread: >-
+  One thread runs through most of it: how a real experiment, from the LHC to a
+  superconducting cavity, can reveal new particles and forces.
 hero_chips:
   - "Theoretical Particle Physics"
   - "Collider Phenomenology"

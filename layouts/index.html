@@ -15,17 +15,13 @@
       </div>
     </div>
     <div class="portrait-art">
-      <img class="portrait-event" src="{{ "images/hero-event.svg" | relURL }}" alt="" aria-hidden="true">
+      <img class="portrait-event" src="{{ "images/hero-event-signal.svg" | relURL }}" alt="" aria-hidden="true">
       <figure class="hero-portrait">{{ partial "profile-portrait.html" . }}</figure>
     </div>
   </div>
 </section>
 
-<section class="research-programs" aria-labelledby="research-title">
-  {{ partial "research-themes.html" . }}
-</section>
-
-{{ partial "research-panorama.html" hugo.Data.source.homepage_figures }}
+{{ partial "research-explorer.html" . }}
 
 <section class="bento-section">
   <div class="container bento-grid">
@@ -47,7 +43,9 @@
         {{ $talks = sort $talks "date" "desc" }}
         {{ $shown := 0 }}
         {{ range $talks }}
-          {{ if lt $shown 6 }}
+          {{/* Recent talks only: scheduled talks stay on the Talks page. */}}
+          {{ $scheduled := or .scheduled (eq .category "scheduled") (findRE `(?i)\(scheduled\)` (.raw_text | default "")) }}
+          {{ if and (lt $shown 6) (not $scheduled) }}
             {{ partial "talk-line.html" (dict "talk" .) }}
             {{ $shown = add $shown 1 }}
           {{ end }}
@@ -58,6 +56,7 @@
 </section>
 
 <script src="{{ "js/research-figures.js" | relURL }}" defer></script>
+<script src="{{ "js/explorer.js" | relURL }}" defer></script>
 
 <section class="container section-block page-panel">
   <h2>Photos</h2>

@@ -1,0 +1,81 @@
+works:
+- title: Higgs Interference and Width
+  authors: J. Campbell, M. Carena, R. Harnik and Z. Liu
+  image: images/homepage/higgs-dark.svg
+  full: images/plots/1704.08259.png
+  alt: Calculated diphoton line shapes near the Higgs resonance, including signal and interference terms.
+  caption: Two photons can be produced through a Higgs boson or directly. Interference between the two processes
+    makes the on-shell rate sensitive to the Higgs width. The imaginary interference term is scaled up by ten
+    in the figure.
+  source: Diphoton interference, Fig. 1
+  url: https://arxiv.org/abs/1704.08259
+  tone: paper
+- title: Timing Long-Lived Particles
+  authors: Jia Liu, Zhen Liu and Lian-Tao Wang
+  image: images/homepage/timing.svg
+  full: images/plots/1805.05957.png
+  alt: A prompt reference jet and delayed decay products travel from a collision to a timing layer.
+  caption: Prompt radiation timestamps the collision. Jets from a long-lived particle can reach the timing
+    layer later, giving an experimental handle on the particle’s flight before it decayed.
+  source: 'Long-lived particles at the LHC: catching them in time'
+  url: https://arxiv.org/abs/1805.05957
+  tone: paper
+- title: Interpreting Jets
+  authors: P. Li, Z. Liu, S. Pan, N. Strobbe and Q. Wang
+  image: images/homepage/jet-variance-dark.svg
+  full: images/plots/2611.35092.png
+  alt: Pearson correlations among the learned log variances of an image-based jet model.
+  fullalt: Correlations and scatter plots for the learned means and log variances in particle-level and image-level
+    jet models.
+  caption: In networks trained on simulated jets, many learned log variances move together. The thumbnail shows
+    these correlations in the image-based model. The full figure compares the means and log variances in both
+    models.
+  source: An Emergent Variance Scale in Learned Representations of QCD Jets, Fig. 3
+  url: https://arxiv.org/abs/2611.35092
+  tone: paper
+- title: Muon Collider Neutrinos
+  authors: >-
+    Detector schematic adapted from L. Bojorquez-Lopez, M. Hostert, C. A. Argüelles and Z. Liu.
+    Spacetime diagram adapted from I. Corral Lorences, Z. Liu, G. Panico and A. Wulzer.
+  image: images/homepage/muon-fusion.svg
+  full: images/homepage/muon-fusion-full.svg
+  alt: Muon-decay neutrinos crossing the detector and a spacetime diagram of a neutrino scattering off the other beam.
+  fullalt: A curved muon orbit with straight neutrino trajectories crossing the detector, beside a spacetime diagram with separate vertices for muon decay and neutrino scattering.
+  caption: >-
+    Muons decaying along the ring send neutrinos through a thin slice of the main detector (left).
+    A neutrino from a muon decay can also collide with a muon in the opposing beam (right).
+    The two vertices mark the decay and the later collision.
+  source: The Neutrino Slice at Muon Colliders
+  url: https://arxiv.org/abs/2412.14115
+  creditlabel: Unstable particle collisions in space and time · Fig. 1
+  crediturl: https://arxiv.org/html/2611.26844v1#S1.F1
+  extra_sources:
+    - label: Detector schematic · Pitt-PACC talk
+      url: https://indico.global/event/15552/contributions/137284/attachments/63826/123282/3_MuC_NeutrinoSlice_GoodNus.pdf#page=13
+    - label: Spacetime diagram license · CC BY 4.0
+      url: https://creativecommons.org/licenses/by/4.0/
+  tone: ink
+- title: Dark SRF (SQMS)
+  treatment: field
+  authors: Zhen Liu, CETUP* 2024
+  image: images/homepage/cavity.webp
+  full: images/homepage/cavity.webp
+  alt: A calculated field pattern around the cavity, rendered with colored arrows.
+  caption: The cavity geometry shapes the oscillating field in Dark SRF at Fermilab’s SQMS Center. The experiment searches for photons
+    converting into dark photons and back again.
+  source: Dark SRF search
+  url: https://arxiv.org/abs/2301.11512
+  creditlabel: Cavity field · CETUP* talk
+  crediturl: https://indico.sanfordlab.org/event/69/contributions/1429/attachments/872/2164/5_DarkJourney_ZhenLiu_45min_07022024.pdf#page=37
+  tone: ink
+- title: Reconstructing scattering amplitudes
+  authors: Zong-En Chen, Zhen Liu and Ishmam Mahbub
+  image: images/homepage/amplitudes-dark.svg
+  full: images/homepage/amplitudes-full.png
+  alt: Four factorization cuts form a triangular table of protected, current and later matches.
+  caption: Each new term supplies the missing residue on one physical cut while preserving the residues already
+    matched. The table shows which cuts each term can still affect.
+  source: Spurious-Pole-Free Amplitude Reconstruction from Factorization, Fig. 1.
+  tone: paper
+  fullalt: A construction diagram beside a triangular table of protected, current and later factorization cuts.
+  label: Scattering Amplitudes

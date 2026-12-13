@@ -14,8 +14,15 @@
   {{ with resources.Get "css/main.css" }}
   <link rel="stylesheet" href="{{ (. | minify).RelPermalink }}">
   {{ end }}
+  {{ with resources.Get "css/personal.css" }}
+    <link rel="stylesheet" href="{{ (. | minify).RelPermalink }}">
+  {{ end }}
+  {{ if .IsHome }}{{ with resources.Get "css/homepage.css" }}
+    <link rel="stylesheet" href="{{ (. | minify).RelPermalink }}">
+  {{ end }}{{ end }}
+  {{ block "page-styles" . }}{{ end }}
 </head>
-<body class="site-body">
+<body class="site-body{{ if not .IsHome }} personal-interior{{ end }}">
   {{ partial "header.html" . }}
   <main class="page">
     {{ block "main" . }}{{ end }}

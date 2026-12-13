@@ -1,10 +1,20 @@
-{{/* papers in research_themes.yaml is curation metadata — not rendered here. */}}
-<div class="theme-grid">
-  {{ range hugo.Data.source.research_themes }}
-    <article class="theme-card">
-      <h2>{{ .title }}</h2>
-      {{ $direction := .direction_note | default .summary }}
-      <p class="theme-direction">{{ $direction }}</p>
-    </article>
+{{ $topics := hugo.Data.source.research_topics }}
+{{ $papers := dict }}
+{{ range hugo.Data.publications }}
+  {{ if .arxiv }}{{ $papers = merge $papers (dict .arxiv .) }}{{ end }}
+{{ end }}
+<div class="research-foundation">
+  <div class="container research-inner">
+    <h2 id="research-title">Higgs physics and collider searches</h2>
+    <div class="topic-pair">
+      {{ range where $topics "id" "in" (slice "higgs" "colliders") }}
+        {{ partial "research-topic-list.html" (dict "group" . "papers" $papers "foundation" true) }}
+      {{ end }}
+    </div>
+  </div>
+</div>
+<div class="container research-inner topic-pair research-further">
+  {{ range where $topics "id" "in" (slice "dark" "amplitudes") }}
+    {{ partial "research-topic-list.html" (dict "group" . "papers" $papers "foundation" false) }}
   {{ end }}
 </div>

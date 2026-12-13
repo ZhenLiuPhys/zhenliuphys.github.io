@@ -83,25 +83,6 @@
   event_display: the Scattering Amplitudes with Artificial Intelligence workshop ·
     Seoul, Korea · December 2026
   placeholder: false
-- id: talk-l6-002-scheduled-constructive-amplitudes-and-recent-developments
-  title: Constructive amplitudes and recent developments
-  year: 2026
-  date: '2026-12-01'
-  event: the KIAS amplitude workshop, Seoul, Korea, Dec. 2026
-  host: ''
-  location: Seoul, Korea
-  talk_type: invited
-  slides_url: ''
-  video_url: ''
-  source: Material/ZhenLiu_CV.tex
-  raw_text: (scheduled)Constructive amplitudes and recent developments , invited talk
-    at the KIAS amplitude workshop, Seoul, Korea, Dec. 2026
-  date_display: December 2026
-  venue: the KIAS amplitude workshop
-  category: workshop
-  scheduled: true
-  event_display: the KIAS amplitude workshop · Seoul, Korea · December 2026
-  placeholder: false
 - id: talk-l6-001-scheduled-fcc-theory
   title: FCC Theory
   year: 2026
@@ -144,29 +125,6 @@
   scheduled: false
   event_display: 'Axion-Photon Conversion: Terrestrial and Cosmic Searches workshop,
     Dali · Yunnan, China · September 2026'
-  placeholder: false
-- id: talk-l6-002-overview-of-broad-scope-and-theory
-  title: Overview of broad scope and theory (for optomechanical sensing for fundamental
-    physics)
-  year: 2026
-  date: '2026-09-01'
-  event: invited overview talk at Optomechanical Sensing for Subatomic and Astroparticle
-    Physics, Queen's University, Kingston, ON, Canada, Sept. 2026
-  host: Queen's University
-  location: ON, Canada
-  talk_type: invited
-  slides_url: https://indico.global/event/18677/contributions/168636/
-  video_url: ''
-  source: Material/ZhenLiu_CV.tex
-  raw_text: Overview of broad scope and theory (for optomechanical sensing for fundamental
-    physics), invited overview talk at Optomechanical Sensing for Subatomic and Astroparticle
-    Physics, Queen's University, Kingston, ON, Canada, Sept. 2026
-  date_display: September 2026
-  venue: Optomechanical Sensing for Subatomic and Astroparticle Physics, Kingston
-  category: workshop
-  scheduled: false
-  event_display: Optomechanical Sensing for Subatomic and Astroparticle Physics, Kingston
-    · ON, Canada · September 2026
   placeholder: false
 - id: talk-l6-004-overview-of-broad-scope-and-theory
   title: Overview of broad scope and theory

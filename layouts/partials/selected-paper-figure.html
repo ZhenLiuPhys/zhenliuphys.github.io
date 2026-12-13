@@ -1,0 +1,9 @@
+{{- $figure := "" -}}
+{{- range slice "gif" "png" "webp" "jpg" "jpeg" "svg" -}}
+  {{- $path := printf "images/plots/%s.%s" $ . -}}
+  {{- if fileExists (printf "static/%s" $path) -}}
+    {{- $figure = $path -}}
+    {{- break -}}
+  {{- end -}}
+{{- end -}}
+{{- return $figure -}}

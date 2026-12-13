@@ -1,6 +1,6 @@
 # Curated Selected Talks block on /talks/ (newest first). Prefer talk_id to match data/talks.yaml.
-- talk_id: talk-l6-002-overview-of-broad-scope-and-theory
-  title: Overview of broad scope and theory (for optomechanical sensing for fundamental physics)
+- talk_id: talk-l6-004-overview-of-broad-scope-and-theory
+  title: Overview of broad scope and theory
   year: 2026
   type: workshop
   venue: Optomechanical Sensing for Subatomic and Astroparticle Physics

@@ -1,0 +1,9 @@
+{{ range .items }}
+  {{ $href := partial "rel-internal.html" (dict "href" .url) }}
+  {{ $current := eq $.page.RelPermalink $href }}
+  {{ $parent := and (ne .url "/") (hasPrefix $.page.RelPermalink $href) }}
+  {{ $classes := slice }}
+  {{ with .class }}{{ $classes = $classes | append . }}{{ end }}
+  {{ if or $current $parent }}{{ $classes = $classes | append "is-active" }}{{ end }}
+  <a href="{{ $href }}"{{ with $classes }} class="{{ delimit . " " }}"{{ end }}{{ if $current }} aria-current="page"{{ else if $parent }} aria-current="location"{{ end }}>{{ if eq .class "nav-het" }}<span class="nav-het-umn">UMN</span>-<span class="nav-het-het">HET</span> History{{ else }}{{ .name }}{{ end }}</a>
+{{ end }}

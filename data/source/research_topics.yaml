@@ -1,0 +1,76 @@
+- id: higgs
+  title: "Higgs boson properties"
+  intro: "I study what the Higgs boson can tell us about new particles and how electroweak symmetry broke in the early universe."
+  topics:
+    - title: "Exotic Higgs decays at the LHC and future Higgs factories"
+      note: "ATLAS used one of our benchmarks in its four-muon search, and CEPC used our projections for rare Higgs decays at an electron–positron collider."
+      papers: ["1312.4992", "1612.09284", "1810.09037"]
+      related:
+        - title: "ATLAS four-lepton search and benchmark interpretation"
+          url: "https://arxiv.org/pdf/2110.13673#page=31"
+    - title: "The Higgs potential, the electroweak phase transition and multi-Higgs production"
+      note: "Higgs decays to light scalars and resonant Higgs-pair production can signal a strongly first-order transition. We also studied heavy resonances that produce three or four Higgs bosons."
+      papers: ["1711.03978", "1801.00794", "1911.10206", "2604.14284"]
+    - title: "The Higgs width, precision measurements and resonance interference"
+      note: "We showed how interference changes the Higgs signal in two photons. CMS used diphoton interference to set a limit on the Higgs width. I also study how precisely a muon collider could measure the width and couplings."
+      papers: ["1704.08259", "1210.7803", "2203.04324", "2401.08756", "1608.07282"]
+      related:
+        - title: "CMS limit on the Higgs width from diphoton interference"
+          url: "https://cms-results.web.cern.ch/cms-results/public-results/publications/HIG-25-004/index.html"
+
+- id: colliders
+  title: "Physics beyond the Standard Model at colliders"
+  intro: "I look for ways to tell what a collision produced from the radiation it leaves behind, where particles decay and when their decay products reach the detector."
+  topics:
+    - title: "Dijet resonances, jet physics and machine learning"
+      note: "Radiation from a third jet can reveal the color of a dijet resonance. We also study what neural networks learn from simulated quark and gluon jets."
+      papers: ["1010.4309", "2306.00079", "2109.03294", "2611.35092", "1506.06736"]
+    - title: "Long-lived particles, jet timing and displaced vertices"
+      note: "We proposed using prompt radiation as a clock for delayed jets. CMS cited the proposal in its dedicated timing search."
+      papers: ["1503.05923", "1805.05957", "2005.10836", "2107.11405", "2109.01682"]
+      related:
+        - title: "CMS search for delayed jets"
+          url: "https://cms-results.web.cern.ch/cms-results/public-results/publications/EXO-19-001/index.html"
+    - title: "Heavy neutral leptons and neutrinos at future muon colliders"
+      note: "We study heavy neutral leptons produced in collisions and the narrow beam of ordinary neutrinos from muon decays that crosses the main detector."
+      papers: ["2301.07117", "2412.14115", "2608.02718"]
+    - title: "Collider searches for dark matter and axions"
+      note: "We explored how the LHC could find heavy QCD axions and how high-energy muon colliders could test weakly interacting dark matter."
+      papers: ["1911.12364", "2009.11287"]
+
+- id: dark
+  title: "Dark sectors and quantum sensing"
+  intro: "I helped start Dark SRF at Fermilab and led its first dark-photon analysis. My group also studies how to detect dark matter with particle beams and mechanical sensors."
+  topics:
+    - title: "Heavy QCD axions at colliders and in neutrino beams"
+      note: "I worked on ArgoNeuT’s search for heavy axions and on proposals to detect their decays to pairs of muons."
+      papers: ["2011.05995", "2207.08448", "2210.02462", "2509.10605"]
+    - title: "Millicharged particles in fixed-target and collider experiments"
+      note: "I proposed using SENSEI to search for particles with a small fraction of the electron’s charge in Fermilab’s NuMI beam."
+      papers: ["1902.03246", "1911.07996", "2305.04964", "2605.13964"]
+    - title: "Dark photons in superconducting radio-frequency cavities"
+      note: "Two superconducting cavities let us test whether photons can convert into dark photons and back again. Modeling fluctuations in the cavity frequencies gave us a stronger limit from the same run."
+      papers: ["2301.11512", "2504.15307", "2510.02427"]
+    - title: "Quantum sensing, entangled readout and magnetic levitation"
+      note: "We study how levitated magnets could sense forces from ultralight dark matter and how entangled light can improve the readout of mechanical sensors."
+      papers: ["1908.04797", "2203.05375", "2210.07291", "2210.16180", "2310.18398", "2408.15330"]
+    - title: "Dark matter in neutron stars"
+      note: "We use the survival of neutron stars to constrain dark matter that can accumulate inside a star and trigger collapse."
+      papers: ["2508.04961"]
+
+- id: amplitudes
+  title: "Scattering amplitudes"
+  intro: "My group asks how much of a particle interaction can be reconstructed from what happens when an intermediate particle goes on shell."
+  topics:
+    - title: "Massive QED and electroweak recursion"
+      note: "We resolved a contact-term ambiguity in massive QED and reconstructed four-boson electroweak interactions from lower-point amplitudes."
+      papers: ["2403.15538", "2407.14587"]
+    - title: "Higher spin and off-shell continuation"
+      note: "We extended on-shell recursion to higher-spin Compton scattering and identified conditions under which an amplitude can be continued off shell."
+      papers: ["2506.02106", "2611.13096"]
+    - title: "Amplitude simplification with AmpZip"
+      note: "With Yifan Fei, I developed AmpZip to simplify long spinor expressions by applying exact algebraic identities."
+      papers: ["2611.10115"]
+    - title: "Positivity bounds at colliders"
+      note: "We showed how LHC diphoton data can test positivity bounds on interactions involving colored particles."
+      papers: ["2512.04336"]

@@ -44,6 +44,9 @@
         {{ end }}
         {{ with $pub.arxiv }}
           · <a class="pub-inline-link pub-arxiv-id" href="https://arxiv.org/abs/{{ . }}" target="_blank" rel="noopener">arXiv:{{ . }}</a>
+          {{ if $pub.featured }}
+            · <a class="pub-inline-link" href="{{ "publications/selected/" | relURL }}#paper-{{ replace . "." "-" }}" aria-label="View paper card for {{ $title }}">View paper card</a>
+          {{ end }}
         {{ end }}
         {{ with $status }}
           {{ if not $statusInVenue }}

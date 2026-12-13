@@ -33,6 +33,8 @@ mentoring:
     umn_period: true
     current_institution: true
   graduate_students|Yuxin Liu:
+    leaving_institution: true
+    current_institution: true
     visiting: true
     notes: true
 service:

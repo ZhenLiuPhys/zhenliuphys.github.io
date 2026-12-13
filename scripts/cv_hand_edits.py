@@ -313,11 +313,16 @@ def merge_nested_dict(
                     key_name = str(new_item.get(item_key) or "")
                     old_item = old_by_key.get(key_name.lower())
                     if old_item:
+                        locator = f"{section}|{key_name}"
                         for field in sorted(set(old_item) | set(new_item)):
                             if field == "profile_url":
                                 continue
                             old_value = old_item.get(field)
                             new_value = new_item.get(field)
+                            # An explicit manual blank suppresses an unconfirmed value from the CV.
+                            if old_value == "" and is_hand_edited(registry, output_name, locator, field):
+                                merged_item[field] = old_value
+                                continue
                             if not values_conflict(old_value, new_value):
                                 continue
                             conflict = {
@@ -330,7 +335,6 @@ def merge_nested_dict(
                                 "new": new_value,
                             }
                             ckey = conflict_key(conflict)
-                            locator = f"{section}|{key_name}"
                             hand_edited = is_hand_edited(registry, output_name, locator, field)
                             conflict["key"] = ckey
                             conflict["hand_edited"] = hand_edited

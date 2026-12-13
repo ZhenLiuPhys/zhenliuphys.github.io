@@ -1,0 +1,69 @@
+.pub-gallery-container { padding-block: clamp(1.1rem,2.25vw,2rem) 3rem; }
+.pub-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(1rem, 1.7vw, 1.55rem);
+}
+.pub-gallery-entry {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  padding: clamp(1rem, 1.42vw, 1.4rem);
+  background: #fff;
+  border: 1px solid #d4dfe0;
+  border-radius: .4rem;
+  scroll-margin-top: calc(var(--header-h, 4.25rem) + 1.2rem);
+}
+@supports (grid-template-rows: subgrid) {
+  .pub-gallery-entry {
+    display: grid;
+    grid-row: span 3;
+    grid-template-rows: subgrid;
+    row-gap: 0;
+  }
+}
+.pub-gallery-heading { padding-bottom: .85rem; }
+.pub-gallery-source { margin-top: auto; padding-top: .85rem; }
+.pub-gallery-entry:target { outline: 2px solid #257589; outline-offset: .38rem; }
+.pub-gallery-figure { margin: 0; }
+.pub-gallery-plate {
+  display: grid; position: relative; width: 100%; aspect-ratio: 1.58;
+  overflow: hidden; cursor: zoom-in; padding: .24rem;
+  background: #fff; border: 0; border-radius: .15rem;
+}
+.pub-gallery-plate picture { display: contents; }
+.pub-gallery-plate img { display: block; width: 100%; height: 100%; object-fit: contain; min-height: 0; }
+.pub-gallery-zoom {
+  display: grid; place-items: center; position: absolute; top: .32rem; right: .32rem;
+  width: 1.4rem; height: 1.4rem; border-radius: .18rem; background: rgb(255 255 255 / .90); color: #345666; font: 1rem/1 system-ui, sans-serif;
+}
+.pub-gallery-plate:hover .pub-gallery-zoom { background: #e2edef; }
+.pub-gallery-plate:focus-visible { outline: 2px solid #205e75; outline-offset: 3px; }
+.pub-gallery-figure .pub-figure-caption { margin: .38rem 0 0; font-size: .85rem; color: #506675; line-height: 1.38; white-space: normal; }
+.paper-figure-credit { display: block; margin-top: .2rem; font-size: .86rem; color: #506675; }
+.paper-figure-credit a { color: #1c5e78; text-decoration: underline; text-underline-offset: .15em; }
+.pub-gallery-title { margin: 0; line-height: 1.35; font-size: clamp(1rem, 1.25vw, 1.22rem); }
+.pub-gallery-title a { color: #173848; }
+.pub-gallery-title a:hover, .pub-gallery-title a:focus-visible { color: #165c77; text-decoration: underline; text-underline-offset: .17em; }
+.pub-gallery-entry .pub-card-note { margin: .4rem 0 0; color: #445a65; line-height: 1.4; font-size: .99rem; }
+.pub-gallery-meta { margin: 0; padding-top: .56rem; border-top: 1px solid #e4eaea; color: #526671; display: flex; flex-wrap: wrap; align-items: baseline; gap: .17rem .7rem; line-height: 1.4; font-size: .87rem; }
+.pub-gallery-meta a, .selected-figure-original { color: #1c5e78; text-decoration: underline; text-underline-offset: .17em; }
+.pub-gallery-meta time { font-weight: 600; }
+@supports (grid-template-rows: subgrid) { .pub-gallery-entry--text .pub-gallery-source { grid-row: 3; } }
+.paper-dialog { width: min(70rem, 95vw); max-height: 92dvh; padding: 0; color: #143241; background: white; border: 0; border-radius: .45rem; }
+.paper-dialog::backdrop { background: rgba(8,25,37,.82); }
+.paper-dialog header { display: flex; align-items: start; justify-content: space-between; gap: .8rem; padding: .8rem 1rem; border-bottom: 1px solid #d8e1e4; }
+.paper-dialog h2 { margin: 0; font-size: clamp(1rem, 2vw, 1.32rem); line-height: 1.35; }
+.paper-dialog header button { border: 1px solid #b5c7ce; border-radius: .25rem; color: #173848; background: #f3f6f7; font: 600 .9rem/1 var(--font-body); padding: .57rem .85rem; cursor: pointer; }
+.paper-dialog figure { margin: 0; padding: .8rem 1rem 0; }
+.paper-dialog figure img { display: block; max-width: 100%; width: auto; height: auto; max-height: 68dvh; margin: auto; object-fit: contain; }
+.paper-dialog figcaption { margin-top: .6rem; line-height: 1.4; font-size: .94rem; }
+.paper-dialog figcaption:empty { display: none; }
+.selected-figure-original { display: inline-block; margin: .45rem 1rem .85rem; font-size: .9rem; }
+@media (max-width: 1050px) { .pub-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; } }
+@media (max-width: 650px) {
+  .pub-gallery { grid-template-columns: minmax(0, 1fr); gap: 1rem; }
+  .pub-gallery-plate { aspect-ratio: 1.55; }
+  .pub-gallery-figure .pub-figure-caption { font-size: .9rem; }
+  .pub-gallery-title { font-size: 1.1rem; }
+}

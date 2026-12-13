@@ -1,110 +1,64 @@
-{{/* Homepage selected publications feed. All entries render; JS picks 8 at random per load, sorted by year desc. */}}
-{{ $selected := sort hugo.Data.source.selected_publications "year" "desc" }}
+{{ $selected := sort (sort hugo.Data.source.selected_publications "arxiv" "desc") "year" "desc" }}
 {{ $pubs := hugo.Data.publications }}
-{{ $figExts := slice "gif" "png" "webp" "jpg" "jpeg" "svg" }}
-<div id="featured-pub-showcase" class="feed-list feed-list--pub-showcase">
-  {{ range $entry := $selected }}
-    {{ $match := where $pubs "arxiv" $entry.arxiv }}
-    {{ $pub := cond (gt (len $match) 0) (index $match 0) nil }}
-    {{ $title := $entry.title }}
-    {{ if $pub }}
-      {{ $title = replaceRE "\\s*\\(link\\)\\s*" "" $pub.title }}
-    {{ end }}
-    {{ $venueLine := "" }}
-    {{ $journalHref := "" }}
-    {{ if $pub }}
-      {{ $venueLine = partial "pub-venue-line.html" $pub }}
-      {{ with $pub.doi }}
-        {{ $journalHref = printf "https://doi.org/%s" . }}
-      {{ else }}
-        {{ with $pub.journal_url }}
-          {{ $journalHref = . }}
-        {{ end }}
-      {{ end }}
-    {{ end }}
-    {{ $figPath := "" }}
-    {{ with $entry.arxiv }}
-      {{ range $figExts }}
-        {{ if not $figPath }}
-          {{ $staticPath := printf "static/images/plots/%s.%s" $entry.arxiv . }}
-          {{ if fileExists $staticPath }}
-            {{ $figPath = printf "/images/plots/%s.%s" $entry.arxiv . }}
-          {{ end }}
-        {{ end }}
-      {{ end }}
-    {{ end }}
-    {{ $figMeta := $entry.figure | default dict }}
-    {{ $figId := "" }}
-    {{ if $figPath }}
-      {{ $figId = printf "pub-figure-%s" (replace $entry.arxiv "." "-") }}
-    {{ end }}
-    <article class="feed-item feed-item--pub" data-showcase-item data-year="{{ $entry.year }}"{{ if $figPath }} data-has-figure="true"{{ end }} hidden>
-      {{ with $entry.year }}<time datetime="{{ . }}">{{ . }}</time>{{ end }}
-      <div class="feed-item-body">
-        {{ if $figPath }}
-        {{ $figAlt := $figMeta.alt | default $title }}
-        {{ $figSrc := strings.TrimPrefix "/" $figPath | relURL }}
-        <div class="feed-item-title-row">
-          <p class="feed-item-title">
-            {{ with $entry.arxiv }}
-              <a href="https://arxiv.org/abs/{{ . }}" target="_blank" rel="noopener">{{ partial "format-publication-title.html" (dict "title" $title "arxiv" $entry.arxiv) }}</a>
-            {{ else }}
-              {{ partial "format-publication-title.html" (dict "title" $title "arxiv" $entry.arxiv) }}
-            {{ end }}
-          </p>
-          <button type="button" class="pub-figure-toggle" data-pub-figure-toggle aria-expanded="false" aria-controls="{{ $figId }}">Show figure</button>
-        </div>
-        <figure class="pub-figure-panel" id="{{ $figId }}" data-pub-figure-panel hidden>
-          <button
-            type="button"
-            class="pub-figure-img-trigger"
-            data-pub-figure-img
-            data-full-src="{{ $figSrc }}"
-            data-full-alt="{{ $figAlt }}"
-            data-caption="{{ with $figMeta.caption }}{{ . }}{{ end }}"
-            aria-label="View full-size figure"
-          >
-            <img src="{{ $figSrc }}" alt="{{ $figAlt }}" loading="lazy" decoding="async">
+<div id="featured-pub-showcase" class="pub-gallery">
+  {{ range $index, $entry := $selected }}
+    {{ $pub := dict }}
+    {{ with where $pubs "arxiv" $entry.arxiv }}{{ $pub = index . 0 }}{{ end }}
+    {{ $title := replaceRE "\\s*\\(link\\)\\s*" "" ($pub.title | default $entry.title) }}
+    {{ $figure := partial "selected-paper-figure.html" $entry.arxiv }}
+    {{ $id := printf "paper-%s" (replace $entry.arxiv "." "-") }}
+    <article id="{{ $id }}" class="pub-gallery-entry{{ if not $figure }} pub-gallery-entry--text{{ end }}"
+             data-showcase-item data-arxiv="{{ $entry.arxiv }}" data-year="{{ $entry.year }}" aria-labelledby="{{ $id }}-title">
+      <div class="pub-gallery-heading">
+        <h2 class="pub-gallery-title" id="{{ $id }}-title">
+          <a href="https://arxiv.org/abs/{{ $entry.arxiv }}">{{ partial "format-publication-title.html" (dict "title" $title "arxiv" $entry.arxiv) }}</a>
+        </h2>
+        {{ with $entry.highlight_note }}<p class="pub-card-note">{{ . }}</p>{{ end }}
+      </div>
+      {{ with $figure }}
+        {{ $meta := $entry.figure | default dict }}
+        {{ $alt := $meta.alt | default $title }}
+        <figure data-pub-figure-panel class="pub-gallery-figure">
+          <button type="button" class="pub-gallery-plate" data-pub-figure-img
+            data-full-src="{{ . | relURL }}" aria-label="Enlarge figure for {{ $title }}"
+            aria-haspopup="dialog" aria-controls="pub-figure-lightbox">
+            <picture>
+              {{ with $meta.poster }}<source media="(prefers-reduced-motion: reduce)" srcset="{{ . | relURL }}">{{ end }}
+              <img src="{{ . | relURL }}" alt="{{ $alt }}" loading="{{ if lt $index 3 }}eager{{ else }}lazy{{ end }}" decoding="async">
+            </picture>
+            <span class="pub-gallery-zoom" aria-hidden="true">⤢</span>
           </button>
-          {{ with $figMeta.caption }}
-            <figcaption class="pub-figure-caption">{{ . }}</figcaption>
+          {{ with $meta.caption }}
+            <figcaption class="pub-figure-caption">{{ . }}
+              {{ with $meta.credit }}
+                <span class="paper-figure-credit">{{ .author }} · <a href="{{ .source }}">{{ .figure_label }}</a> · <a href="{{ .license_url }}" rel="license">{{ .license }}</a></span>
+              {{ end }}
+            </figcaption>
           {{ end }}
         </figure>
-        {{ else }}
-        <p class="feed-item-title">
-          {{ with $entry.arxiv }}
-            <a href="https://arxiv.org/abs/{{ . }}" target="_blank" rel="noopener">{{ partial "format-publication-title.html" (dict "title" $title "arxiv" $entry.arxiv) }}</a>
-          {{ else }}
-            {{ partial "format-publication-title.html" (dict "title" $title "arxiv" $entry.arxiv) }}
-          {{ end }}
+      {{ end }}
+      <footer class="pub-gallery-source">
+        <p class="pub-gallery-meta">
+          {{ with $entry.year }}<time datetime="{{ . }}">{{ . }}</time>{{ end }}
+          <a href="https://arxiv.org/abs/{{ $entry.arxiv }}">arXiv:{{ $entry.arxiv }}</a>
+          {{ with $pub }}{{ with partial "pub-venue-line.html" . }}
+            {{ $href := $pub.journal_url }}
+            {{ with $pub.doi }}{{ $href = printf "https://doi.org/%s" . }}{{ end }}
+            {{ if $href }}<a href="{{ $href }}">{{ . }}</a>{{ else }}<span>{{ . }}</span>{{ end }}
+          {{ end }}{{ end }}
         </p>
-        {{ end }}
-        {{ if or $entry.arxiv $venueLine }}
-          <p class="feed-item-meta">
-            {{ with $entry.arxiv }}
-              <a class="pub-inline-link" href="https://arxiv.org/abs/{{ . }}" target="_blank" rel="noopener">arXiv:{{ . }}</a>
-            {{ end }}
-            {{ with $venueLine }}
-              {{ if $entry.arxiv }} · {{ end }}
-              {{ if $journalHref }}
-                <a class="pub-inline-link" href="{{ $journalHref }}" target="_blank" rel="noopener">{{ . }}</a>
-              {{ else }}
-                <span>{{ . }}</span>
-              {{ end }}
-            {{ end }}
-          </p>
-        {{ end }}
-      </div>
+      </footer>
     </article>
-  {{ else }}
-    <p class="small">No selected publications configured. Edit <code>data/source/selected_publications.yaml</code>.</p>
   {{ end }}
 </div>
-<div class="gallery-lightbox" id="pub-figure-lightbox" hidden>
-  <button type="button" class="gallery-lightbox-backdrop" id="pub-figure-lightbox-backdrop" aria-label="Close full image"></button>
-  <figure class="gallery-lightbox-panel">
-    <button type="button" class="gallery-lightbox-close" id="pub-figure-lightbox-close" aria-label="Close">×</button>
-    <img class="gallery-lightbox-img" id="pub-figure-lightbox-img" alt="">
-    <figcaption class="gallery-lightbox-caption" id="pub-figure-lightbox-caption"></figcaption>
+<dialog class="paper-dialog" id="pub-figure-lightbox" aria-labelledby="pub-dialog-title">
+  <header>
+    <h2 id="pub-dialog-title"></h2>
+    <button type="button" id="pub-figure-lightbox-close" aria-label="Close figure" autofocus>Close</button>
+  </header>
+  <figure>
+    <img id="pub-figure-lightbox-img" alt="">
+    <figcaption id="pub-figure-lightbox-caption"></figcaption>
   </figure>
-</div>
+  <a class="selected-figure-original" target="_blank" rel="noopener">Full-size image</a>
+</dialog>

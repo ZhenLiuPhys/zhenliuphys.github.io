@@ -1,0 +1,17 @@
+{{ define "page-styles" }}
+{{ with resources.Get "css/selected-gallery.css" }}<link rel="stylesheet" href="{{ (. | minify).RelPermalink }}">{{ end }}
+{{ end }}
+
+{{ define "main" }}
+<section class="container section-header">
+  <h1>{{ .Title }}</h1>
+  <a class="pub-inline-link" href="{{ "publications/" | relURL }}">Full bibliography</a>
+</section>
+<section class="container pub-gallery-container" aria-label="Selected research papers">
+  {{ partial "featured-publications.html" . }}
+</section>
+{{ end }}
+
+{{ define "footer-scripts" }}
+<script src="{{ "js/featured-pubs-showcase.js" | relURL }}" defer></script>
+{{ end }}

@@ -20,13 +20,7 @@
     </a>
 
     <nav class="nav-desktop" aria-label="Primary">
-      {{ range $primary }}
-        {{ $href := partial "rel-internal.html" (dict "href" .url) }}
-        {{ $classes := slice }}
-        {{ with .class }}{{ $classes = $classes | append . }}{{ end }}
-        {{ if or (and $page.IsHome (eq .url "/")) (eq $page.RelPermalink $href) }}{{ $classes = $classes | append "is-active" }}{{ end }}
-        <a href="{{ $href }}"{{ with $classes }} class="{{ delimit . " " }}"{{ end }}>{{ if eq .class "nav-het" }}<span class="nav-het-umn">UMN</span>-<span class="nav-het-het">HET</span> History{{ else }}{{ .name }}{{ end }}</a>
-      {{ end }}
+      {{ partial "nav-items.html" (dict "items" $primary "page" $page) }}
     </nav>
 
     <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="nav-mobile" aria-label="Open menu">
@@ -35,17 +29,8 @@
   </div>
 
   <nav id="nav-mobile" class="nav-mobile" aria-label="Mobile" hidden>
-    {{ range $primary }}
-      {{ $href := partial "rel-internal.html" (dict "href" .url) }}
-      {{ $classes := slice }}
-      {{ with .class }}{{ $classes = $classes | append . }}{{ end }}
-      {{ if or (and $page.IsHome (eq .url "/")) (eq $page.RelPermalink $href) }}{{ $classes = $classes | append "is-active" }}{{ end }}
-      <a href="{{ $href }}"{{ with $classes }} class="{{ delimit . " " }}"{{ end }}>{{ if eq .class "nav-het" }}<span class="nav-het-umn">UMN</span>-<span class="nav-het-het">HET</span> History{{ else }}{{ .name }}{{ end }}</a>
-    {{ end }}
+    {{ partial "nav-items.html" (dict "items" $primary "page" $page) }}
     <p class="nav-mobile-label">More</p>
-    {{ range $secondary }}
-      {{ $href := partial "rel-internal.html" (dict "href" .url) }}
-      <a href="{{ $href }}"{{ if eq $page.RelPermalink $href }} class="is-active"{{ end }}>{{ .name }}</a>
-    {{ end }}
+    {{ partial "nav-items.html" (dict "items" $secondary "page" $page) }}
   </nav>
 </header>

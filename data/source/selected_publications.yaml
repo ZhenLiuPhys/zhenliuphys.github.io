@@ -1,8 +1,6 @@
-# Selected publications (reverse chronological, newest first). Homepage showcase via
-# layouts/partials/featured-publications.html (year, linked title, arXiv, journal).
-# topic, theme_ids, and highlight_note are curation metadata for /publications/ cards.
-# Homepage figures: drop static/images/plots/{arxiv}.gif (preferred) or .png/.webp/.jpg/.svg; optional
-# figure: block below for caption and alt only.
+# Curated papers for /publications/selected/. Each highlight_note appears with its paper.
+# Optional figures live in static/images/plots/ under the arXiv ID. The figure block
+# provides descriptive alt text and the caption.
 - arxiv: "2611.35092"
   title: "An Emergent Variance Scale in Learned Representations of QCD Jets"
   year: 2026
@@ -21,10 +19,16 @@
   theme_ids: ["amplitudes-bsm"]
   highlight_note: "Training-free AmpZip simplification of massless spinor-helicity amplitudes."
   figure:
-    alt: "AmpZip UI simplifying a scrambled six-point spinor-helicity amplitude"
+    alt: "AmpZip displays the identities used to simplify a six-point spinor-helicity expression."
+    poster: "images/selected/2611.10115.png"
     caption: |
-      AmpZip local UI on a six-point scrambled example: greedy best-first search
-      compresses a long spinor-helicity expression with an auditable rewrite trail.
+      AmpZip reduces a scrambled six-point expression from 14 numerator terms to one in six rewrites.
+    credit:
+      author: "Yifan Fei and Zhen Liu"
+      figure_label: "AmpZip demo"
+      source: "https://github.com/AmpLens/AmpLens#ampzip-in-action"
+      license: "MIT"
+      license_url: "https://github.com/AmpLens/AmpLens/blob/main/LICENSE"
 - arxiv: "2611.26844"
   title: "Unstable particle collisions in space and time"
   year: 2026
@@ -42,6 +46,8 @@
   topic: higgs
   theme_ids: ["muon-colliders"]
   highlight_note: "Higgs-sector signals with rich final-state structure at future colliders."
+  figure:
+    alt: "Bars compare the projected LHC reach in multi-Higgs and other channels for heavy scalar, fermion and vector models."
 - arxiv: "2412.14115"
   title: "Muon Colliders and the Neutrino Slice"
   year: 2024
@@ -49,16 +55,18 @@
   theme_ids: ["muon-colliders"]
   highlight_note: "Neutrino-induced backgrounds and the neutrino-slice framework at muon colliders."
   figure:
-    alt: "Neutrino-slice geometry at a high-energy muon collider"
+    alt: "Radial and top-down detector maps of annual neutrino interactions from muon decays at a 10 TeV muon collider"
     caption: |
-      Schematic of the neutrino-slice geometry at a high-energy muon collider,
-      highlighting forward muon detection and associated systematic budgets.
+      Expected neutrino interactions in one year at a 10 TeV muon collider, shown in radial
+      and top-down views of the detector. The radial view shows the thin neutrino slice.
 - arxiv: "2403.15538"
   title: "Momentum shift and on-shell constructible massive amplitudes"
   year: 2024
   topic: amplitudes
   theme_ids: ["amplitudes-bsm"]
   highlight_note: "Momentum-shift framework for on-shell constructible massive amplitudes."
+  figure:
+    alt: "A five-particle scattering amplitude is decomposed into diagrams for its different factorization channels."
 - arxiv: "2301.11512"
   title: "New Exclusion Limit for Dark Photons from an SRF Cavity-Based Search (Dark SRF)"
   year: 2023
@@ -66,7 +74,7 @@
   theme_ids: ["dark-sector"]
   highlight_note: "SRF cavity search setting a new exclusion limit on dark photons (Dark SRF)."
   figure:
-    alt: "Dark photon exclusion limit from the Dark SRF cavity search"
+    alt: "Dark SRF pathfinder limit on kinetic mixing versus dark-photon mass, compared with earlier bounds"
     caption: |
       Exclusion region for dark photons from the superconducting RF cavity search (Dark SRF).
 - arxiv: "2306.00079"
@@ -75,42 +83,64 @@
   topic: bsm
   theme_ids: ["amplitudes-bsm"]
   highlight_note: "Guide to distinguishing colored resonance signals and final-state topologies at hadron colliders."
+  figure:
+    alt: "Relative strengths of six jet-radiation interference patterns for different resonance color representations."
 - arxiv: "2207.08448"
   title: "First constraints on Heavy QCD Axions with a Liquid Argon Time Projection Chamber using the ArgoNeuT Experiment"
   year: 2022
   topic: axions
   theme_ids: ["dark-sector"]
   highlight_note: "First heavy QCD axion limits with ArgoNeuT liquid-argon TPC data."
+  figure:
+    alt: "Exclusion contours for inverse axion decay constant versus axion mass. Solid and dashed black lines show the two lepton-coupling benchmarks."
+    caption: "ArgoNeuT’s 95% confidence limits for two axion–lepton couplings are shown in black, alongside earlier bounds from NA48 and LHCb."
+    credit:
+      author: "ArgoNeuT Collaboration"
+      figure_label: "Fig. 4"
+      source: "https://arxiv.org/pdf/2207.08448v3#page=5"
+      license: "CC BY 4.0"
+      license_url: "https://creativecommons.org/licenses/by/4.0/"
 - arxiv: "2104.00638"
   title: "A New Approach to Electroweak Symmetry Non-Restoration"
   year: 2021
   topic: bsm
   theme_ids: ["amplitudes-bsm"]
   highlight_note: "Electroweak symmetry non-restoration in a new effective-theory framework."
+  figure:
+    alt: "Higgs and inert-field values at the global minimum versus temperature, with three alternative thermal histories."
 - arxiv: "2009.11287"
   title: "WIMPs at High Energy Muon Colliders"
   year: 2020
   topic: dark_sector
   theme_ids: ["muon-colliders", "dark-sector"]
   highlight_note: "WIMP phenomenology at high-energy muon colliders."
+  figure:
+    alt: "Animated comparison of projected muon-collider discovery reach for dark-matter multiplets and their thermal targets."
+    poster: "images/plots/2009.11287.png"
 - arxiv: "1911.12364"
   title: "The High Quality QCD Axion and the LHC"
   year: 2019
   topic: axions
   theme_ids: ["dark-sector"]
   highlight_note: "High-quality QCD axion signatures and LHC discovery prospects."
+  figure:
+    alt: "A displaced vertex and three charged tracks in transverse and longitudinal views, with angles and distances marked."
 - arxiv: "1911.07996"
   title: "Improved Limits on Millicharged Particles Using the ArgoNeuT Experiment at Fermilab"
   year: 2019
   topic: dark_sector
   theme_ids: ["dark-sector"]
   highlight_note: "New millicharged-particle limits from the ArgoNeuT experiment at Fermilab."
+  figure:
+    alt: "The ArgoNeuT limit on electric charge versus particle mass, with earlier limits shaded."
 - arxiv: "1908.04797"
   title: "Ultralight Dark Matter Detection with Mechanical Quantum Sensors"
   year: 2019
   topic: dark_sector
   theme_ids: ["dark-sector"]
   highlight_note: "Mechanical quantum sensors for ultralight dark matter detection."
+  figure:
+    alt: "Projected sensitivity of a single mechanical force sensor to the B−L coupling versus dark-matter mass for two scan strategies."
 - arxiv: "1805.05957"
   title: "Long-lived particles at the LHC: catching them in time"
   year: 2018
@@ -127,57 +157,78 @@
   topic: higgs
   theme_ids: ["muon-colliders"]
   highlight_note: "Interference effects in h→γγ and constraints on the Higgs total width."
+  figure:
+    alt: "A diphoton resonance line shape and its signal–background interference terms near the Higgs mass."
 - arxiv: "1612.09284"
   title: "Exotic decays of the 125 GeV Higgs boson at future e^+e^- colliders"
   year: 2016
   topic: higgs
   theme_ids: ["muon-colliders"]
   highlight_note: "Exotic 125 GeV Higgs decays at future e⁺e⁻ colliders."
+  figure:
+    alt: "Projected upper limits on exotic Higgs branching fractions in several decay channels at the HL-LHC, CEPC, ILC and FCC-ee."
 - arxiv: "1608.07282"
   title: "Challenges and opportunities for heavy scalar searches in the ttbar channel at the LHC"
   year: 2016
   topic: bsm
   theme_ids: ["amplitudes-bsm"]
   highlight_note: "Heavy scalar searches in tt̄ at the LHC: challenges and opportunities."
+  figure:
+    alt: "Predicted peak–dip structures in the top-pair invariant-mass distribution for different heavy scalar masses."
 - arxiv: "1506.06736"
   title: "A W^ boson near 2 TeV: predictions for Run 2 of the LHC"
   year: 2015
   topic: bsm
   theme_ids: ["amplitudes-bsm"]
   highlight_note: "Heavy W′ boson near 2 TeV and Run 2 LHC discovery prospects."
+  figure:
+    alt: "Predicted cross sections in several final states versus neutral resonance mass at the 13 TeV LHC."
 - arxiv: "1503.05923"
   title: "The Fate of Long-Lived Superparticles with Hadronic Decays after LHC Run 1"
   year: 2015
   topic: bsm
   theme_ids: ["amplitudes-bsm"]
   highlight_note: "Post–Run 1 LHC constraints on long-lived superparticles with hadronic decays."
+  figure:
+    alt: "LHC search exclusions in the stop mass and decay length plane, spanning prompt to detector-stable particles."
 - arxiv: "1406.1181"
   title: "Light Neutralino Dark Matter: Direct/Indirect Detection and Collider Searches"
   year: 2014
   topic: bsm
   theme_ids: ["dark-sector", "amplitudes-bsm"]
   highlight_note: "Light neutralino dark matter across direct, indirect, and collider probes."
+  figure:
+    alt: "Neutralino parameter points in the plane of dark-matter mass and spin-independent proton scattering cross section."
 - arxiv: "1311.7155"
   title: "Potential Precision on Higgs Couplings and Total Width at the ILC"
   year: 2013
   topic: higgs
   theme_ids: ["muon-colliders"]
   highlight_note: "Precision projections for Higgs couplings and total width at the ILC."
+  figure:
+    alt: "Projected relative uncertainties on the Higgs width and couplings for three combinations of lepton and hadron collider data."
 - arxiv: "1303.3040"
   title: "Dark Matter and Higgs Bosons in the MSSM"
   year: 2013
   topic: higgs
   theme_ids: ["dark-sector", "amplitudes-bsm"]
   highlight_note: "Interplay of MSSM Higgs bosons and dark matter across collider and direct-detection probes."
+  figure:
+    alt: "Neutralino–proton scattering cross sections versus neutralino mass with direct-detection limits and model points."
 - arxiv: "1210.7803"
   title: "Potential precision of a direct measurement of the Higgs boson total width at a muon collider"
   year: 2012
   topic: higgs
   theme_ids: ["muon-colliders"]
   highlight_note: "Direct Higgs total-width measurement reach at a muon collider."
+  figure:
+    alt: "Animated center-of-mass energy scan across the Higgs resonance at a muon collider."
+    poster: "images/selected/1210.7803.png"
 - arxiv: "1010.4309"
   title: "Colored Resonant Signals at the LHC: Largest Rate and Simplest Topology"
   year: 2010
   topic: bsm
   theme_ids: ["amplitudes-bsm"]
   highlight_note: "Benchmark colored resonance signatures with largest LHC rates in the simplest topology."
+  figure:
+    alt: "Production curves for a color-octet scalar versus its mass at the 7 and 14 TeV LHC."

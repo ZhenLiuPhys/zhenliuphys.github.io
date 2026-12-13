@@ -1,0 +1,22 @@
+<section class="research-panorama" aria-labelledby="research-panorama-title">
+  <div class="container research-inner">
+    <h2 id="research-panorama-title">Research in figures</h2>
+    <div class="figure-strip">
+      {{ range .works }}
+        {{ partial "research-figure-button.html" . }}
+      {{ end }}
+    </div>
+  </div>
+</section>
+<dialog id="research-figure-dialog" aria-labelledby="research-figure-title">
+  <div class="figure-dialog-head">
+    <h2 id="research-figure-title"></h2>
+    <button type="button" data-close-figure aria-label="Close figure" autofocus>Close</button>
+  </div>
+  <div class="figure-dialog-art"><img id="research-figure-full" alt=""></div>
+  <div class="figure-dialog-copy">
+    <p data-figure-caption></p>
+    <p data-figure-authors></p>
+    <p class="figure-dialog-sources"><span data-figure-source></span><a data-figure-paper hidden></a><a data-figure-credit hidden></a><span class="figure-extra-sources"></span><a data-original-image target="_blank" rel="noopener">Full-size image</a></p>
+  </div>
+</dialog>

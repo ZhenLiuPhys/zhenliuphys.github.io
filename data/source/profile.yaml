@@ -6,16 +6,15 @@ email:
 office_phone: "(612) 624-9079"
 address: "116 Church Street S.E., Minneapolis, MN 55455"
 hero_lead: >-
-  I am an Associate Professor of Physics at the
-  <a href="https://cse.umn.edu/physics">University of Minnesota</a>, where I joined
-  the faculty in 2020, and a 2024 Sloan Research Fellow. Before that I was a postdoc
-  at the Maryland Center for Fundamental Physics (2018–2020) and a research associate
-  in the <a href="https://theory.fnal.gov/">Fermilab theory group</a> (2015–2018),
-  after a PhD at the
-  <a href="https://www.physicsandastronomy.pitt.edu/">University of Pittsburgh</a>.
-  My group works on collider phenomenology at the LHC and future machines (CEPC, FCC,
-  and a muon collider), on scattering amplitudes, and on dark sectors that quantum
-  sensors can reach. Lately we are bringing machine learning to jets and amplitudes.
+  I joined the <a href="https://cse.umn.edu/physics">University of Minnesota</a> in 2020
+  and am a 2024 Sloan Research Fellow. Before Minnesota, I was a postdoc at Maryland
+  and a research associate in the <a href="https://theory.fnal.gov/">Fermilab theory group</a>,
+  after a PhD at the <a href="https://www.physicsandastronomy.pitt.edu/">University of Pittsburgh</a>.
+hero_research: >-
+  I’m a theoretical particle physicist. Higgs physics and the search for new
+  particles at colliders are the foundation of my work. My group also studies
+  how quantum sensors can detect dark matter and how scattering amplitudes can
+  be built from simpler interactions.
 hero_chips:
   - "Theoretical Particle Physics"
   - "Collider Phenomenology"

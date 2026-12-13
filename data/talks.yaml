@@ -1,12 +1,11 @@
 - id: talk-lecture-sw-001-scheduled-dark-sectors-fifth-forces-and-new-physics-models-and-motivations-2027-joint-ictp-saifr
-  title: Dark sectors, Fifth Forces, and New Physics Models and Motivations 2027 Joint
-    ICTP-SAIFR / MITP Theory
+  title: Dark sectors, Fifth Forces, and New Physics Models and Motivations
   year: 2027
   date: '2027-09-01'
-  event: Summer School ``Quantum Sensors for Fundamental Physics'', Sao Paulo, Brazil,
-    Sept. 2027
+  event: 2027 Joint ICTP-SAIFR / MITP Theory Summer School “Quantum Sensors for Fundamental
+    Physics”, São Paulo, Brazil, Sept. 2027
   host: ''
-  location: ''
+  location: São Paulo, Brazil
   talk_type: talk
   slides_url: ''
   video_url: ''
@@ -15,11 +14,12 @@
     2027 Joint ICTP-SAIFR / MITP Theory Summer School ``Quantum Sensors for Fundamental
     Physics'', Sao Paulo, Brazil, Sept. 2027
   date_display: September 2027
-  venue: Summer School ``Quantum Sensors for Fundamental Physics'', Sao Paulo, Brazil
+  venue: 2027 Joint ICTP-SAIFR / MITP Theory Summer School “Quantum Sensors for Fundamental
+    Physics”
   category: lecture
   scheduled: true
-  event_display: Summer School ``Quantum Sensors for Fundamental Physics'', Sao Paulo,
-    Brazil · September 2027
+  event_display: 2027 Joint ICTP-SAIFR / MITP Theory Summer School “Quantum Sensors for
+    Fundamental Physics” · São Paulo, Brazil · September 2027
   placeholder: false
 - id: talk-l6-001-scheduled-muon-collider-neutrinos
   title: Muon Collider Neutrinos

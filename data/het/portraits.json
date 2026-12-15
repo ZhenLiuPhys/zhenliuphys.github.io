@@ -1,0 +1,30 @@
+{
+  "keith-olive": { "file": "faculty-olive.jpg" },
+  "mikhail-shifman": { "file": "faculty-shifman.jpg" },
+  "tony-gherghetta": { "file": "faculty-gherghetta.jpg" },
+  "maxim-pospelov": { "file": "faculty-pospelov.jpg" },
+  "zhen-liu": { "file": "faculty-liu.jpg" },
+  "serge-rudaz": { "file": "faculty-rudaz.jpg" },
+  "thomas-f-tom-walsh": { "file": "faculty-walsh.jpg" },
+  "arkady-vainshtein": { "file": "faculty-vainshtein.jpg" },
+  "larry-mclerran": { "file": "faculty-mclerran.jpg" },
+  "jonathan-l-rosner": {
+    "file": "portraits/jonathan-l-rosner.webp",
+    "credit": "HRRosner",
+    "source": "https://commons.wikimedia.org/wiki/File:JonathanLRosner.png",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "michele-maggiore": {
+    "file": "portraits/michele-maggiore.webp",
+    "credit": "© Université de Genève, 2026",
+    "source": "https://phototheque.unige.ch/unige:192374"
+  },
+  "william-a-bardeen": {
+    "file": "portraits/william-a-bardeen.gif",
+    "credit": "Pertin",
+    "source": "https://commons.wikimedia.org/wiki/File:WilliamABardeen.gif",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+}

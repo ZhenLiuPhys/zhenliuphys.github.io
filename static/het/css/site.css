@@ -129,3 +129,60 @@
 .university-line span{margin-left:.75em}
 .university-line .home-link{color:white;text-decoration:none;white-space:nowrap}
 .university-line .home-link:hover{color:#f3dfa6;text-decoration:underline}
+
+/* Roster portraits and contributions in expanded entries. */
+.roster-portrait {
+  margin: 0;
+  min-width: 0;
+}
+.roster-portrait figcaption {
+  display: grid;
+  gap: 3px;
+  margin-top: 7px;
+  font-size: .75rem;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+.roster-portrait figcaption a {
+  color: var(--muted);
+  text-decoration-color: var(--line);
+  text-underline-offset: 2px;
+}
+.portrait-invitation {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  background: #f5f3ef;
+  font-size: .8125rem;
+  line-height: 1.4;
+  text-align: center;
+  text-decoration-color: #baaba6;
+}
+.portrait-invitation:hover,
+.portrait-invitation:focus-visible {
+  border-color: var(--maroon);
+  text-decoration-color: currentColor;
+}
+.portrait-silhouette {
+  display: grid;
+  justify-items: center;
+  gap: 4px;
+  color: #c9c1b8;
+}
+.portrait-silhouette::before,
+.portrait-silhouette::after {
+  content: "";
+  background: currentColor;
+}
+.portrait-silhouette::before {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+}
+.portrait-silhouette::after {
+  width: 56px;
+  height: 24px;
+  border-radius: 50% 50% 10% 10% / 85% 85% 15% 15%;
+}

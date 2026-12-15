@@ -1,14 +1,33 @@
 {{ $p := .person }}
-{{ $photos := dict "Keith Olive" "olive" "Mikhail Shifman" "shifman" "Tony Gherghetta" "gherghetta" "Maxim Pospelov" "pospelov" "Serge Rudaz" "rudaz" "Arkady Vainshtein" "vainshtein" "Thomas F. (Tom) Walsh" "walsh" "Zhen Liu" "liu" "Larry McLerran" "mclerran" }}
-{{ $photo := printf "het/images/faculty-%s.jpg" (index $photos $p.name | default "none") }}
-{{ $hasPhoto := fileExists (printf "static/%s" $photo) }}
+{{ $portrait := index hugo.Data.het.portraits $p.slug }}
 <details class="directory-row" id="{{ $p.slug }}" data-name="{{ $p.name }}" data-role="{{ $p.role }}" data-episodes="{{ $p.episodes | jsonify }}" data-start="{{ $p.start }}" data-end="{{ $p.end }}" data-current="{{ $p.current }}" data-status="{{ $p.appointmentStatus }}">
   {{ $roles := slice $p.role }}{{ range $p.episodes }}{{ $roles = $roles | append .role }}{{ end }}
   <summary><span class="person-name">{{ $p.name }}</span><span class="role-label">{{ delimit (uniq $roles) " · " }}{{ if eq $p.appointmentStatus "emeritus" }} · Emeritus{{ else if eq $p.appointmentStatus "deceased" }} · In memoriam{{ end }}</span><span class="period-label">{{ $p.period }}</span><span class="expand-mark" aria-hidden="true">+</span></summary>
-  <div class="person-details {{ if $hasPhoto }}has-photo{{ end }}">
-    {{ if $hasPhoto }}<img class="detail-portrait" src="{{ $photo | relURL }}" alt="{{ $p.name }}" loading="lazy" width="120" height="150">{{ end }}
+  <div class="person-details has-photo">
+    {{ with $portrait }}
+      {{ $src := printf "het/images/%s" .file }}
+      {{ if not (fileExists (printf "static/%s" $src)) }}{{ errorf "Missing portrait for %s (%s)" $p.name $src }}{{ end }}
+      <figure class="roster-portrait">
+        <img class="detail-portrait" src="{{ $src | relURL }}" alt="{{ $p.name }}" loading="lazy" width="110" height="140">
+        {{ if .credit }}
+          <figcaption>
+            <a href="{{ .source }}">{{ .credit }}</a>
+            {{ with .license }}<a href="{{ $portrait.licenseUrl }}">{{ . }}</a>{{ end }}
+          </figcaption>
+        {{ end }}
+      </figure>
+    {{ else }}
+      {{ $subject := replace (printf "Minnesota HET portrait of %s" $p.name | urlquery) "+" "%20" }}
+      <a class="detail-portrait portrait-invitation" href="{{ printf "mailto:zliuphys@umn.edu?subject=%s" $subject }}">
+        <span class="portrait-silhouette" aria-hidden="true"></span>
+        <span>Share a photo<span class="sr-only"> of {{ $p.name }} by email</span></span>
+      </a>
+    {{ end }}
     <div class="person-biography">
-      <p class="detail-label">At Minnesota</p><p>{{ $p.period }}</p>{{ with $p.periodNote }}<p class="period-note">{{ . }}</p>{{ end }}{{ with $p.title }}<p>{{ . }}</p>{{ end }}{{ with $p.topics }}<p>{{ . }}</p>{{ end }}
+      <p class="detail-label">At Minnesota</p><p>{{ $p.period }}</p>
+      {{ with $p.periodNote }}<p class="period-note">{{ . }}</p>{{ end }}
+      {{ with $p.title }}{{ if ne (lower $p.period) (printf "current %s" (lower .)) }}<p>{{ . }}</p>{{ end }}{{ end }}
+      {{ with $p.topics }}<p>{{ . }}</p>{{ end }}
       {{ with $p.careers }}
       {{ $firstPositions := slice }}
       {{ range . }}

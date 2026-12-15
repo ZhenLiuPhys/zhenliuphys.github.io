@@ -75,8 +75,7 @@
         }
       ],
       "current": true,
-      "appointmentStatus": "current",
-      "periodNote": "Joined Minnesota as Assistant Professor in 2002, became Associate Professor in 2006, and returned as Professor in 2013."
+      "appointmentStatus": "current"
     },
     {
       "slug": "maxim-pospelov",
@@ -304,19 +303,9 @@
       "profile": "https://phys.washington.edu/people/larry-mclerran",
       "careers": [
         {
-          "label": "Brookhaven appointments",
-          "position": "Senior Scientist and Nuclear Theory Group Leader, Brookhaven National Laboratory (1999–2004); Senior Scientist and Theory Group Leader, RIKEN BNL Research Center (2003–2016)",
-          "asOf": "December 2026"
-        },
-        {
-          "label": "University of Washington appointments",
-          "position": "Director, Institute for Nuclear Theory (2016–2022); Professor of Physics and INT Senior Fellow (2016–2024)",
-          "asOf": "December 2026"
-        },
-        {
           "label": "Current position",
-          "position": "Professor and Senior Fellow Emeritus, University of Washington (2024–present)",
-          "asOf": "December 2026"
+          "position": "Professor Emeritus, University of Washington (since 2024)",
+          "source": "https://phys.washington.edu/people/larry-mclerran"
         }
       ],
       "current": false,
@@ -329,7 +318,7 @@
           "ongoing": false
         }
       ],
-      "title": "Professor; TPI member (1989–2000), Director (1989–1992), Acting Associate Director (1988–1989)"
+      "title": "Professor"
     },
     {
       "slug": "arkady-vainshtein",

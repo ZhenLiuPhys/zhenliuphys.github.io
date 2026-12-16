@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "people": [
     {
       "slug": "keith-olive",
@@ -596,6 +596,33 @@
           "start": 2023,
           "end": 2026,
           "ongoing": false
+        }
+      ]
+    },
+    {
+      "slug": "shi-chen",
+      "name": "Shi Chen",
+      "role": "Postdoc",
+      "period": "2023–2026",
+      "start": 2023,
+      "end": 2026,
+      "atMinnesota": false,
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Postdoc",
+          "start": 2023,
+          "end": 2026,
+          "ongoing": false
+        }
+      ],
+      "profile": "https://inspirehep.net/authors/1863264",
+      "careers": [
+        {
+          "label": "First position after UMN",
+          "position": "Postdoctoral researcher, University of California San Diego (2026)",
+          "source": "https://inspirehep.net/authors/1863264"
         }
       ]
     },
@@ -4661,18 +4688,17 @@
       "start": 1975,
       "end": 1981,
       "atMinnesota": false,
-      "profile": "https://science.aws.science.psu.edu/physics/people/rq9",
+      "profile": "https://sites.psu.edu/richardrobinett/",
       "title": "PhD alumnus",
       "careers": [
         {
           "label": "First position after UMN",
-          "position": "Research Associate, University of Wisconsin–Madison",
-          "asOf": "1981",
+          "position": "Research Associate, University of Wisconsin–Madison (1981–1983)",
           "source": "https://bpb-us-e1.wpmucdn.com/sites.psu.edu/dist/8/194096/files/2025/04/LaTex_Robinett_CV_2025.pdf"
         },
         {
           "label": "Current position",
-          "position": "Professor Emeritus of Physics, Penn State",
+          "position": "Professor Emeritus of Physics, Penn State (since 2023)",
           "source": "https://cpest.psu.edu/people/"
         }
       ],
@@ -4686,6 +4712,30 @@
           "ongoing": false
         }
       ]
+    },
+    {
+      "slug": "emmanuel-haqq",
+      "name": "Emmanuel Haqq",
+      "role": "Student",
+      "period": "Documented 1979–1980",
+      "start": null,
+      "end": null,
+      "atMinnesota": false,
+      "current": false,
+      "appointmentStatus": "former",
+      "episodes": [
+        {
+          "role": "Student",
+          "start": 1979,
+          "end": null,
+          "latestYear": 1980,
+          "endUnknown": true,
+          "ongoing": false
+        }
+      ],
+      "title": "Graduate student",
+      "periodNote": "Worked with Hiroshi Suura on pion structure. PhD year unconfirmed.",
+      "profile": ""
     },
     {
       "slug": "john-b-babcock",

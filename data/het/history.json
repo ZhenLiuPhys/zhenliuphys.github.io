@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-16",
   "firstYear": 1985,
   "lastYear": 2026,
   "maxCount": 14,
@@ -1468,7 +1468,7 @@
       "year": 2023,
       "faculty": 6,
       "facultyMax": 8,
-      "postdocs": 8,
+      "postdocs": 9,
       "students": 8,
       "estimatedPostdocs": 0,
       "estimatedStudents": 1,
@@ -1488,6 +1488,7 @@
           "gongjun-choi",
           "robert-mcgehee",
           "wenqi-ke",
+          "shi-chen",
           "saarik-kalia",
           "anupam-ray",
           "kunfeng-lyu",
@@ -1507,6 +1508,45 @@
     },
     {
       "year": 2024,
+      "faculty": 6,
+      "facultyMax": 8,
+      "postdocs": 6,
+      "students": 8,
+      "estimatedPostdocs": 0,
+      "estimatedStudents": 0,
+      "members": {
+        "faculty": [
+          "keith-olive",
+          "mikhail-shifman",
+          "tony-gherghetta",
+          "maxim-pospelov",
+          "zhen-liu",
+          "serge-rudaz",
+          "thomas-f-tom-walsh",
+          "arkady-vainshtein"
+        ],
+        "postdocs": [
+          "evgenii-ievlev",
+          "gongjun-choi",
+          "robert-mcgehee",
+          "wenqi-ke",
+          "shi-chen",
+          "saarik-kalia"
+        ],
+        "students": [
+          "alexander-clarke",
+          "samya-roychowdhury",
+          "stephen-henrich",
+          "arpon-paul",
+          "ishmam-mahbub",
+          "peiran-li",
+          "ravneet-bedi",
+          "ting-gao"
+        ]
+      }
+    },
+    {
+      "year": 2025,
       "faculty": 6,
       "facultyMax": 8,
       "postdocs": 5,
@@ -1529,44 +1569,7 @@
           "gongjun-choi",
           "robert-mcgehee",
           "wenqi-ke",
-          "saarik-kalia"
-        ],
-        "students": [
-          "alexander-clarke",
-          "samya-roychowdhury",
-          "stephen-henrich",
-          "arpon-paul",
-          "ishmam-mahbub",
-          "peiran-li",
-          "ravneet-bedi",
-          "ting-gao"
-        ]
-      }
-    },
-    {
-      "year": 2025,
-      "faculty": 6,
-      "facultyMax": 8,
-      "postdocs": 4,
-      "students": 8,
-      "estimatedPostdocs": 0,
-      "estimatedStudents": 0,
-      "members": {
-        "faculty": [
-          "keith-olive",
-          "mikhail-shifman",
-          "tony-gherghetta",
-          "maxim-pospelov",
-          "zhen-liu",
-          "serge-rudaz",
-          "thomas-f-tom-walsh",
-          "arkady-vainshtein"
-        ],
-        "postdocs": [
-          "evgenii-ievlev",
-          "gongjun-choi",
-          "robert-mcgehee",
-          "wenqi-ke"
+          "shi-chen"
         ],
         "students": [
           "zong-en-chen",

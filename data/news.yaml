@@ -1,4 +1,13 @@
 - date: "2026-12"
+  text: >-
+    With Zong-En Chen and Ishmam Mahbub, I developed a new algorithm for constructing
+    massive and massless tree-level scattering amplitudes. We bypass the deformation
+    equations for the pole locations, simplifying calculations with massive particles.
+    Varying the order in which we match factorization channels generates many equivalent
+    expressions. AI/ML could help us discover the most compact ones.
+  url: "https://arxiv.org/abs/2612.19253"
+  pinned: true
+- date: "2026-12"
   text: "New machine-learning study with local UMN colleagues finds a surprising emergent variance scale in unsupervised representations of QCD jets."
   url: "https://arxiv.org/abs/2611.35092"
   pinned: true

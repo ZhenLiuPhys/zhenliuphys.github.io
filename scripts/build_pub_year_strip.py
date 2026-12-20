@@ -19,7 +19,7 @@ SCHOLAR_PATH = ROOT / "data" / "source" / "scholar_citations.yaml"
 OUT_PATH = ROOT / "layouts" / "partials" / "pub-year-strip.html"
 
 SECTIONS = (
-    ("refereed_journals", "refereed", "Refereed", "#17567E"),
+    ("refereed_journals", "refereed", "Papers", "#17567E"),
     ("other_publications_editor", "editor", "Editor", "#EB7E6E"),
     ("other_publications_contributor", "contributor", "Contributor", "#FFB838"),
 )
@@ -152,7 +152,7 @@ def svg(rows: list[dict], annual_years: set[int]) -> str:
                 f'<rect x="{sx:.2f}" y="{PLOT_B - h:.2f}" width="{stick_w:.2f}" height="{h:.2f}" fill="{stick_colors[key]}"/>'
             )
         tip = (
-            f"{row['year']}: {row['refereed']} refereed, {row['editor']} editor, "
+            f"{row['year']}: {row['refereed']} papers, {row['editor']} editor, "
             f"{row['contributor']} contributor. citations (annual) {row['received']:,}. "
             f"citations (cumulative) {row['cumulative']:,}."
         )
@@ -189,10 +189,10 @@ def main() -> None:
 <figure class="pub-year-strip">
   <svg viewBox="0 0 {W} {H}" role="img" aria-labelledby="pub-year-strip-title pub-year-strip-desc">
     <title id="pub-year-strip-title">Publications and Google Scholar citations by year</title>
-    <desc id="pub-year-strip-desc">Thick bars count refereed papers and thin sticks count editor and contributor papers, from {rows[0]["year"]} to {rows[-1]["year"]}. The burgundy line is Google Scholar citations (annual). The teal line is citations (cumulative), {total:,} as of {label}. The two lines use separate scales. The latest year is year to date.</desc>
+    <desc id="pub-year-strip-desc">Thick bars count journal articles and preprints. Thin bars count editor and contributor papers from {rows[0]["year"]} to {rows[-1]["year"]}. The burgundy line is Google Scholar citations (annual). The teal line is citations (cumulative), {total:,} as of {label}. The two lines use separate scales. The latest year is year to date.</desc>
     {body}
   </svg>
-  <figcaption>Thick bars are refereed papers; thin sticks are editor and contributor papers. Burgundy is Google Scholar citations (annual), and teal is citations (cumulative), {total:,} as of {label}. The lines use separate scales, marked at the top right. 2026 is the year to date.</figcaption>
+  <figcaption>Thick bars count journal articles and preprints. Thin bars count editor and contributor papers. Burgundy is Google Scholar citations (annual), and teal is citations (cumulative), {total:,} as of {label}. The lines use separate scales, marked at the top right. 2026 is the year to date.</figcaption>
 </figure>
 """
     OUT_PATH.write_text(html, encoding="utf-8")

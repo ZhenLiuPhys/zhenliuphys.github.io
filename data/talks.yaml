@@ -40,6 +40,34 @@
   scheduled: true
   event_display: CERN Neutrino Platform Pheno Week 2027 · Geneva, Switzerland · April 2027
   placeholder: false
+- id: talk-l6-002-scheduled-an-emergent-variance-scale-in-learned-representations-of-qcd-jets-preliminary-title
+  title: An Emergent Variance Scale in Learned Representations of QCD Jets (preliminary
+    title)
+  year: 2027
+  date: '2027-03-15'
+  event: the workshop ``The coming decade of (searches for) new physics, from the
+    earth to the sky'', IAS School of Natural Sciences and Princeton Center for Theoretical
+    Science, Princeton, NJ, Mar. 15--18, 2027
+  host: IAS School of Natural Sciences and Princeton Center for Theoretical Science
+  location: Princeton, NJ
+  talk_type: invited
+  slides_url: ''
+  paper_url: https://inspirehep.net/literature/3234318
+  event_url: https://pcts.princeton.edu/events/2027/coming-decade-searches-new-physics-earth-sky-ias
+  video_url: ''
+  source: Material/ZhenLiu_CV.tex
+  raw_text: (scheduled) An Emergent Variance Scale in Learned Representations of QCD
+    Jets (preliminary title), invited talk at the workshop ``The coming decade of
+    (searches for) new physics, from the earth to the sky'', IAS School of Natural
+    Sciences and Princeton Center for Theoretical Science, Princeton, NJ, Mar. 15--18,
+    2027
+  date_display: March 15–18, 2027
+  venue: The coming decade of (searches for) new physics, from the earth to the sky
+  category: workshop
+  scheduled: true
+  event_display: The coming decade of (searches for) new physics, from the earth to
+    the sky · Princeton, NJ · March 15–18, 2027
+  placeholder: false
 - id: talk-l6-001-scheduled-theory-overview
   title: Theory Overview
   year: 2027
@@ -61,27 +89,27 @@
   event_display: MITP topical workshop “Mechanical Quantum Sensors for New Physics
     Searches” · Mainz, Germany · January 2027
   placeholder: false
-- id: talk-l6-003-scheduled-constructive-amplitudes-and-recent-developments
-  title: Constructive amplitudes and recent developments
+- id: talk-l6-004-on-shell-construction-and-simplification-of-scattering-amplitudes
+  title: On-Shell Construction and Simplification of Scattering Amplitudes
   year: 2026
-  date: '2026-12-01'
-  event: the Scattering Amplitudes with Artificial Intelligence workshop, Seoul, Korea,
-    Dec. 2026
-  host: ''
+  date: '2026-12-15'
+  event: the Scattering Amplitude with Artificial Intelligence workshop, KIAS, Seoul,
+    Korea, Dec. 15, 2026
+  host: KIAS
   location: Seoul, Korea
   talk_type: invited
-  slides_url: https://indico.global/event/19983/overview
+  slides_url: https://indico.global/event/19983/contributions/175500/attachments/80908/158394/Liu.pdf
   video_url: ''
   source: Material/ZhenLiu_CV.tex
-  raw_text: (scheduled)Constructive amplitudes and recent developments , invited talk
-    at the Scattering Amplitudes with Artificial Intelligence workshop, Seoul, Korea,
-    Dec. 2026
-  date_display: December 2026
-  venue: the Scattering Amplitudes with Artificial Intelligence workshop
+  raw_text: On-Shell Construction and Simplification of Scattering Amplitudes, invited
+    talk at the Scattering Amplitude with Artificial Intelligence workshop, KIAS,
+    Seoul, Korea, Dec. 15, 2026
+  date_display: December 15, 2026
+  venue: the Scattering Amplitude with Artificial Intelligence workshop
   category: workshop
-  scheduled: true
-  event_display: the Scattering Amplitudes with Artificial Intelligence workshop ·
-    Seoul, Korea · December 2026
+  scheduled: false
+  event_display: the Scattering Amplitude with Artificial Intelligence workshop ·
+    Seoul, Korea · December 15, 2026
   placeholder: false
 - id: talk-l6-001-scheduled-fcc-theory
   title: FCC Theory

@@ -22,7 +22,7 @@ ARXIV_TAIL_RE = re.compile(
     re.I,
 )
 YEAR_TAIL_RE = re.compile(r"\s*\(\d{4}\)\s*$")
-STATUS_RE = re.compile(r"\b(submitted|accepted|published|in press)\b", re.I)
+STATUS_RE = re.compile(r"\b(preprint|submitted|accepted|published|in press)\b", re.I)
 JOURNAL_HINT_RE = re.compile(
     r"(Phys\.?\s*Rev\.?|Phys\.?\s*Lett\.?|Commun\.?\s*Phys\.?|PRL|PRD|JHEP|EPJC|"
     r"Nature|Science|Chin\.?\s*Phys\.?|Nucl\.?\s*Phys\.?)",
@@ -36,7 +36,7 @@ AUTHOR_CUT_RE = re.compile(
     r"Rept\.?\s*Prog\.?|Quantum\s+Sci|SciPost|LHEP|Phys\.?\s*Dark|"
     r"CERN\s+Yellow|Int\.?\s*J\.?\s*Mod\.?|J\.?\s*Phys\.?|"
     r"The\s+European\s+Physical|"
-    r"\bsubmitted\b|\baccepted\b|\bpublished\b|\bin press\b)",
+    r"\bpreprint\b|\bsubmitted\b|\baccepted\b|\bpublished\b|\bin press\b)",
     re.I,
 )
 # "E. Eichten", "Z. Liu", "A. B. Surname", or plain "Surname"

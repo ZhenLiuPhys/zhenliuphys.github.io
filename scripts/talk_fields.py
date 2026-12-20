@@ -37,7 +37,8 @@ MONTH_NAMES = (
 )
 
 MONTH_YEAR_RE = re.compile(
-    rf"\b({MONTH_NAMES})\.?\s*((?:19|20)\d{{2}})\b",
+    rf"\b({MONTH_NAMES})\.?\s*(?:(?P<days>\d{{1,2}}(?:\s*(?:--?|–)\s*\d{{1,2}})?),\s*)?"
+    r"(?P<year>(?:19|20)\d{2})\b",
     re.I,
 )
 
@@ -206,7 +207,7 @@ def month_token_to_num(token: str) -> int | None:
     return MONTH_MAP.get(token.lower().rstrip("."))
 
 
-def format_date_display(year: int, month: int | None) -> str:
+def format_date_display(year: int, month: int | None, days: str = "") -> str:
     names = [
         "",
         "January",
@@ -223,31 +224,33 @@ def format_date_display(year: int, month: int | None) -> str:
         "December",
     ]
     if month and 1 <= month <= 12:
-        return f"{names[month]} {year}"
+        day_label = f" {days}," if days else ""
+        return f"{names[month]}{day_label} {year}"
     return str(year)
 
 
-def build_iso_date(year: int, month: int | None) -> str:
+def build_iso_date(year: int, month: int | None, days: str = "") -> str:
     y = year if year and year > 0 else 1900
     m = month if month and 1 <= month <= 12 else 1
-    return f"{y:04d}-{m:02d}-01"
+    day = int(days.split("–")[0]) if days else 1
+    return f"{y:04d}-{m:02d}-{day:02d}"
 
 
 def extract_dates(text: str) -> tuple[list[tuple[int, int, str]], str]:
-    """Return [(year, month, matched_span)], remainder with date chunks removed."""
+    """Return the last (year, month, day or day range) and the text without dates."""
     matches: list[tuple[int, int, str]] = []
     for m in MONTH_YEAR_RE.finditer(text):
         month = month_token_to_num(m.group(1))
-        year = int(m.group(2))
+        year = int(m.group("year"))
         if month:
-            matches.append((year, month, m.group(0)))
+            days = re.sub(r"\s*(?:--?|–)\s*", "–", m.group("days") or "")
+            matches.append((year, month, days))
     if not matches:
         return [], text
     # Prefer the last plausible date (CV often duplicates).
-    year, month, _ = matches[-1]
     remainder = MONTH_YEAR_RE.sub("", text)
     remainder = re.sub(r",\s*,", ",", remainder).strip(" ,.-")
-    return [(year, month, "")], remainder
+    return matches[-1:], remainder
 
 
 def is_us_state(token: str) -> bool:
@@ -263,7 +266,7 @@ def is_country(token: str) -> bool:
 
 def is_institution(chunk: str) -> bool:
     lower = chunk.lower()
-    return any(h in lower for h in INSTITUTION_HINTS)
+    return lower == "kias" or any(h in lower for h in INSTITUTION_HINTS)
 
 
 def split_parts(text: str) -> list[str]:
@@ -489,8 +492,9 @@ def parse_talk_fields(talk: dict) -> dict:
     dates, core = extract_dates(core)
     year = talk.get("year") or 1900
     month: int | None = None
+    days = ""
     if dates:
-        year, month, _ = dates[-1]
+        year, month, days = dates[-1]
     elif talk.get("date"):
         try:
             parts = str(talk["date"]).split("-")
@@ -503,6 +507,7 @@ def parse_talk_fields(talk: dict) -> dict:
     parts = split_parts(core)
     location, parts = parse_location_from_parts(parts)
     venue, institution = assign_venue_institution(parts)
+    venue = re.sub(r"^(?:the )?workshop\s+``(.+)''$", r"\1", venue, flags=re.I)
 
     if not location and talk.get("location"):
         location = clean_text(talk["location"])
@@ -514,8 +519,8 @@ def parse_talk_fields(talk: dict) -> dict:
         institution = ""
 
     talk["year"] = int(year)
-    talk["date"] = build_iso_date(int(year), month)
-    talk["date_display"] = format_date_display(int(year), month)
+    talk["date"] = build_iso_date(int(year), month, days)
+    talk["date_display"] = format_date_display(int(year), month, days)
     talk["venue"] = venue
     talk["host"] = institution
     talk["location"] = location

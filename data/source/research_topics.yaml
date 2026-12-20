@@ -75,7 +75,7 @@
     - id: on-shell-recursion
       title: "On-shell recursion for massive, higher-spin and off-shell amplitudes"
       note: "We resolved a contact-term ambiguity in massive QED and reconstructed four-boson electroweak interactions from lower-point amplitudes. We also extended on-shell recursion to higher-spin Compton scattering and identified conditions under which an amplitude can be continued off shell."
-      papers: ["2403.15538", "2407.14587", "2506.02106", "2611.13096"]
+      papers: ["2403.15538", "2407.14587", "2506.02106", "2611.13096", "2612.19253"]
     - id: ampzip
       title: "Amplitude simplification with AmpZip"
       note: "With Yifan Fei, I developed AmpZip to simplify long spinor expressions by applying exact algebraic identities."

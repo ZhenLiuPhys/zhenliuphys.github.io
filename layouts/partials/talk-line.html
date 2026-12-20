@@ -4,7 +4,7 @@
 {{ $title = partial "strip-invited.html" $title }}
 {{ $title = replaceRE `\b([A-Za-z])\^(\s|$)` "$1′$2" $title }}
 {{ $venue := partial "strip-invited.html" ($talk.venue | default "") }}
-{{ $venue = replaceRE `^[Tt]he\s+` "" $venue }}
+{{ $venue = replaceRE `^the\s+` "" $venue }}
 {{ $host := partial "strip-invited.html" ($talk.host | default "") }}
 {{ $location := $talk.location | default "" }}
 {{ $dateLabel := $talk.date_display | default $talk.year }}
@@ -16,7 +16,8 @@
 {{ $hasLabels := gt (len ($labelMarkup | strings.TrimSpace)) 0 }}
 {{ $hasSlides := $talk.slides_url }}
 {{ $hasVideo := $talk.video_url }}
-{{ $hasAside := or $hasLabels $hasSlides $hasVideo }}
+{{ $hasLinks := or $hasSlides $hasVideo $talk.event_url $talk.paper_url }}
+{{ $hasAside := or $hasLabels $hasLinks }}
 {{ $searchText := printf "%s %s %s %s %s %s %s %v %s %s %s" $title $talk.event $talk.event_display $venue $host $location $talk.date $talk.year $talk.talk_type $category $labelMarkup }}
 <article class="talk-row{{ if $talk.placeholder }} talk-row--placeholder{{ end }}" data-search-text="{{ $searchText | lower | htmlEscape }}" data-talk-category="{{ $category }}" data-talk-year="{{ $talk.year }}" data-scheduled="{{ cond $scheduled "true" "false" }}"{{ if $isSelected }} data-talk-selected="true"{{ end }}>
   <div class="talk-row-main">
@@ -43,8 +44,10 @@
     {{- if $hasLabels -}}
     <div class="talk-row-labels">{{ $labelMarkup }}</div>
     {{- end -}}
-    {{- if or $hasSlides $hasVideo -}}
+    {{- if $hasLinks -}}
     <div class="talk-row-links">
+      {{ with $talk.event_url }}<a class="link-badge" href="{{ . }}" target="_blank" rel="noopener">Event page</a>{{ end }}
+      {{ with $talk.paper_url }}<a class="link-badge" href="{{ . }}" target="_blank" rel="noopener">Paper</a>{{ end }}
       {{ with $talk.slides_url }}<a class="link-badge" href="{{ . }}" target="_blank" rel="noopener">Slides</a>{{ end }}
       {{ with $talk.video_url }}<a class="link-badge" href="{{ . }}" target="_blank" rel="noopener">Video</a>{{ end }}
     </div>

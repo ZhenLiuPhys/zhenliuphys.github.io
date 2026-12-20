@@ -1,3 +1,23 @@
+- id: pub-l1-001-spurious-pole-free-amplitude-reconstruction-from-factorization
+  title: Spurious-Pole-Free Amplitude Reconstruction from Factorization
+  year: 2026
+  date: '2026-12-01'
+  authors: Z.-E. Chen, Z. Liu, I. Mahbub
+  venue: Z.-E. Chen, Z. Liu, I. Mahbub, preprint, 2612.19253 [hep-th] (2026)
+  doi: ''
+  arxiv: '2612.19253'
+  journal_url: ''
+  section: refereed_journals
+  featured: false
+  source: Material/ZhenLiu_CV.tex
+  raw_text: Spurious-Pole-Free Amplitude Reconstruction from Factorization, Z.-E.
+    Chen, Z. Liu, I. Mahbub, preprint, 2612.19253 [hep-th] (2026)
+  journal: ''
+  status: ''
+  venue_display: preprint
+  tags:
+  - bsm
+  - amplitudes
 - id: pub-l1-001-low-scale-baryon-portal-baryogenesis
   title: Low-scale baryon-portal baryogenesis
   year: 2026

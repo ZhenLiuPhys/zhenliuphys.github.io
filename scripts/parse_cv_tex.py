@@ -457,7 +457,22 @@ def build_talk_items(items: list[str], list_id: str, source: str) -> list[dict]:
     talks: list[dict] = []
     for idx, item in enumerate(items, start=1):
         links = extract_links(item)
+        resources = {}
+        labeled = {label.lower(): url for url, label in re.findall(
+            r"\\href\{(https?://[^}]+)\}\{\((paper|link)\)\}", item, re.I
+        )}
+        if "paper" in labeled:
+            resources["paper_url"] = labeled["paper"]
+            if "link" in labeled:
+                resources["event_url"] = labeled["link"]
+        slides = next(
+            (u for u in links if "indico" in u or "slides" in u or "pdf" in u), ""
+        )
         text = latex_to_text(item)
+        if slides:
+            text = re.sub(r"\s*\(slides\)", "", text, flags=re.I)
+        if resources:
+            text = re.sub(r"\s*\((paper|link)\)", "", text, flags=re.I)
         title = infer_title(text)
         year = extract_year(text) or 1900
         talks.append(
@@ -470,10 +485,8 @@ def build_talk_items(items: list[str], list_id: str, source: str) -> list[dict]:
                 "host": infer_host(infer_venue(text, title)),
                 "location": "",
                 "talk_type": infer_talk_type(text),
-                "slides_url": next(
-                    (u for u in links if "indico" in u or "slides" in u or "pdf" in u),
-                    "",
-                ),
+                "slides_url": slides,
+                **resources,
                 "video_url": next(
                     (u for u in links if "youtube.com" in u or "youtu.be" in u or "video" in u),
                     "",

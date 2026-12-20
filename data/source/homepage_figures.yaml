@@ -90,6 +90,7 @@ works:
   caption: Each new term supplies the missing residue on one physical cut while preserving the residues already
     matched. The table shows which cuts each term can still affect.
   source: Spurious-Pole-Free Amplitude Reconstruction from Factorization, Fig. 1.
+  url: https://arxiv.org/abs/2612.19253
   tone: paper
   fullalt: A construction diagram beside a triangular table of protected, current and later factorization cuts.
   label: Scattering Amplitudes
